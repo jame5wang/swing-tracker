@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T07:55:00+08:00",
+  "items": [
+    {
+      "summary": "日本載板大廠Ibiden規劃斥資約2兆日圓新建4座廠房（2030年後陸續啟用），因應AI先進封裝基板長線需求，目前載板交期已暴增近5倍、客戶搶先預付訂金搶貨；台廠同步吃緊，欣興因ABF供不應求單日亮燈漲停、缺口看到2028年，臻鼎法人喊買、看好ABF缺貨延續到2028年並拚產能增3成，南電Q4營收續創高、嘉義新廠預計2029年加入產能以去瓶頸。",
+      "relatedStocks": [
+        {"code": "3037", "name": "欣興"},
+        {"code": "8046", "name": "南電"},
+        {"code": "3189", "name": "景碩"},
+        {"code": "4958", "name": "臻鼎-KY"}
+      ],
+      "sources": [
+        {"title": "揖斐電規劃砸2兆日圓新建4廠 搶攻AI載板長線商機", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776499_0SK3F3CXLJGB5U8Q6RQA5"},
+        {"title": "DIGITIMES Today：AI帶動ABF載板擴產潮", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776549_2AZ69WHG3VEI8AL06VTJK"},
+        {"title": "今日最夯股／欣興漲停亮燈 ABF 供不應求、缺口看到2028年", "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1TkdzN0h3b0hVMDRkZFE0OVRHeGFNZnk1bWw4a0lRV2N0dnF5YUlzNXpIUmoxT3d1ZlVxbUpvbGp5ZXphZXFzWTdmaktEbE9vNkFLdkFnWUgtQQ?oc=5"},
+        {"title": "ABF缺貨恐一路旺到2028年！臻鼎看好AI占比衝5成", "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1la2tXcTJ3Mnp3eW5lb0dZclhLMkJhZG1qd0FaVTVEM1ZVSUVJQTZFaWt1aTBPeGVRYmdqS2pzV3NhUEZIS1FieVNsbw?oc=5"},
+        {"title": "南電Q4續攻高 明後年去瓶頸擴產/嘉義廠2029加入", "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWjlNbl9UZE9oMjB1ZXczcWtzTFNhWFN4dEdfZWt1X1VESGc2QkJJaDlyaWJObWV6WUVxNkVwT24yMEE3ajFBYTB5S2VhTGpDSlVxZFlRWVk0bFY0WjhFYjFxN3BrLXBOVm9NeGFWNlg5VVV1NnlTSVZMVmR4MEFMbm1Qc2wtLVMzdl9lTnBBamxOdw?oc=5"}
+      ]
+    },
+    {
+      "summary": "CCL上游關鍵材料玻纖布供給全面吃緊：富喬玻纖布喊漲約3成，2027年Low DK／Low CTE等先進規格布占比拚衝逾6成，泰國新廠下半年投產增添產能；CCL板塊同步出現「汰弱留強」格局，法人點名南亞受惠轉單、有望彎道超車，台燿則積極布局CCL明年新一波漲價行情。",
+      "relatedStocks": [
+        {"code": "1303", "name": "南亞"},
+        {"code": "6274", "name": "台燿"}
+      ],
+      "sources": [
+        {"title": "富喬玻纖布喊漲三成", "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpaGhmWm9aU1kzZEFEdWpBRUNydjdpYmt3a0R0OHpqal9FY21hRXY3bE5aUmM4dW9ybVozVlp3YW5vN2hrUEp2M0tsc1NFYjM5M19aeW1xbFYxQXR6dU1xdTdFY0VVN1RHblpr?oc=5"},
+        {"title": "富喬估明年Low DK 及 Low CTE 等先進製程產品將占營收逾6成", "url": "https://news.cnyes.com/news/id/6675563"},
+        {"title": "CCL板塊「汰弱留強」！分析師點名業界首選、南亞彎道超車", "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tS2IyUGlSUGJ1VHZqYUdxbnJ2TE0xblpSdEh4YXYwaTh2cHRPTm5IbGxHQUQ5bWpvRE5xQjhwV3oxSUVjcUpoM3Z5Q0VTck91XzkxLTRsZEc?oc=5"},
+        {"title": "台燿（6274）CCL布局等明年行情", "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1ZXBGZVhQbGcwSS1DcFJGVHp4YkVEcC14Y0ZpRFd6VVFRSjlxdHFjbk5ENkFmdEJaTmFQbDdEZWt5cjlwVVBQa0JnTlJUTVNpeTlCd2xxSk8xQkFiUnc?oc=5"}
+      ]
+    },
+    {
+      "summary": "精測法說會釋出強烈成長訊號：總經理黃水可表示客戶要求的探針卡產能達現有「好幾倍」，明年春季產能將較2025年底擴增3倍，AI測試訂單滿載、能見度看到2028年，且公司強調AI監管政策並未影響客戶需求、仍持續加碼投資。",
+      "relatedStocks": [
+        {"code": "6510", "name": "精測"}
+      ],
+      "sources": [
+        {"title": "受惠晶片測試需求火熱 精測產能塞爆 訂單一路旺到2028", "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kRzNjZUQ4b09MOUpOTXlBU1NuVDI3YUtHS1BFc2VSYndTY2NJeG1wSndIRDhUN0lnaG90X3pJSWdJeDBhRWFnYlNUSmV0dzZpNnljYnJfTjlhQjjSAWBBVV95cUxQTDk1bk1tb2xDdTFZNTBYcC1maGVoQXc5dXlVTTItM0hnMXAyOWxNRXpmYkpiTlRTQkd6NFVfWWZxemRPU094RjdTVjBaM3ZFbDlrS1VHODI1X3VtRGNYc1o?oc=5"},
+        {"title": "精測客戶要產能「好幾倍」 黃水可：明年春季擴至2025年底3倍", "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxQ3Ryc1FvcWZ5aWU2S0FNMDg3YklqZ0t5U1RNMWh6eERLRE5kWlFaTmFjTGFpV29NeFRmVGdEYTZaT1VEZUdrY1FYVklIV29FdXQyM0w1bXd3OUhSRzBwZjBlUXdGZWxPd1diT2pLVVBlVzkwOGdhdGp3?oc=5"},
+        {"title": "客戶需求倍增 精測加速探針卡布局", "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kTm9RYjlqYmd5S0Q4U25UMjZnLUVKYU1FY29VT241b0lCQWtDSnhpNzd3M09CYWZVTnlPWjZJdmZmSTNDSllLSkZmSkNPa0tWV3U1ZVRRcVJqLW9zZ1Y2d0F0ZXAwZUdtUm5j?oc=5"}
+      ]
+    },
+    {
+      "summary": "被動元件龍頭三星電機傳出罕見拒絕蘋果等大廠的MLCC降價要求，顯示MLCC市場正由買方市場轉向賣方市場、三星電機重新掌握定價權；研調機構估計消費性訂單雖減但AI需求缺口持續擴大，明年首季MLCC合約價漲勢仍將延續，國巨同步receiving轉單效應受惠。",
+      "relatedStocks": [
+        {"code": "2327", "name": "國巨"}
+      ],
+      "sources": [
+        {"title": "MLCC供不應求 傳三星電機罕見拒絕大廠降價要求", "url": "https://www.ctee.com.tw/news/20261130702034-430704"},
+        {"title": "三星電機拒絕降價！MLCC 轉賣方市場 國巨、華新科等受惠", "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mdnRfZk9UR1FBMjVqRk1TUV92ZGhydGQ3M0xtTkNOdEJxQjNlZC1qalNWVVlCcWZlSWJUbUVFN0FMMFlzdDQ3bm16Mjk?oc=5"},
+        {"title": "研調：消費訂單減、AI缺口擴大 明年首季MLCC合約價漲勢延續", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iSlYwSEN6WlJHNE5jWlEyeTBMVGNUTTZtLW83SnhRbEloVEphamowRHdzNWlnWFlYbWYzOWRvMFJ4VlJld3daY2RUQTZ3UlE?oc=5"}
+      ]
+    },
+    {
+      "summary": "智邦法說會後外資維持樂觀：瑞銀、大摩同步重申目標價3,200元與2,250元，看好公司AI與太空雙主流動能延續至2027年；800G交換器供給瓶頸也開始改善，推動出貨量增週期迎來新轉折。",
+      "relatedStocks": [
+        {"code": "2345", "name": "智邦"}
+      ],
+      "sources": [
+        {"title": "智邦明年展望佳 瑞銀、大摩同聲喊讚", "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDcG8zcTJ0TnM4QVdGRWRNUExuTURrdUUxbGlUb2haX0QxQ3lkaGFYQldsb0tFZ0dSVGM1Q2hhMU84YjVhaERMREdoamc5SkVkdVRmYmRjaktIQdIBX0FVX3lxTE5nbWZ0Q3BqekVBbkdoTjhFREc2TEVqTWhTTkJybW5GTy02SEl5LWFfaFpudGJjeDc3OGgyWVFVQ3NyMzgyZjF1UXRMTVR4WVc1ZFJPMUdWTHlmRElZZ1pv?oc=5"},
+        {"title": "智邦法說會後瑞銀及大摩喊讚 分別重申目標價3,200元、2,250元", "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRTTB1REI3bnExYTNpT05DTmpIUlhiRmNpRXR1ZUtIU1NoV1hsT0N2UmZwR3FncVFzLVZrQmtjZWl4WnlKZHc0VG1lT296Q3hTcVM5dDlkbHdlZWNPby1iY0pqTXRSeEV4QmhtVkpJWURkZ9IBVkFVX3lxTFBxTUhZMjhEelp4NE1iM1NtRGE1WTN1SVk3elVzTnpVb0w0alM0U1FoSGVwbVp0YVlBdXJnb0h3S3liNkFKNV9Yb1VOUk1zeHdhN1JLVDlR?oc=5"},
+        {"title": "AI網通｜800G交換器供給瓶頸開始改善，智邦的量增週期迎來新轉折", "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CR1QzUFprUWZnUEhyNVRHWXNGOUc0TmhkSF92dmFYcUVjOWROMHBzdnVUVW1leVNNV1dDdS1hWnFXTHFMWWRxRHItRGphamQydHQyVVVR?oc=5"}
+      ]
+    },
+    {
+      "summary": "記憶體供需吃緊看不到盡頭：威剛董事長陳立白表示DDR5供貨仍吃緊；產業報導指出三星、SK海力士正放棄DRAM堆疊路線競賽、轉攻HBM5邏輯與先進封裝的主導權爭霸。南亞科、華邦電、群聯同列記憶體反攻概念股，法人估2027年產業格局將出現分化；宜鼎企業級SSD同步看增，明年雲端客戶採購可望升溫。",
+      "relatedStocks": [
+        {"code": "2408", "name": "南亞科"},
+        {"code": "2344", "name": "華邦電"},
+        {"code": "8299", "name": "群聯"},
+        {"code": "5289", "name": "宜鼎"}
+      ],
+      "sources": [
+        {"title": "威剛陳立白：DDR5供貨仍吃緊", "url": "https://www.ctee.com.tw/news/20261201700113-430501"},
+        {"title": "HBM5終結DRAM堆疊競賽，韓國三星與SK海力士轉戰邏輯與封裝霸權", "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wOGRtbEtvcmhucGJodk1zTWZwRlNzNUxIOXBxSXNEREExYXFzQllTMEFpYUc1T1N5dmJyTS1WNmNDY0NXV1MyaFlENFRQWEtHcWRIdFpINzBidjdMdHRRZE9DM2hLYmN2cHlKNE9Mb3ZZNkJYUWlHRUFB?oc=5"},
+        {"title": "記憶體大反攻！南亞科、華邦電、群聯齊亮紅燈 2027年行情恐現兩樣情", "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4yUzdnRHRxVUktMDY2THFYcGVHWG9ZaUxQVlRiSjVfMVNLdmZuckZOOHVBQzczZ0tING1hZkdsdkh4Nkp2amVGU3NkTGc?oc=5"},
+        {"title": "宜鼎企業級SSD拚放量，明年雲端客戶採購增溫", "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORUZOd1lBQnRiNTdYTk91WTBpOEM4OXpzTklIVVdRclVWdW1OVkJRYk1BWmRxZnczOEY4RkxHUW1YMkVNOGpKYTN4RGhKNVVNQ01FcnRyYXhLb0JFMW10bXFhd0pnRVg1VmtDUVdxVlBTa2NVYVVTeXZmbDJUWTh3VzJRb3hYZmpndlk0eXR0T2lrUQ?oc=5"}
+      ]
+    },
+    {
+      "summary": "聯發科傳攜手Google共同開發第10代TPU（v10t）的客製化HBM5基礎晶片，單顆容量上看512GB，直接挑戰三星、SK海力士在記憶體設計上的主導權；市場同步傳出聯發科擬籌組約新台幣450億元（約14億美元）聯貸，因應資料中心客製化AI晶片資金需求，顯示其ASIC業務布局持續加速擴大。",
+      "relatedStocks": [
+        {"code": "2454", "name": "聯發科"}
+      ],
+      "sources": [
+        {"title": "Google傳攜手聯發科開發客製化HBM5 挑戰三星、SK海力士設計主導權", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776444_98K577EF3VONST51DHCT7"},
+        {"title": "Google TPU v10t傳由聯發科操刀HBM5基礎晶片！單顆容量上看512GB震撼韓廠", "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9faHUxMmtVM29JV1pib0tTeGRaUFpwVlRDcU1taFI2WUtVdzFkTjhfWVN4WkNyTkkzWjQzVEtncFk2NVZBVkN5MVU1OEt5SlNmdDhCRVI3dVI3a3ZyazRBMg?oc=5"},
+        {"title": "聯發科擬籌新台幣450億元聯貸 支援資料中心客製化AI晶片", "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sblRvUEI5d09FbWZ3VVd4UE1QZ3lPVWNhNTBfaV9qVThoZ0FvZlhCSHFmVndjVmdoaXkxbHR1TkpiWkhlbXR5M0s1YkFWM1dobjNlT1lxU0xFZlpPWEEwRko1RTU1cnU3UEFiSmpWa3BSSWh5b1BR?oc=5"}
+      ]
+    },
+    {
+      "summary": "上銀成立馬來西亞檳城孫公司，插旗東南亞半導體聚落、鎖定AI晶片測試與先進封裝商機，規劃明年起出貨；同業東台也同步加碼搶攻半導體商機，顯示傳產設備廠加速切入AI測試設備供應鏈。",
+      "relatedStocks": [
+        {"code": "2049", "name": "上銀"}
+      ],
+      "sources": [
+        {"title": "推動全球布局 上銀成立馬來西亞孫公司", "url": "https://www.ctee.com.tw/news/20261130701864-430503"},
+        {"title": "東台、上銀搶攻半導體商機", "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByUzhhVWZXYV8xMnpFOTgxTG1BQ0VtX01tcWlyM0x5YjNmUUVWU0xjdmVyUm43aklScTVOdWhPa2FZbm5PZ25nWEN2V3ZDNWJqYVB3dHh3eUF3bFhVaVNz?oc=5"},
+        {"title": "插旗東南亞半導體聚落！上銀成立大馬孫公司出貨AI晶片測試設備", "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KMzFyWlVZa1JKa1NTblFfNXlxN2lvRm00ZGJfQjlMRnFleHVsZm15aFl5YnJTWERUV2ZZc2xCTDBtZEtaVUg4eGtmU1M?oc=5"}
+      ]
+    },
+    {
+      "summary": "輝達AI晶片治理與出口管制風波持續延燒：有報導指輝達GB300晶片現身上海、疑似經第三方管道流入中國，技嘉則強調自身也是受害者；白宮回應若查屬實將進一步收緊管制，同一時間市場也傳出輝達董事會正研議改組、增席或換人以回應治理質疑。若後續導致美方加嚴晶片出口審查，恐牽動台灣AI供應鏈（先進封裝、ABF載板等）出貨排程與客戶稽核流程，是接下來須留意的政策風險。",
+      "relatedStocks": [],
+      "sources": [
+        {"title": "輝達GB300現身上海　最怕的事發生", "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94gb300%E7%8F%BE%E8%BA%AB%E4%B8%8A%E6%B5%B7-%E6%9C%80%E6%80%95%E7%9A%84%E4%BA%8B%E7%99%BC%E7%94%9F-220000302.html"},
+        {"title": "輝達GB300流入中國疑雲 技嘉喊冤：我們也是受害者", "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94gb300%E6%B5%81%E5%85%A5%E4%B8%AD%E5%9C%8B%E7%96%91%E9%9B%B2-%E6%8A%80%E5%98%89%E5%96%8A%E5%86%A4-%E6%88%91%E5%80%91%E4%B9%9F%E6%98%AF%E5%8F%97%E5%AE%B3%E8%80%85-213000766.html"},
+        {"title": "輝達傳改組董事會 擬增席或換人回應治理質疑", "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E5%82%B3%E6%94%B9%E7%B5%84%E8%91%A3%E4%BA%8B%E6%9C%83-%E6%93%AC%E5%A2%9E%E5%B8%AD%E6%88%96%E6%8F%9B%E4%BA%BA%E5%9B%9E%E6%87%89%E6%B2%BB%E7%90%86%E8%B3%AA%E7%96%91-204543215.html"}
+      ]
+    }
+  ]
+}
