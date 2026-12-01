@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T07:41:51+08:00",
+  "items": [
+    {
+      "summary": "輝達執行長黃仁勳就「與中國間諜人士有牽連」的爭議於12/1、12/3赴美國國會作證並公開否認相關指控，市場解讀地緣政治風險暫緩，美股四大指數全面收紅、費城半導體指數狂飆近5%，那斯達克AI交易熱重新點燃，台指期夜盤同步大漲逾700點，對台股半導體供應鏈開盤情緒偏多。",
+      "relatedStocks": [],
+      "sources": [
+        {"title": "黃仁勳駁黃樂是中國間諜！美股4大指數收紅　道瓊漲111點、費半飆逾4%", "url": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E9%A7%81%E9%BB%83%E6%A8%82%E6%98%AF%E4%B8%AD%E5%9C%8B%E9%96%93%E8%AB%9C-%E7%BE%8E%E8%82%A14%E5%A4%A7%E6%8C%87%E6%95%B8%E6%94%B6%E7%B4%85-%E9%81%93%E7%93%8A%E6%BC%B2111%E9%BB%9E-%E8%B2%BB%E5%8D%8A%E9%A3%86%E9%80%BE4-222700294.html"},
+        {"title": "AI股跌深反彈！美股四大指數全收紅　費半飆漲4.71%", "url": "https://tw.stock.yahoo.com/news/ai%E8%82%A1%E8%B7%8C%E6%B7%B1%E5%8F%8D%E5%BD%88-%E7%BE%8E%E8%82%A1%E5%9B%9B%E5%A4%A7%E6%8C%87%E6%95%B8%E5%85%A8%E6%94%B6%E7%B4%85-%E8%B2%BB%E5%8D%8A%E9%A3%86%E6%BC%B24-71-221716416.html"},
+        {"title": "SK Hynix Jumps 9%, Micron Surges 8% as Memory Rally Extends Ahead of Jensen Huang's Congress Hearings", "url": "https://247wallst.com/investing/2026/11/30/sk-hynix-jumps-9-micron-surges-8-as-memory-rally-extends-ahead-of-jensen-huangs-congress-hearings-sandisk-climbs-5"}
+      ]
+    },
+    {
+      "summary": "記憶體缺貨與漲價力道同步升溫：集邦估本季DRAM合約價季增逾15%，南亞科、華邦電、力積電市占同步向上；DigiTimes報導記憶體庫存已跌破10天、2027年供應短缺將加劇，三星HBM報價傳再漲，但同時點出三星DRAM設備投資雖增近3倍、產能卻僅成長1.5倍，顯示擴產瓶頸未解；研調機構並估輝達2027年GPU出貨恐下修約50萬顆，ASIC與HBM互補方案成為市場新焦點。",
+      "relatedStocks": [
+        {"code": "2408", "name": "南亞科"},
+        {"code": "2344", "name": "華邦電"},
+        {"code": "8299", "name": "群聯"},
+        {"code": "5289", "name": "宜鼎"}
+      ],
+      "sources": [
+        {"title": "DRAM第四季合約價 季增逾15％", "url": "https://www.ctee.com.tw/news/20261202700155-430501"},
+        {"title": "集邦：本季 DRAM 合約價看增 南亞科、華邦、力積電等市占同步向上", "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42TXRHaFBMZ1E0dWR2Szdfa1Y5dVU0Ni11V1FwVy1CWVJHODFEbFRFVll0WkhHSGZqckk4MFZEWEY0R3pad2E0R29LRzZBS200czRBVEM4ZXI?oc=5"},
+        {"title": "記憶體庫存跌破10天 2027供應短缺加劇、三星HBM傳漲150%", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776691_K267WXQ88UXA1422"},
+        {"title": "三星DRAM投資效益亮紅燈？ 設備投資增近3倍、產能成長僅1.5倍", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776626_W4O580SW31F9E25Z"},
+        {"title": "NVIDIA 2027出貨恐下修50萬顆 ASIC爆發、HBM互補選擇崛起", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776570_12W6HPNR6H8PUP1H"}
+      ]
+    },
+    {
+      "summary": "ABF載板需求能見度進一步拉長：法人報導指輝達下世代Rubin平台載板需求看五年以上，欣興、景碩明年將接力開出新產能；日廠Ibiden雖宣布增建4座新廠因應長線需求，但市場同時傳出其訂單正被欣興、景碩等台廠分食，顯示台廠擴產速度領先日廠、龍頭地位持續被挑戰。",
+      "relatedStocks": [
+        {"code": "3037", "name": "欣興"},
+        {"code": "3189", "name": "景碩"},
+        {"code": "8046", "name": "南電"}
+      ],
+      "sources": [
+        {"title": "輝達載板需求看五年以上 欣興、景碩明年接力開出新產能", "url": "https://money.udn.com/money/story/5612/9914381"},
+        {"title": "日本Ibiden宣布增建4廠 台載板廠早擴產贏先機", "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBibDRuajA5NUlwMk9qcDg1cXVWVjM"},
+        {"title": "輝達 GPU 載板訂單重分配？傳 Ibiden 退位，欣興、景碩奪單", "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3WXdPSDlOelM1ZkViTjJ5YS16YmUweUlhTnJCOWlsdEtybjFCUUJqWHJGSERHZGZkdy1JZlJESkVQeUhFRklNX2ppLVBzRGNndWxsX3dTTUhnVTlxa1gyNnBHcEN2M0FLMjgxdHpzdGw?oc=5"}
+      ]
+    },
+    {
+      "summary": "先進封裝／測試產能供需持續吃緊：信驊為鎖定2027年AI伺服器需求，與日月光投控簽長約、並攜手矽格打造專屬測試線，提前確保封測產能；產業研究同時指出扇出型封裝(FOPLP)到2030年仍供不應求、TGV技術成高階AI晶片規模化放量的關鍵，日系的富士軟片也加碼布局先進封裝材料、湖口新廠拚2027年底量產，顯示台灣先進封裝聚落持續吸引上下游資源匯聚。",
+      "relatedStocks": [
+        {"code": "3711", "name": "日月光投控"}
+      ],
+      "sources": [
+        {"title": "信驊提前鎖定日月光封裝產能 攜手矽格打造專屬測試線", "url": "https://money.udn.com/money/story/5612/9913289"},
+        {"title": "FOPLP 2030年仍供不應求 TGV成高階AI晶片規模化關鍵", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776568_FJR6XMV55M232H94"},
+        {"title": "富士軟片布局先進封裝材料研發 湖口新廠拚2027年底量產", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776663_6M55EQB17V1K1V2D"}
+      ]
+    },
+    {
+      "summary": "被動元件供需格局續由買方轉賣方：繼三星電機傳出罕見拒絕蘋果等大廠降價要求後，日系大廠村田製作所宣布未來5年將投資約1兆日圓擴產MLCC，並規劃資料中心用途占營收比重拉高到一半，顯示AI伺服器需求正帶動被動元件長線擴產潮，國巨、禾伸堂等同步受惠轉單及漲價行情延續。",
+      "relatedStocks": [
+        {"code": "2327", "name": "國巨"},
+        {"code": "3026", "name": "禾伸堂"}
+      ],
+      "sources": [
+        {"title": "村田5年砸1兆日圓擴產MLCC 資料中心用途將佔營收一半", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776608_IR77NOGOLP9PB59C"},
+        {"title": "焦點股》華新科：三星電機拒降價 MLCC族群全面點火", "url": "https://ec.ltn.com.tw/article/breakingnews/5659099"}
+      ]
+    },
+    {
+      "summary": "智邦發布重訊澄清媒體報導，雖未提供正式財測，但官方證實第4季營收可望季增8%至9%、AI加速卡與網通交換器零組件供應仍吃緊，對2027年AI基礎設施需求維持正向看法；外資瑞銀同步預估其2027年營收年增約35%、2025至2028年營業利益年複合成長率達45%，另澄清10月營收雖年增91%但未提供獲利展望。",
+      "relatedStocks": [
+        {"code": "2345", "name": "智邦"}
+      ],
+      "sources": [
+        {"title": "智邦科技重大訊息公告（澄清媒體報導）", "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"},
+        {"title": "智邦澄清媒體報導！10月營收年增91%「未提財測」", "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRnRyMjE0STlFUkZqZWxSUUVVdk1Da0JRSjhsRnhWdHIwbmp0MFZJTV9iMEo0UXJmdXhoSXp4aEZmN1RzcmZyVTUwTjhnRXMzaG5ScmZHV1pkVnJHa0R4Yi1KUGNTcHlwVEZmZU5fWjFNcE5fX0REcE5tVElDdUFTUUozenk?oc=5"}
+      ]
+    },
+    {
+      "summary": "中國官方以技術外流為由突然收緊工業機器人出口管制，市場解讀此舉恐使國際買家轉向尋求台灣自動化設備供應鏈作為替代來源，精密傳動元件廠上銀具備潛在轉單受惠機會，為台廠自動化設備出海訂單增添新變數。",
+      "relatedStocks": [
+        {"code": "2049", "name": "上銀"}
+      ],
+      "sources": [
+        {"title": "陸機器人出口管制封殺全球供應 台廠迎轉單", "url": "https://money.udn.com/money/story/5612/9914342"}
+      ]
+    },
+    {
+      "summary": "測試設備廠致茂因主要客戶資料中心廠房建置進度延遲，第4季出貨預估將低於第3季，是近期AI供應鏈擴產熱潮中罕見的短期雜音，顯示部分終端客戶廠房興建時程仍可能落後晶片與設備到位速度，值得後續留意是否影響其他測試設備廠出貨節奏。",
+      "relatedStocks": [
+        {"code": "2360", "name": "致茂"}
+      ],
+      "sources": [
+        {"title": "焦點股：致茂客戶廠房進度遞延，估Q4出貨低於Q3，股價量縮急彈鎖漲停", "url": "https://tw.stock.yahoo.com/news/%E7%84%A6%E9%BB%9E%E8%82%A1-%E8%87%B4%E8%8C%82%E5%AE%A2%E6%88%B6%E5%BB%A0%E6%88%BF%E9%80%B2%E5%BA%A6%E9%81%9E%E5%BB%B6-%E4%BC%B0q4%E5%87%BA%E8%B2%A8%E4%BD%8E%E6%96%BCq3-%E8%82%A1%E5%83%B9%E9%87%8F%E7%B8%AE%E6%80%A5%E5%BD%88%E9%8E%96%E6%BC%B2%E5%81%9C-034529576.html"}
+      ]
+    }
+  ]
+}
