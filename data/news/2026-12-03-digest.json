@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T23:44:58Z",
+  "items": [
+    {
+      "summary": "輝達執行長黃仁勳今日將赴美國參議院銀行委員會作證（聽證聚焦他與疑似中國間諜的往來，以及商務部長盧特尼克核准輝達AI晶片售中一事），市場聞訊AI股轉弱、費半重挫逾2.5%；同時紐約時報報導有3家中國企業已取得輝達最先進AI晶片，且美方管制之下騰訊、阿里、字節跳動轉向採購中國製晶片，顯示對中出口管制執行面持續出現漏洞爭議，牽動台股AI供應鏈與大盤情緒。",
+      "relatedStocks": [],
+      "sources": [
+        {"title": "黃仁勳參院聽證前夕AI股熄火！道瓊逆勢漲321點、費半摔2.59％", "url": "https://tw.stock.yahoo.com/news/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%8F%83%E9%99%A2%E8%81%BD%E8%AD%89%E5%89%8D%E5%A4%95ai%E8%82%A1%E7%86%84%E7%81%AB-%E9%81%93%E7%93%8A%E9%80%86%E5%8B%A2%E6%BC%B2321%E9%BB%9E-%E8%B2%BB%E5%8D%8A%E6%91%942-59-221620428.html"},
+        {"title": "紐時報導 3陸企獲輝達最先進AI晶片", "url": "https://tw.news.yahoo.com/%E7%B4%90%E6%99%82%E5%A0%B1%E5%B0%8E-3%E9%99%B8%E4%BC%81%E7%8D%B2%E8%BC%9D%E9%81%94%E6%9C%80%E5%85%88%E9%80%B2ai%E6%99%B6%E7%89%87-224651715.html"},
+        {"title": "美方管制輝達…騰訊、阿里、字節跳動 轉買陸製晶片", "url": "https://tw.news.yahoo.com/%E7%BE%8E%E6%96%B9%E7%AE%A1%E5%88%B6%E8%BC%9D%E9%81%94-%E9%A8%B0%E8%A8%8A-%E9%98%BF%E9%87%8C-%E5%AD%97%E7%AF%80%E8%B7%B3%E5%8B%95-%E8%BD%89%E8%B2%B7%E9%99%B8%E8%A3%BD%E6%99%B6%E7%89%87-224651316.html"}
+      ]
+    },
+    {
+      "summary": "美國商務部BIS稍早實施的海外遠端算力出口管制新規（對中系客戶累計算力逾1,200萬TPP即須逐案申請許可、並取消部分晶圓代工／封測出口豁免）持續發酵，報導指出晶圓代工與OSAT業者須加強對中系IC設計客戶的最終用途盡職調查、法遵成本上升；京元電法說同時透露，受擴產期資本支出與人力成本推升影響，第3季毛利率降至37.6%，儘管預燒收入季增39%，反映測試代工業者在產能擴張期的成本結構壓力。",
+      "relatedStocks": [
+        {"code": "3711", "name": "日月光投控"},
+        {"code": "2449", "name": "京元電子"}
+      ],
+      "sources": [
+        {"title": "1,200萬算力成紅線！美BIS新令重擊紅色供應鏈「台積電、鴻海、廣達」誰受惠誰中槍？", "url": "https://wantrich.chinatimes.com/news/20261203900005-420101"},
+        {"title": "京元電(2449)預燒收入季增39%擴產成本上升，第3季毛利率降至37.6%", "url": "https://news.cnyes.com/news/id/6678226"}
+      ]
+    },
+    {
+      "summary": "經濟日報報導輝達對ABF載板需求看好達5年以上，欣興、景碩明年起接力開出新產能承接；日廠揖斐電同步拍板1,715億日圓擴產計畫，顯示ABF載板供需週期藍圖正逐漸明朗，供給吃緊格局可望延續至2027年。",
+      "relatedStocks": [
+        {"code": "3037", "name": "欣興"},
+        {"code": "3189", "name": "景碩"}
+      ],
+      "sources": [
+        {"title": "輝達載板需求看五年以上 欣興、景碩明年接力開出新產能", "url": "https://money.udn.com/money/story/5612/9914381"},
+        {"title": "ABF載板｜揖斐電1,715億日圓擴產拍板 載板供需週期藍圖終於清晰", "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNdUVyUHFMTmF5VWgzbUdYNUgtRVROYzlBQVpKWkZfWmkxYlN6Nk80LWhrclZrQTZIUU45NG9pYVlPYy1Zai02ay0zdGRyV0tNcWJRYXJn?oc=5"}
+      ]
+    },
+    {
+      "summary": "大陸電子級玻纖布供應吃緊、12月傳出喊漲，帶動PCB／CCL整體需求升溫；同時下一代M10 CCL材料驗證結果傳出台光電穩居輝達供應鏈首選，台燿則暫時無緣名單，反映CCL族群在新世代材料規格轉換中出現勝負分化。",
+      "relatedStocks": [
+        {"code": "2383", "name": "台光電"},
+        {"code": "6274", "name": "台燿"},
+        {"code": "6213", "name": "聯茂"}
+      ],
+      "sources": [
+        {"title": "供不應求陸玻纖布12月喊漲", "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5UzFsSFFoc01kdlNITjRPYVYxMnF4bnVUbExCZU9oZFZ2RTV0ajVhODd3eERXcDh2VS1qa2dqYXN2T1VNeE9raXU5Yk5JWlRxM05fOUswT3pxNnhlRl9sQi1OZFI2Q3d6V2pN?oc=5"},
+        {"title": "M10 CCL 驗證誰過關？台光電穩居首選、台燿被點名無緣輝達名單", "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93WkFUZ1VWNElJX1NGSWJzNy14WkJmNGJhajFNSFA0YUxxNUpIX3FrRElQdmlZVVc2T1h6VDFnbHhQZXVmOVRPaUpEaG54UG04WmtFejFURDI?oc=5"}
+      ]
+    },
+    {
+      "summary": "記憶體產業出現供需分歧訊號：消費級NAND現貨價近3週重挫逾2成，南亞科、威剛、創見等承壓；同時中國長江存儲、長鑫等持續大舉擴產NAND／伺服器用DRAM搶市占，三星也規劃將部分NAND產線轉攻AI用高毛利zNAND-O產品，SK海力士則在EUV稀釋劑材料新增第二供應商以強化先進製程供應韌性；南亞科本身也斥資6.47億元租地建廠擴充DRAM產能，顯示記憶體廠仍在積極為中長期AI需求卡位。",
+      "relatedStocks": [
+        {"code": "2408", "name": "南亞科"},
+        {"code": "2344", "name": "華邦電"}
+      ],
+      "sources": [
+        {"title": "NAND Flash Q4均價可望小漲", "url": "https://www.ctee.com.tw/news/20261203700175-430501"},
+        {"title": "記憶體漲價行情變天？NAND現貨3周跌逾2成 南亞科、威剛、創見誰還能賺？", "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jakhwSTVKcGRqWkQ2RXA0YUNCU2hTSHZ1clBxMXhPN3VtNU5tWVRlekotTkdBYkZUQ0FoMHVTZjVYdUxxMVFxdGV1VkQ0TVRfMFB2dC1PaWRkaFXSAWBBVV95cUxQV3RBcTZqQU84N1FVeXp6MTdsUzliQWMwOW9SQ3VqODhPb3RjQjl5S2FWcGZqak5Eejd0ZFd1STEwcWRPcTNZemdaQlZtb3BvSEpQakoyS0g1S3lySXZCS1M?oc=5"},
+        {"title": "叫陣三星！長江存儲擴產NAND 產能拚翻倍至39萬片爭霸全球龍頭地位", "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uOHgzMGZtcHZjdkgxdkM2MXFwcDhuQmE0UjZXU1Vib3pSS0dPUEpDb192NVlRR2xENVl0b2x6bEhMYmdRcHdtcUI5cEc3Tm5OdUlsR3RCX09BME9lbVViSmx4Q1hhTm51bXhOdFllSjd3dw?oc=5"},
+        {"title": "SK海力士EUV稀釋劑導入第二供應商 SKMP首度打入供應鏈", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776845_HBT94XQH3QO6A26MQLE2E"},
+        {"title": "南亞科斥6.47億 租地建廠", "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WdHRxdTNacjdHX2tFazlDdU5yWHlyVGJKellSdEJsTGNhSVpja3hKeWtEbGtSNXhVb053UThCdVRvVFFtclFPTmVkV1BJT3hkVzhqaE4zcFBGeUZ3SHBZYVY0N3lRbFhIemM4?oc=5"}
+      ]
+    },
+    {
+      "summary": "SpaceX釋出燃料電池大單消息，帶動電源族群康舒、高力、弘致今日衝漲停；高力同步召開法說會，管理層表示客戶持續催促擴產，產能一開出即被下單填滿，顯示資料中心供電與液冷需求仍強勁供不應求。",
+      "relatedStocks": [
+        {"code": "8996", "name": "高力"}
+      ],
+      "sources": [
+        {"title": "SpaceX砸燃料電池大單！電源股康舒、高力、弘致今衝漲停", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02ejQ1SlRaNGg4NEVTVUh4d0tacXBPcWpSTzFzMG5hSnVMTU1NTm1QTHpmeFkwaV9tTTZJeUx4Z09CZXJUUERyUENrOXlZYzQ?oc=5"},
+        {"title": "【高力熱處理工業FY2026 Q3 法說會】總座吳俊英：客戶催擴產、產能一開就出貨", "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DeTJBYV9nSGNTaTdQbHc2SVR4bDg0U3dEb1huQkZqMzV5dFBQcFJHcFFTWEJPT2xBeE5aMUdrbkZ1TGFoeEJWeXdnM2VJRWZjV2lGM3RMeWJhZURSdHZOMVEwZmZmdw?oc=5"}
+      ]
+    },
+    {
+      "summary": "面板雙虎在年度指標展會上淡化「面板廠」定位，轉而強調CPO（共同封裝光學）與先進封裝布局；群創鎖定2027年CPO相關量產目標，反映面板大廠正押注光通訊／先進封裝作為新成長引擎。",
+      "relatedStocks": [
+        {"code": "3481", "name": "群創"}
+      ],
+      "sources": [
+        {"title": "群創、友達「別再叫我面板廠」！15年指標展會改名、顯示器攤位剩1成…台廠真能靠CPO、先進封裝突圍？", "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVGtkYmVXQnM3dWotcjlLY3A2NzlwX0tESXhrXy04MERXUFRhYmtHVmJhQVRaLXZkTHRERllkbjNvc2ZKLWh5bC1aY2Vpc0ZzMHByMjFNSndscGZxN1FpNHBFNU1ET2tIQmlMb2FqeUItVUd5b295RGN5NXNfMDVDTg?oc=5"}
+      ]
+    },
+    {
+      "summary": "報導指出輝達下一代Rubin Ultra平台快拆式接頭（quick-disconnect）用量將倍增，液冷供應鏈中的富世達、奇鋐可望受惠，顯示散熱族群在新一代AI伺服器規格升級中仍握有明確成長題材。",
+      "relatedStocks": [
+        {"code": "3017", "name": "奇鋐"},
+        {"code": "6805", "name": "富世達"}
+      ],
+      "sources": [
+        {"title": "輝達Rubin Ultra快接頭用量倍增，富世達、奇鋐液冷供應鏈受惠", "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNdDBEZzlyUW5FN1o4NHJ2cEw0bG1RbUdidHRvLXFEZGsxUzl2T0Z5M1dVdUw5YnR2UU9UQ2d3eUFXYmNKM29MX0gwREhpdmM3VUxCdVFkbWtRWm1JQkpBakpxanVDd2lZOE1GUkdTVjdaSGh5cTRIZWNuTU5HZjZUclNzTFpSZ3Y2dHR1c2tydjVrc0JBYm1FVGwyRlZ0X2R2cWwxRWJtbVAzanFaR3hIbVp3OXAxOXY1VzJ5cTc5RTB1djBuQ3ozd2Z5akRrazk0RFpGMVVJcDhjRHB6TUtwNFdWQzZXcnVrZHRnRVcxbno0QzA4dkZNODlQZUhKNFZkOEh0V3FFZ2JRUC02WkZ3a0pMZnlScS1OOXlEOXh3QjJMSGt5WUZmc0pCY1JRVVNCRko1aXB5Zzh5QzNEQ3lVUGZmU3VVc0VsR1l4eHZ1dE9taTN3UnRiRXFnUGh5QXZrWTF0ZUQ4NXJ3SmxLeS1vR3F4U2llckQ0U05XOS1mazZwWWtUeGVVcTVhdzJjM2VneGNfOWpBdVFZR3ZoRGVuTmZMeVZWZVp6Uk1VMHJManRpQTMxUXBjOVZpcw?oc=5"}
+      ]
+    },
+    {
+      "summary": "光聖法說會釋出2026年Q3營運重點，管理層表示公司真正的成長天花板並非訂單而是「光纖本身買不買得到」，點出高階光纖原料供給吃緊已成為限制光通訊模組廠產能發揮的關鍵瓶頸。",
+      "relatedStocks": [
+        {"code": "6442", "name": "光聖"}
+      ],
+      "sources": [
+        {"title": "法說精華：光聖（6442）｜2026 Q3 — 真正的天花板是光纖買不買得到", "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVHVGdTFlc0NUQmNsRExpcVgzUUlpS3dhZHUyRGJWNFpOcUs1QXZNSkRfQjdNbEhBTUpuYU5HdlFtMHlrQ3Itc29idWdVN2FFdEtNYUpkR09IbEJhd2xFbWpfay1LQndtNmU5Tl92REdnYTM2UWJGaTBHMjgyUEpkZEpDd3lyY25vVW5zNEdPbDBra01sY2c?oc=5"}
+      ]
+    },
+    {
+      "summary": "報導指出中國針對機器人設備的出口管制新規預計年底上路，可能促使部分訂單轉向台灣自動化設備廠承接，上銀等業者被點名為潛在轉單受惠者，反映地緣政治管制持續牽動自動化設備供應鏈版圖。",
+      "relatedStocks": [
+        {"code": "2049", "name": "上銀"}
+      ],
+      "sources": [
+        {"title": "中國機器人出口管制新規年底上路！上銀、富田、英業達接棒迎轉單", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9URUNPWUFPaDRIQW44a3UtaEVxcTB3Q0FKUjFuTFVwUlNfWEh2RVR2V3Ftd2tCbGJiYUd3SjNJY1lPMUE2RkRUdDV5Vlg5QWFYTkZRX0RlZlE5U1F5VDR3dFNBeEprTS13Q2pkMUlGRW95UTVM?oc=5"}
+      ]
+    }
+  ]
+}
