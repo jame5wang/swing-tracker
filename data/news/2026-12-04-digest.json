@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T23:45:00Z",
+  "items": [
+    {
+      "summary": "聯發科近期加速壯大ASIC設計服務版圖：除持續擴大夥伴陣容、攜手愛立信與T-Mobile布局6G外，也與矽光子新創Ayar Labs合作，在台積電COUPE平台完成200G矽光子設計定案，搶攻AI晶片光學引擎商機；市場同時傳出Google與Meta間數十億美元規模的TPU租賃合作持續發酵，聯發科作為Google TPU設計夥伴可望同步受惠，但其與日系車廠的3奈米車用晶片合作則傳出因大客戶態度轉趨保守而卡關、短期恐難量產。",
+      "relatedStocks": [{"code": "2454", "name": "聯發科"}],
+      "sources": [
+        {"title": "聯發科 ASIC 戰力大進化 結盟美國「光進銅退」獨角獸搶光通訊商機", "url": "https://money.udn.com/money/story/5612/9919003"},
+        {"title": "聯發科最佳策略 壯大 ASIC 設計服務夥伴陣容", "url": "https://money.udn.com/money/story/5612/9919034"},
+        {"title": "Google 奪 Meta TPU 租賃大單 金額上看數百億美元 合作夥伴聯發科有望大進補", "url": "https://money.udn.com/money/story/5612/9919004"},
+        {"title": "台積電 COUPE 平台大突破！聯發科攜手 Ayar Labs 搶攻 AI 光學引擎設計定案商機", "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mZTVJZm43WmpfcXRjT1lYZmVjNGU1QU92VXpZMlZSTjJ6Q1lWVXNvSFJ1WkZiYTlvd2tHalAwMDdIMmZUNDhYc21OS0dpNjJ1ZWtKUXpzLTJ0X0NpTGJNaHNUS0JtOVVSaTdmMjRkN2hBRk8xSTNlMw?oc=5"},
+        {"title": "大客戶踩煞車 日媒：聯發科與日企3奈米車用晶片合作卡關 恐難進入量產", "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lLXVGLW9iRE5ERXVVenB4RktEUGFGN0NRVWJ1YzFkSTJJcGdLVW5pOHJMbGszUUxlaEtidGhTYWVOU2dlXy1mYWZmdGVrcW9sNThieGgzcUR6ZURNdzB5ZHZ5bWlQN3FXYzNZbS05SQ?oc=5"}
+      ]
+    },
+    {
+      "summary": "三星傳出拒絕調降MLCC報價，市場解讀為高階被動元件缺貨格局短期難解，帶動國巨、禾伸堂等台廠被動元件股早盤強勢攻上漲停，法人同步看旺後續報價與接單動能延續。",
+      "relatedStocks": [{"code": "2327", "name": "國巨"}, {"code": "3026", "name": "禾伸堂"}],
+      "sources": [
+        {"title": "MLCC爆大缺貨！三星拒降價法人看旺台廠…華新科、禾伸堂雙亮燈「龍頭」噴6%", "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPZGx5MG9rTHBTMTFLNVpYSVRIYS1kWEZKcWhhS1c4by1TU01GemUwbzdBRkpSMHA2alY1UTFZbnNYYVVQal9UMUlLdEQtdmZtRzdPZHVfMWVOcmxXcVNsR0pTXzNTM3ZpM1RtTWFWMXo5RUNnWUdHQmZaUXhib25Fcm5uRUVvQmhsV1VFbmpzempuWEVZSTRhZURLN2RqY0xvbXFuN01vOHJXREJCLW9jNUFEelBYcmZuTVhyaFFBcTc3ZXFLRE0tSkpHb3ZfTXpLQ2l5N3lxV0U5OVF5ZW5RSUI2ZnAzVHZZaXMyT1VCZFZ3dVd4UGNCWmFjcXZxelJDX3dlWkVpLUlXRDd4eGREX0Fzdmtib2tXZFFQVHM1RG9jRFU3U3RnT3dEYWd3WWd4NVdfa3Y0cEdRR1BpZXF0VlU4YmNmWFFTdFFybG5kNzFUdGIzc0NWSFJkV0xJWktRUDY0VUtDX3hrXzZYdG9vRnZERXF2dkd6aEh4aW9IaXN5UzlCdFk4WUJkLXBRZk5ELXRoOXdn?oc=5"},
+        {"title": "焦點股》禾伸堂：開盤千張大單敲進 直奔漲停", "url": "https://ec.ltn.com.tw/article/breakingnews/5661443"}
+      ]
+    },
+    {
+      "summary": "高階電子級玻纖布（E布、低介電布）傳出同步漲價，加上Rubin平台與AWS T3放量帶動高階CCL板材規格升級，業界估計玻纖布缺貨行情恐延續到2028年；台達電今日亦因AI電源與散熱題材衝上漲停，帶動CCL／玻纖布整體供應鏈同步走揚。",
+      "relatedStocks": [{"code": "2308", "name": "台達電"}, {"code": "2383", "name": "台光電"}, {"code": "6274", "name": "台燿"}, {"code": "6213", "name": "聯茂"}, {"code": "1303", "name": "南亞"}],
+      "sources": [
+        {"title": "目標價160元！「玻纖布廠」E布、低介電布雙漲價 Rubin、AWS T3放量加速高階板材升級", "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jaUpHTnBFcEtJRHJpU201UmZBOUlKdzZlN2RnVGRqUkZRTThxc1Bja0h2eFBWcE9PS0xDUE1IbTZ0eG9xMmhGbzlOcw?oc=5"},
+        {"title": "台達電漲停原因曝光！AI電源散熱引爆行情，高階玻纖布恐缺貨到2028年，富喬、台玻同步噴出！", "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GTHRyeFk0blVFcXNPRnpySHRJUHNuV3NEOTlrNks3Y29qM3lGbGwtMHVhOXRYUjNZdXBPbF96dVNKNEx3NW4zSmVrS0JBUjhjYzNkaWRhM2NDcG5CYjJVdQ?oc=5"}
+      ]
+    },
+    {
+      "summary": "據報導，AI伺服器相關設備荒持續蔓延至上游ABF載板環節，業界人士透露目前載板交期已拉長達2年半，反映先進封裝用高階載板供需吃緊態勢短線難解，對欣興、南電、景碩等載板廠接單能見度偏正面。",
+      "relatedStocks": [{"code": "3037", "name": "欣興"}, {"code": "8046", "name": "南電"}, {"code": "3189", "name": "景碩"}],
+      "sources": [
+        {"title": "【動物農莊】鴿們聊AI設備荒燒到ABF載板 交期已拉長到2年半", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776628_KH05H03L3RIX8H7LAQN8X"}
+      ]
+    },
+    {
+      "summary": "南亞科屏東3D晶圓級先進封測廠今日正式動土，承租屏東科學園區約18.6公頃土地布局3D晶圓級先進封裝產能；公司同步公告以約19.8億元向測試設備大廠Advantest採購一批機台，顯示南亞科正積極為中長期AI記憶體先進封裝需求擴充產能。",
+      "relatedStocks": [{"code": "2408", "name": "南亞科"}],
+      "sources": [
+        {"title": "南亞科屏東3D晶圓封測廠正式動土", "url": "https://money.udn.com/money/story/5612/9918644"},
+        {"title": "南亞科公告取得機器設備（向Advantest Taiwan採購，交易總金額約19.8億元）", "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"}
+      ]
+    },
+    {
+      "summary": "記憶體產業展望出現分歧：有報導指出美光與高盛對「記憶體是否將缺貨到2028年」看法相左，美光維持長線吃緊論調，高盛態度相對保守；同時SanDisk因NAND報價轉弱疑慮單月股價重挫35%，但部分分析師仍看好其後市表現，反映市場對記憶體景氣高點是否已過仍存在明顯歧見。",
+      "relatedStocks": [{"code": "2408", "name": "南亞科"}, {"code": "2344", "name": "華邦電"}],
+      "sources": [
+        {"title": "記憶體缺到2028？ 美光與高盛唱反調", "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSnNSdjZ5RXU2ckVoTzlocUEzODUxUW42N1RTSUlKTzhNUUdrTW5lYndaY1BscU5QZDZXMEkzUmJPVllpY2pua0ZUcDNtanZZRzBjTFREMGl0dEluaDRONEpxWUVrb2xlSmpDSGxKSkliVEFMeEtBbDB2TWlhRGlYZ00wZTdIdHh2cUFMaHRUQm4wMVRKTVNpMF91aXNhd1lRQTcxRURHeHhnVzBZQlhjLXFaMmhQT3BkOURRaWNqZkduOHE3T2ZlMTdYRXI4YzNGY3ZNWHNhNVZBX1lRU19SU3JHdWpGMDc4M1lKb0dNenNHcnpGc2c?oc=5"},
+        {"title": "NAND降價疑慮 SanDisk單月股價暴跌35% 分析師仍看好後市大漲", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IMGRrM0tLeUR4RExvSmM3dExIdHVfeVBrdlotWkR6ckNtX1c5UE03UmgtdjFfY2FaVjZBenFlUEx6aWlqMUVFZnZrRko4aUU?oc=5"}
+      ]
+    },
+    {
+      "summary": "市場報導指出三星晶圓代工業務獲利轉正時點可能再延至2028年，主因美國泰勒廠折舊壓力沉重拖累獲利表現，凸顯其先進製程競賽與台積電的差距短期內難以縮小，台積電晶圓代工龍頭地位持續穩固。",
+      "relatedStocks": [{"code": "2303", "name": "聯電"}],
+      "sources": [
+        {"title": "三星晶圓代工拚2028年轉盈 泰勒廠折舊成關鍵變數", "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYi1PWmRzZDdObEZmYVBOMjdWZzVtSElwdGhxMVE2NnhWZWw0blV6WVctRDhwWFRfNlNrZGtTZkxIMF9IMTNhRnpTNEZJT25fdXZ5WWY3THRiM3dnMUd0RVVNQTZvMHk4SVhZX1hETVU5MnBKZk1ITjFRb2lLVW5SRHM1RkVQXzk4TXVvUVZB?oc=5"},
+        {"title": "Samsung 晶圓代工業務預計 2028 年轉盈 加速向 AI 及高性能計算晶片製造轉型", "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03RzJldy1Lc3l6WHRGUEx0RU8wUEJVOGNoV1RzazN2QmE3VTFfeTVtS0FPVk56MHZSdGtQQTF6WE5CWXdEOUtFWmNyOHcxbl9uSllvYWRSQjQ?oc=5"}
+      ]
+    },
+    {
+      "summary": "國際磷化銦（InP）基板供應商AXT傳出明年產能擬再擴充一倍，但交期仍長達約9個月，且已與客戶洽談調漲價格，反映AI光通訊需求推升磷化銦等化合物半導體材料供需吃緊，上游原料漲價壓力恐逐步傳導至下游化合物半導體代工廠。",
+      "relatedStocks": [{"code": "2455", "name": "全新"}, {"code": "3105", "name": "穩懋"}],
+      "sources": [
+        {"title": "AXT磷化銦基板明年拚再擴產一倍 交期約9個月，已與客戶洽談漲價", "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wYV9ta1I2V2JBZUFRMmxRMnZHTkpER2s2eVNHTV9pampSRnFlZEFXVXhFUWU2WVNHaFdHMWZqalFUbk5CUU1zWUFaZTAzV1F6TXZqZ3N3?oc=5"},
+        {"title": "AI光通訊需求推升磷化銦基板 AXT Inc年漲220%迎擴產考驗", "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNQnRDcFdtbEM2VVJoNW5Gb1h0UFJKdWJZTkZRSko2a3V3T0JuV2NwYnB4TTQ2eGEzWm01aUFmakdGN3AxWHdycW5KRTVzekNsZzVBbzlpU3FpcDY5QTIxSTFPTlMtRFo1SWNUZ3JmRnpKdzRKVTEzOHJIUExIVXBxdFVUQ2pfN1h6NmdHTHhZRWkyVExLRGhoR3hYY2NoWTV5RVJJV0xoNXc0cUFhSUtXeWJvVkZQbVJkU1RXVlc3Uy1wX1NPOEtkRzdFcU9oYXhiSTU4WFF0b2pXNWVXY3J0ZFp2WHFzNDRaZlJYa2lFVzdUdlRvc0JCeVhnOWN0Rm1pUkpWR1pUd2hUenkyZXVOSzJMVlNyVWltWGhkcTcwZnd2ZnlUOWRjbE1ySHU1Q0NuR1FwV0Rac0ZJczVUam9oNEJiVmZET2VZX2kyV0c5WWZjSURYSVVXSDN3RmpWdw?oc=5"}
+      ]
+    },
+    {
+      "summary": "華通股價因波動觸及「注意交易資訊」公布標準，依規定公告近期財務數據，顯示最近一個月合併營收年增近25%、稅前淨利年增逾58%；此公告屬交易所要求的強制揭露，並非公司主動釋出利多，投資人仍須留意後續列為注意股的量價變化。",
+      "relatedStocks": [{"code": "2313", "name": "華通"}],
+      "sources": [
+        {"title": "【公告】係因華通有價證券於集中交易市場達公布注意交易資訊標準，故公布相關財務業務等重大訊息", "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%BF%82%E5%9B%A0%E8%8F%AF%E9%80%9A%E6%9C%89%E5%83%B9%E8%AD%89%E5%88%B8%E6%96%BC%E9%9B%86%E4%B8%AD%E4%BA%A4%E6%98%93%E5%B8%82%E5%A0%B4%E9%81%94%E5%85%AC%E5%B8%83%E6%B3%A8%E6%84%8F%E4%BA%A4%E6%98%93%E8%B3%87%E8%A8%8A%E6%A8%99%E6%BA%96-%E6%95%85%E5%85%AC%E5%B8%83%E7%9B%B8%E9%97%9C%E8%B2%A1%E5%8B%99%E6%A5%AD%E5%8B%99%E7%AD%89%E9%87%8D%E5%A4%A7%E8%A8%8A%E6%81%AF-%E4%BB%A5%E5%88%A9%E6%8A%95%E8%B3%87%E4%BA%BA%E5%8D%80%E5%88%A5%E7%9E%AD%E8%A7%A3-080611916.html"}
+      ]
+    },
+    {
+      "summary": "繼黃仁勳日前赴美國參議院銀行委員會作證後，外媒進一步報導此次輝達輸中AI晶片許可爭議恐牽涉川普政府本身；加上美國期中選舉後民主黨重掌國會、取得傳喚權，後續是否擴大追查、衝擊對中AI晶片出口政策走向，為台股AI供應鏈增添新的不確定性。",
+      "relatedStocks": [],
+      "sources": [
+        {"title": "還有內情 輝達風波恐涉川普政府", "url": "https://tw.news.yahoo.com/%E9%82%84%E6%9C%89%E5%85%A7%E6%83%85-%E8%BC%9D%E9%81%94%E9%A2%A8%E6%B3%A2%E6%81%90%E6%B6%89%E5%B7%9D%E6%99%AE%E6%94%BF%E5%BA%9C-224749801.html"},
+        {"title": "輝達稱黃仁勳捍衛國安　民主黨接掌國會握傳喚權", "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E7%A8%B1%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8D%8D%E8%A1%9B%E5%9C%8B%E5%AE%89-%E6%B0%91%E4%B8%BB%E9%BB%A8%E6%8E%A5%E6%8E%8C%E5%9C%8B%E6%9C%83%E6%8F%A1%E5%82%B3%E5%96%9A%E6%AC%8A-223025016.html"}
+      ]
+    },
+    {
+      "summary": "美股費城半導體指數稍早一度衝上萬點歷史新高，帶動台指期夜盤同步走揚逾239點；與此同時市場傳出AI技術進展恐威脅傳統加密演算法的疑慮發酵，比特幣單日重挫逾12%、創近兩年新低，顯示資金在AI敘事帶動下於科技股與加密資產間出現明顯資金排擠效應。",
+      "relatedStocks": [],
+      "sources": [
+        {"title": "【盤前】比特幣慘跌費半飆漲3.9%！台指夜盤漲239點　台股今拚續攻", "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E6%AF%94%E7%89%B9%E5%B9%A3%E6%85%98%E8%B7%8C%E8%B2%BB%E5%8D%8A%E9%A3%86%E6%BC%B23-9-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E6%BC%B2239%E9%BB%9E-%E5%8F%B0%E8%82%A1%E4%BB%8A%E6%8B%9A%E7%BA%8C%E6%94%BB-222300537.html"},
+        {"title": "AI威脅加密技術比特幣暴跌12％！美股費半破萬點、台指期夜盤漲239點", "url": "https://tw.stock.yahoo.com/news/ai%E5%A8%81%E8%84%85%E5%8A%A0%E5%AF%86%E6%8A%80%E8%A1%93%E6%AF%94%E7%89%B9%E5%B9%A3%E6%9A%B4%E8%B7%8C12-%E7%BE%8E%E8%82%A1%E8%B2%BB%E5%8D%8A%E7%A0%B4%E8%90%AC%E9%BB%9E-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E6%BC%B2239%E9%BB%9E-221359497.html"}
+      ]
+    }
+  ]
+}
