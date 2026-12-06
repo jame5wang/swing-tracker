@@ -1,0 +1,458 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-06T23:45:53+00:00",
+  "coversWeekend": true,
+  "items": [
+    {
+      "summary": "輝達董事會調查執行長黃仁勳與新加坡Megaspeed前高層、內部員工的關係，以及是否涉及出口管制違規，導致公司無法如期申報第三季10-Q季報並坦承內控存在重大缺失，美股AI類股上週五重挫（輝達單日暴跌近7.8%，AMD、博通、甲骨文同步跌逾7%，市值蒸發逾2800億美元）。美國司法部週末證實相關調查尚未結束，加上先前傳出的晶片走私疑雲延燒，專家開始擔憂聽證會風波若進一步發酵，恐波及台灣ABF載板、封測、散熱等輝達供應鏈廠商的接單能見度。",
+      "relatedStocks": [
+        {
+          "code": "3037",
+          "name": "欣興"
+        },
+        {
+          "code": "8046",
+          "name": "南電"
+        },
+        {
+          "code": "3189",
+          "name": "景碩"
+        },
+        {
+          "code": "2383",
+          "name": "台光電"
+        },
+        {
+          "code": "6274",
+          "name": "台燿"
+        },
+        {
+          "code": "6213",
+          "name": "聯茂"
+        },
+        {
+          "code": "6672",
+          "name": "騰輝電子-KY"
+        },
+        {
+          "code": "8039",
+          "name": "台虹"
+        },
+        {
+          "code": "1303",
+          "name": "南亞"
+        },
+        {
+          "code": "2368",
+          "name": "金像電"
+        },
+        {
+          "code": "4958",
+          "name": "臻鼎-KY"
+        },
+        {
+          "code": "2313",
+          "name": "華通"
+        },
+        {
+          "code": "8358",
+          "name": "金居"
+        },
+        {
+          "code": "8021",
+          "name": "尖點"
+        },
+        {
+          "code": "6727",
+          "name": "亞泰金屬"
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控"
+        },
+        {
+          "code": "6239",
+          "name": "力成"
+        },
+        {
+          "code": "6147",
+          "name": "頎邦"
+        },
+        {
+          "code": "6451",
+          "name": "訊芯-KY"
+        },
+        {
+          "code": "2449",
+          "name": "京元電子"
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐"
+        },
+        {
+          "code": "3653",
+          "name": "健策"
+        },
+        {
+          "code": "3324",
+          "name": "雙鴻"
+        },
+        {
+          "code": "8996",
+          "name": "高力"
+        },
+        {
+          "code": "6805",
+          "name": "富世達"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
+          "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
+        },
+        {
+          "title": "Nvidia delays its 10-Q and reports material weaknesses in its financial controls, citing the Huang investigation",
+          "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+        },
+        {
+          "title": "輝達跟黃仁勳未涉犯罪？美司法部：調查未完",
+          "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E8%B7%9F%E9%BB%83%E4%BB%81%E5%8B%B3%E6%9C%AA%E6%B6%89%E7%8A%AF%E7%BD%AA-%E7%BE%8E%E5%8F%B8%E6%B3%95%E9%83%A8-%E8%AA%BF%E6%9F%A5%E6%9C%AA%E5%AE%8C-215959698.html"
+        },
+        {
+          "title": "黃仁勳恐再度下台？專家揭輝達3大變數 憂台灣供應鏈遭波及",
+          "url": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%81%90%E5%86%8D%E5%BA%A6%E4%B8%8B%E5%8F%B0-%E5%B0%88%E5%AE%B6%E6%8F%AD%E8%BC%9D%E9%81%943%E5%A4%A7%E8%AE%8A%E6%95%B8-%E6%86%82%E5%8F%B0%E7%81%A3%E4%BE%9B%E6%87%89%E9%8F%88%E9%81%AD%E6%B3%A2%E5%8F%8A-214733804.html"
+        },
+        {
+          "title": "黃仁勳認輝達晶片遭走私！不敗教主點名「這類台廠」最危險",
+          "url": "https://tw.stock.yahoo.com/news/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%AA%8D%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E9%81%AD%E8%B5%B0%E7%A7%81-%E4%B8%8D%E6%95%97%E6%95%99%E4%B8%BB%E9%BB%9E%E5%90%8D-%E9%80%99%E9%A1%9E%E5%8F%B0%E5%BB%A0-%E6%9C%80%E5%8D%B1%E9%9A%AA-103757763.html"
+        }
+      ]
+    },
+    {
+      "summary": "OpenAI首度公開自研AI晶片Jalapeño的實測數據，宣稱推理效能優於輝達新一代GB300（台媒報導對比對象為GB200），該晶片由博通協助設計製造；此舉被視為輝達最大客戶之一加速自製晶片的警訊，若未來擴大自製比重，恐牽動現有晶圓代工與先進封裝訂單的分配版圖。",
+      "relatedStocks": [],
+      "sources": [
+        {
+          "title": "Jalapeño first results",
+          "url": "https://openai.com/index/jalapeno-first-results/"
+        },
+        {
+          "title": "OpenAI lifts the lid on its in-house Jalapeño chip - with benchmarks claiming it beats Nvidia's GB300",
+          "url": "https://www.techradar.com/nz/pro/openai-lifts-the-lid-on-its-in-house-jalapeno-chip-with-benchmarks-claiming-it-beats-nvidias-gb300"
+        },
+        {
+          "title": "輝達該擔心嗎？最大客戶OpenAI開始自研晶片 推理效能高出GB200近一倍",
+          "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E8%A9%B2%E6%93%94%E5%BF%83%E5%97%8E-%E6%9C%80%E5%A4%A7%E5%AE%A2%E6%88%B6openai%E9%96%8B%E5%A7%8B%E8%87%AA%E7%A0%94%E6%99%B6%E7%89%87-%E6%8E%A8%E7%90%86%E6%95%88%E8%83%BD%E9%AB%98%E5%87%BAgb200%E8%BF%91-%E5%80%8D-215004012.html"
+        }
+      ]
+    },
+    {
+      "summary": "輝達GTC大會聚焦下一波成長引擎——實體AI與機器人，並展示可大幅降低資料中心耗電的省電方案（號稱可抵消100座核電廠用電量），同時揭露搭配CPO共同封裝光學的散熱實測成果（萬顆GPU實測可降溫15度）。台達電在電源與液冷、波若威與日月光在CPO測試環節可望同步受惠，高力則另傳出拿下Bloom Energy大單。",
+      "relatedStocks": [
+        {
+          "code": "2308",
+          "name": "台達電"
+        },
+        {
+          "code": "3163",
+          "name": "波若威"
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控"
+        },
+        {
+          "code": "8996",
+          "name": "高力"
+        }
+      ],
+      "sources": [
+        {
+          "title": "黃仁勳GTC揭供應鏈新方向！實體AI、機器人成關鍵 鴻海、台達電等6檔台股早布局",
+          "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPRjBVbm1mUHFMaDl6U25qTW9lTzVHTnpLeGU0d0Y2eXpUQkh4T3htcWlNVHNWMlh4TDJNQUpOUkFGb3JudDBTblhnNFJVZnRQbEtLMHFGMTF1MnhZMmwxTDlVSUc1V0xRUEZwTTdvSVR3eUUybDU1clpXeVRpSGV3U3pVVUdid19nTF9TSGxmdGRuVnpYRzZJdlE5VmhPN0xuam03bkJDdDZfZVRYX3BHYzV0bmYxYXVyT2ZZU3VMTWJZbHlSSjBoZUlfUHIySVNBcG1LQWRNSnpJclliNmlaVFdyNGU3cFE2aTNrVlBPQTVVTllvSU1xYjBfcUxOZ0pBZ3BIUFJaSmoxZkl2Rmpzc2F2Q0JoQXlsMVhwT1p4Q0Y5WHhMU1JUODdDWDhJdjVNa0dlSWViempzWjNuYkpvZW1ncENJeG14Sm54V253VW5jam9yLVpRMW9CYmsxdzNvWkR3bmt0VXYtdG5aelU5dEptaWhkSktsX29KdHI2a3JJT2tKSXdkcFVNOUc3LTc2R3M4b050ak0yaUpfT1hyMnVvSWFqTzRDS1l6QXM5OW9HUnk1S3kyMm9lMlhoS0QzN2Qya0xJeG56RGlFU2VpMw?oc=5"
+        },
+        {
+          "title": "千顆GPU缺電淪擺設！輝達GTC祭AI省電絕招「可抵100座核電廠」 台達電等3台廠搶攻電源、液冷商機",
+          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOVXlBT29RcGhrX0Q5V0ZKZldDcE1NN21xRFhoNUpRMWY1Q3RHSnR5QUxlUUNfMEpYQXVEbTRRUndLUTZUak1EUU9KNjVhT1RSM2wwZTRQVGFrSEJUSFlVSXY5em1laGFZdEdKNUN2NWFYYTNSYzl0UHdZT21BQkNlMVJFa29XSHdQMUNHc1hDcFBSMkVxbVkxc3JYN3BxODZUMFp3TEJvYWRtMWtfNmxUeXFkMF9jQ2FzMnRfbnUxdGdTV3lYb0JZVVhVM3lRejJ1QVlfTDJCZWF4QTlpMnEwYUVjeno1MmFsNm5taVhrWHliSS04T2p0YjZTNndRbTJreDltd2xsbzVueGFWckRvTmpzRUpONnpOMmFfREtkX0o5U3Y2TnI4MVFuV29Cc2xjM1c1V0NGcFNjQy1vZ2d0cXA2WFdoNUg0M1dHTUVWMjBXN0o5bVBVZ0hLZ3hWZE5McmRQZ1hFckE2V2k3TWJwdmxjdTFybmhUak5ZamlDZXl0dDh2VEs5Q0dMNlE1VFZwWHVkUGtDcG50YkVyaDUzZ2RhVndDdVpiM1BmUVFiY21zcmVBdmNpekhPOVFqS1FWWlp5R01TTzY4ZHd4X0RNamFWN3FaU0hNTTEwWnY2QQ?oc=5"
+        },
+        {
+          "title": "輝達GTC揭CPO實戰成果！萬顆GPU實測降溫15度 鴻海、波若威、日月光等4台廠分工曝光",
+          "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxQbWJxVDR6N29HWUxhMlE5ekpMNVdzeWpUc3ZjVTEwdUszMkxONXA5VElqWUJDTUJKd09WNXQwSTJyU2J6V3pBNVRvMTNmZEc0bko4aFZQNHVSM1p0d3VFeUZkcFI5RkEyU0NEOHJlOEU2ZXN6T1Z1Z0s1eWltWl8wNEZzWkN5NTI2eDYxTjBqRG8tTzFWN0h5WURWSEZtb0FETGJrekllZHFjRmxYVzFfdVllT1Z3OGVpWXJwZTlicjRaOW9jempwcThQWG1iSndXOUV5U2tXYTFXbzVPYkpfSldQeWVnY1Qwa2FLMFhIRDM5VWVzM1IxS19Cc1NURFowVFRxdnppaDJiV1FELU54bUcxRXpTY3VXdnlUR1VQNndwMGNNVzcwMFlLTGJDdHEwdGRBVnRoRUVYYmgzLUdQYVJreEhEZ1NzNE9rcjR3Q0ZnU1VzajgwQi1KN2ZNbmdmU1JMLWQ4Z0M0blBLVDJNdEVpcGYzWTlkMG9WTm1uRWtDWHhNb1VFZVFOTlNQTHFHdkVYV0pYSE5yT0NseWhnSkNza1BnRFJHclBzbVd4RkRTdnU4aEYzbnRfbmFSZjlmY2Jva0F4aldHUFhL?oc=5"
+        },
+        {
+          "title": "【個股分析】高力：Bloom Energy 大單助陣，高力成長動能可期",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXZ08wUDNBMHk3NThYdGcyQ0tUWE1hSk1Qbkw2MDZ0dkVFS24waV91NnhMd3hGU1N0WWVrWnJfRU5FeUx2ZXVDcWdER01SMnBCSHdsQWZFUjlIdw?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "日月光旗下福雷電子宣布投資1158億元擴建高雄高階AI測試與先進封裝產能，為「根留台灣」規模最大投資案之一，已獲經濟部核准；法人並指出日月光CPO封裝測試明年可望放量，加上英特爾力拚EMIB-T先進封裝量產，日月光與欣興可望同步受惠訂單外溢效應。",
+      "relatedStocks": [
+        {
+          "code": "3711",
+          "name": "日月光投控"
+        },
+        {
+          "code": "3037",
+          "name": "欣興"
+        }
+      ],
+      "sources": [
+        {
+          "title": "搶攻AI商機！日月光旗下福雷電子砸1158億元 擴建高雄高階封測廠",
+          "url": "https://news.cnyes.com/news/id/6680438"
+        },
+        {
+          "title": "日月光 CPO明年放量",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tTm96NDhUR2dkNXhHejRNLWpQYUFCNkFLcnpENkh6TUxRaVpuZ3c3WkJuXzkyQ2ptanRyOUZpQlFWTnV2UU13QjBEZzB6YWdWQXJYSjVzTGFmMDg2VW1V?oc=5"
+        },
+        {
+          "title": "英特爾 EMIB-T 拚量產 日月光、欣興有望受惠",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TN2g5RWFERE1SSFVKdWdQREJjX3NHZnhzcXg2S3VDbEtZalRYYmxvSEk2ZXUwc1dZRVdJRHJ6X2k2bGViVzFRSVZ3MGEzeEdIVzNxc1BVYmxCNkQxdVR5WmNSWV8yNU91RXlKelhub2RZV2FU0gFfQVVfeXFMT3hjaERNcVNkVDZNY2d0OHpxaHNBSnVzbDVtZEJnaEtDdjhDRkU3SU5qcjZkVnRMajJsOFNCU3ktLUlLTFJ5aDQxNm13V0Q5WTNyMW5tRjBTUlZJT25KenM?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "欣興砸百億元於湖口購地擴產高階載板，南電則表示明年首季「淡季不淡」將持續擴產，法人估第四季毛利率可望站上3成，反映ABF載板供需吃緊格局未變；市場同時關注三星電機藉輝達基板供應鏈重組切入高階載板的競爭態勢，能否威脅欣興、景碩既有市占。",
+      "relatedStocks": [
+        {
+          "code": "3037",
+          "name": "欣興"
+        },
+        {
+          "code": "8046",
+          "name": "南電"
+        },
+        {
+          "code": "3189",
+          "name": "景碩"
+        }
+      ],
+      "sources": [
+        {
+          "title": "欣興砸百億湖口買地，因應持續擴產高階載板需求",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4zQ3pURFQ5U0hJTnk3aGlLUXdCOGNxNENiUUNzbW9uZzl6R3RhWFlJQ0dOa3E0cEZOOFFidDZoVFZuQ0diak1LdlZoNTc?oc=5"
+        },
+        {
+          "title": "南電營收暴增89％、連2月刷新天花板！ABF明年仍缺貨 法人估Q4毛利率突破3成",
+          "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNVmc2LU9fY29KUWpuWXhvY0JwTU5KYXB3ck1RTVExNV81bG1ZejlOdGRjSFNCbW5sSDhyM05HVE11TWkyQ1hIVVRKNVlCOVdFSTFxNTFnZ3ZWdTdaU2VsQUo5U3ZHMTRhNFQ3VnJWX3BzSmpKaUhkdlhOSTF4VlpCX3BVTV9KYnp3TXE2SGZIcVFSYWROSnJNR2ppUC1YTDhhZnN3VzVjc0JRMWRINm9JUTNHZVJxUTE2ZDl4alVXa2dTN3ZnLS10ODFPWGs2T01NcHRlSVF2bTlhY1NCQUVQY3owZjdMd0ZyRnp1QUtYbHg1eTNwYmUyaWxqVWtsNXhGa2JySk9JWG1WRnJUcUt5NVBucFp0blNnempMbGVpWkhKWnFkN1FheTdnU2VTdUxNb2pyQjRsS1JYS3NDM1BjbGZfalN6V0l6RWdrV1p1dWUwSF96SXBuLTd3UmFheHRtc3BqRV92TnhDaFJaYXVkcjM4U2pkdVIzdFp4T2Q2Q0RtcTROZGRpRzA0S3M4V0xJRHdRNUNNbHJRM0lKMTZfazJMT1dCelQ1UWlzcnZjOA?oc=5"
+        },
+        {
+          "title": "三星電機受惠NVIDIA基板供應鏈重組 能否跑贏欣興、景碩成關鍵",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776847_NLO72TOV59Z8DL6ROZEV7"
+        }
+      ]
+    },
+    {
+      "summary": "業界預估2027年CPO（共同封裝光學）出貨量將較現在暴增7倍，台廠積極搶進「亞微米」新藍海；市場也傳出蘋果布局光通訊可望帶動CPO需求快速崛起，大立光FAU（光纖陣列單元）同步進入驗證、逐步擴產，可望打入CPO相關光學元件供應鏈。",
+      "relatedStocks": [
+        {
+          "code": "3081",
+          "name": "聯亞"
+        },
+        {
+          "code": "6442",
+          "name": "光聖"
+        },
+        {
+          "code": "3363",
+          "name": "上詮"
+        },
+        {
+          "code": "3163",
+          "name": "波若威"
+        },
+        {
+          "code": "3008",
+          "name": "大立光"
+        },
+        {
+          "code": "4979",
+          "name": "華星光"
+        }
+      ],
+      "sources": [
+        {
+          "title": "銅退光進大爆發！2027年CPO出貨狂增7倍，台廠搶佔『亞微米』新藍海",
+          "url": "https://news.cnyes.com/news/id/6680299"
+        },
+        {
+          "title": "蘋果攻光通訊有望帶動CPO快速崛起 鴻海將成大贏家",
+          "url": "https://tw.news.yahoo.com/%E8%98%8B%E6%9E%9C%E6%94%BB%E5%85%89%E9%80%9A%E8%A8%8A%E6%9C%89%E6%9C%9B%E5%B8%B6%E5%8B%95cpo%E5%BF%AB%E9%80%9F%E5%B4%9B%E8%B5%B7-%E9%B4%BB%E6%B5%B7%E5%B0%87%E6%88%90%E5%A4%A7%E8%B4%8F%E5%AE%B6-214743664.html"
+        },
+        {
+          "title": "FAU驗證大立光逐步擴產",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LTXYxYXJJeVpxXzVuQUY1aU9HSnBuMzh5YUlWNW1lNURFTkRCRjdWY1h3aVZWNkhBdEh4bHdVMl9WTy1YU1JHUEZzSnZhaFBfZzV1bjQ0V3MxQUdhVmhUSWx3QkZMWmtXOEZR?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "聯茂傳出已通過輝達Vera Rubin交換器板材認證，董座並透露公司在Google TPU用CCL材料市占估逾半、訂單做不完；另有報導指出高階玻纖布缺貨格局延續到2028年，12月報價單月再狂漲3成，反映CCL／玻纖布供應鏈漲價動能持續。",
+      "relatedStocks": [
+        {
+          "code": "6213",
+          "name": "聯茂"
+        },
+        {
+          "code": "2383",
+          "name": "台光電"
+        },
+        {
+          "code": "6274",
+          "name": "台燿"
+        },
+        {
+          "code": "1303",
+          "name": "南亞"
+        }
+      ],
+      "sources": [
+        {
+          "title": "聯茂6213，傳已通過輝達Vera Rubin交換器板材認證",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GRFVVUGtQTWxNTHhKSjZYVDRscmpES1BkaUVTbzdha0t4bVR5SEZ6ZWVrNExENG9HY0ZvNDdObWFGWWxfTFNlU2toWTJvV1BscjhHU19HZHY?oc=5"
+        },
+        {
+          "title": "單季狂賺40.47元、營收暴增226％！這「CCL大廠」Google TPU材料估拿下逾半市占聯茂董座喊訂單做不完",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EN0hNb2Y4MkR6Mi1EMzVTamVuUzJ6Z2tSbUdlWXF3cFVNSHhSNzA0dHMxRkhaSVQ1aTVmcGRNN2pjV3l2ejlncnhLZw?oc=5"
+        },
+        {
+          "title": "高階玻纖布缺貨到2028年 12月報價狂漲30%！「這大廠」目標價上看160元",
+          "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNdEVwMnBhci0tcElNZml1SmdfalRKbzlGQU0wSEV3UV8yMHE2WmpTUG9RdEVrQTJrODdPRGZ4TFlER1dUYTJ0WGhQUkF0R0U2Y2p0dzZJYkxmQ2FXOFdBcGE5OVlIQ2RxQmc1MHlpT1NRUkJFRmNoY05Lc3c5aXJ2Um5BU2FZa1lpMHBnU1JlNGdiMW9ZZzloVFE0aWZNUmpFbi1CckZfLWNRZmJrTEgwTTB6a09YU1VrS1JZdDREQlFWYS1oQXYtWlowd0ZvQUU2NzV0OG1pLTZmb1FZLTRLLVVTRGZ5UjlPRVFiZVBqUHZlc05KMW9ZWnhua3J3RGlkY1dnc1RzVDgtV01oc2RDQzF2dFNXQURQZGl6N2Zmck9Qa1F0ZkZlNGhhaHR3ODVsS0VLcy1RNEwtaTBGYllnMFdhNGVHSzZLaTd6RThyc2N0dXRLU0dTcFotNlBGWTZaOURYYy1HRkltN3Q3SFhtTkRudTlfY09aR0E?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "被動元件缺貨行情延燒，國巨、華新科調高MLCC報價逾九成，急單甚至須以數倍價格才可能有貨，顯示先前市場傳出的被動元件漲價預期已正式兌現為實際報價調漲。",
+      "relatedStocks": [
+        {
+          "code": "2327",
+          "name": "國巨"
+        },
+        {
+          "code": "3026",
+          "name": "禾伸堂"
+        }
+      ],
+      "sources": [
+        {
+          "title": "被動元件漲價潮又來了！國巨、華新科調高 MLCC 報價逾九成",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yS2xFTUFyZTJUWnd3MHZNZ3VjNFRCZkNaWEhUX2MtaEtLQmZZSTMzc2phT2kyZzFTV2N5UWVfTU9wMUh0MkduV2lxQXI?oc=5"
+        },
+        {
+          "title": "MLCC太缺！ 國巨、華新科漲價逾九成 急單恐須開出數倍價格才有貨",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMXJJeUJzaTliMk1TYm0xUHNSaUxuMkt1TWYxcmw2RzVvM29YdDZMUE5RaFhsY25LUVFYektjbWdOYVlIZjJHZ0dyNVRZLS1md1BTNTl30gFWQVVfeXFMTUMxckl5QnNpOWIyTVNibTFQc1JpTG4yS3VNZjFybDZHNW8zb1h0NkxQTlFoWGxjbktRUVh6S2NtZ05hWUhmMkdnR3I1VFktLWZ3UFM1OXc?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "聯發科傳出操刀設計的Google第九代TPU將率先採用英特爾先進封裝技術，且Google TPU v10傳將導入512GB HBM5，顯示聯發科在ASIC設計服務版圖持續擴大；公司並與一家AI通訊獨角獸策略結盟，目標2027年AI相關營收超車傳統手機業務。",
+      "relatedStocks": [
+        {
+          "code": "2454",
+          "name": "聯發科"
+        }
+      ],
+      "sources": [
+        {
+          "title": "英特爾先進封裝設計定案 傳聯發科操刀的 Google 第九代 TPU 率先採用",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONGxUbVA4WGZNU2VxdXd6cTdweDRlSm5ETTl5QTF2VVhEa3Y1ZUF4ajNaS3NXTVNHNzVVcVNMYklXUGtpMjNWemthLUdZZ3JYcnNDSEQzcjR0NjR0MUV2Q21jdl92eTNGd3JmQldBc1dDNmpXd1RDaVg3QjZjT3ZSbVRCcDJTRi03d1NSMEdaeWvSAV9BVV95cUxPQUpHU0UtT2JPQWxQSzdUNG5fUy1UdVpoX042ZlpRYXVyc0ZYSF8wLWxUOWJJeDFWM0pTQ1BtY2JUWG8wN3pzUWNocFdIbEFaV3lFLTE0NEs4Wk1OTXRPSQ?oc=5"
+        },
+        {
+          "title": "聯發科或成合作夥伴！Google TPU v10傳導入512GB HBM5",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX3RlMzNsRTVMb2UtYlZFa25sTFMtNk9xSm5WNXRWQVI4ZGtyU3J0SmpiSU5ZNWFpVnBGRVdmOTdzSG0zWW1qdFlXUHhUXzd6OU10bzBXMHRfbjBxOGRFRUpnRFV3cHVLNFJZTHpsaUg4SmlGelB5eFIybFlQM2k1Z0xRMA?oc=5"
+        },
+        {
+          "title": "聯發科結盟MU通訊獨角獸！AI營收2027年超車手機 本土投顧喊破5千",
+          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOUC1ZSjM5Y2dvRDR5MUJlZ2dQNUdMeUhKNHlnbkhaSU8xMENmSng3UktzUmpORmlWQTZmdWFPMmZEUFE5MlNzLUdrQ3daMU9aNmc3TFJhYjdfRUhTVjBxYkdOUlEya20xQ2FUbnFIX2ZpTFRoZUh1NktCN2daQmJuNnBUcHJiOU01elhsRjRWSFktMHlkclJ1bXYyZEZGckxWTXZrZmxEcnVZa1FrMVJjaERJWEw4cDc1M2ZleTB5VjFxRVMtWjFwZEFNT2oybGgyTWdRZTdMV3VrdDVxNGdoRGRDNTRkSURVam1GcVlSd21NM0d5cFVvTzNhZm9oREE3dzZnemw4LVdHckVaT096X24xM014d2pfaTVLU2NJUFRBRXMtWFo5aDRkejU3MElmbm40TXlNU3FnVHQzb1N6MTVlOTFzRVpNS081aVprM2ItZW93WHdaYjRCS183aHlhZ0FmU2czbU9nMEtrTFdoTk1nbmJ0SjFxUFhUdWJCR1N6QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "群聯財報會上看好明年NAND供需依然吃緊、營運可望持續成長，但同時有報導指出Bernstein示警記憶體漲勢出現降溫訊號——NAND晶圓合約價本輪缺貨以來首度下跌，機構並看好2027年DRAM表現將優於NAND。另有報導指南韓記憶體廠技術優勢恐只剩2至3年，中國大陸記憶體廠加速擴產威脅既有市占，SK海力士在NAND漲價與設備投資進度上也被指落後同業，記憶體供需格局呈現多空交織訊號。",
+      "relatedStocks": [
+        {
+          "code": "2344",
+          "name": "華邦電"
+        },
+        {
+          "code": "2408",
+          "name": "南亞科"
+        },
+        {
+          "code": "8299",
+          "name": "群聯"
+        },
+        {
+          "code": "5289",
+          "name": "宜鼎"
+        },
+        {
+          "code": "6531",
+          "name": "愛普"
+        }
+      ],
+      "sources": [
+        {
+          "title": "明年NAND更缺，群聯看營運續成長",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWmJmZFQtazRWTkQ5U1pfM0NyZ1Z0VnAtTFdSOXEydlZTdERLUTFBejUtWmEyRHlpNGU1WHJIWXJabFBaQVNYSjc3d04xVm96V0thS0tpSHZ0NF90UDBFWjQ2NnVqS2JXUXRBUXhLN2xlMEpIcjZ3elMyelV0Rl9iWjNkQ0E3SXJZYU9NRGs2U2s1N3Nid3dJSUQ5cFlyVVdoejJsTXVHN2dDd1N6TnBKQ2haVlRSNWs3SWluM1J0S0lWa2V6bU13UU9rT0ZwbkN2YVZDRWFBbFNuVjc4SllRNlc1Tm9HLWV5UV9wenpJMFNCUQ?oc=5"
+        },
+        {
+          "title": "Bernstein示警記憶體漲勢降溫！NAND晶圓合約價首跌、2027年看好DRAM勝過NAND",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBES0V4Q1V5aE01SEowQ0hwTVdvYVcwM2ZBb244UUE1MERyZWFwU1I2UjZxNFRDU2dVc2FjX3VXZ3FzVld6LVJNQy13enV2clU?oc=5"
+        },
+        {
+          "title": "韓記憶體優勢剩2到3年 NAND快被追平",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNnV3R1ZScUw1TVdHN1djLXp1M1ZuQkZ6THBfb2RJeG1PbWdHQ01hS1I4M01CYVRBbXlGRFg3dEc5d2dLcHVnY1FzekctbnVyZjVhTTB0VGl2MmthQTRiaWxqVlFqeHVDeUltMGFmLU5Ibk1fTFdzSGI1UktrcnN0Y20xWUVTaDFZb0xfOTVnNjRMeGhPSUd2dnZXdlZaVWxseENoYnYwU0czTkJkSTNtV1lrZ0NCOEt3c3FnMUdDaTlsNkVkTXk4a2VSMW5laTc4SE9pUTlSdU9KMktSMDcxLWE3MGI2c180NURkTHRFSk1hanNXT1hONg?oc=5"
+        },
+        {
+          "title": "中國記憶體狂擴產 三星顧問憂被搶1成市占",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOVUlQRUlqQWdNQW95RW00SXo4NDE2SlpyczllMFduQk5Cdm5JM3V4VldYcldZNU9hQk5rOW5CUDYzTzZyWmx1MGdtRnpkQzdUZnc4RUFvXy1HcjdnM0s4X1picjlhZGszTHFYbU8yeURlR0otR1p0ZFZqb0NMRm9kZ095WWE5X1N4Wm5MSTFDcnRXNWFGTzVNenQ0Y0lGelZIOWJlR05rdG5zTTZvN1BKRUdDcF8wTVNlZFIxM0R4N1NXT2JqRG0xRUw4SW5fWmhqVUdVSHNOZERRNjJ1Vk5TMjlLWVVRMFBPbEMzQTZhcEIyVDQwY2RGbnVIbkY2T3VpVWU2cXJVc0wxU19XX3VLWXNtaGZVZ2VldmRObTctd3VsdzVNaHd1b3ZZa1BHQQ?oc=5"
+        },
+        {
+          "title": "NAND漲價潮SK海力士沒跟上？ 售價、設備投資與製程轉換均落後業界",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777090_B6WLT3P9LB4AMYL3S4S1Y"
+        }
+      ]
+    },
+    {
+      "summary": "臻鼎前11月合併營收已站上2000億元，公司並規劃2027年前再增10座以上新廠，顯示AI相關三大業務（載板、高階PCB等）帶動的擴產動能持續加溫，營運添動能。",
+      "relatedStocks": [
+        {
+          "code": "4958",
+          "name": "臻鼎-KY"
+        }
+      ],
+      "sources": [
+        {
+          "title": "臻鼎前11月營收站上2000億元 2027年前再增10座以上新廠",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777146_YKC2HEPS3X2XPP7D92S1Z"
+        }
+      ]
+    },
+    {
+      "summary": "穎崴傳出同時拿下兩大AI晶片廠與四大CSP業者測試訂單，探針月產能目標明年上看1,400萬針，產能規劃大幅提升；華邦電則傳出矽電容業務躍居第二成長曲線，靠長約大單可望帶動2027至2028年營收跳升，為傳統記憶體本業之外開闢新成長動能。",
+      "relatedStocks": [
+        {
+          "code": "6515",
+          "name": "穎崴"
+        },
+        {
+          "code": "2344",
+          "name": "華邦電"
+        }
+      ],
+      "sources": [
+        {
+          "title": "穎崴通吃兩大 AI 晶片與四大 CSP 訂單 探針月產能明年上看1,400萬針",
+          "url": "https://money.udn.com/money/story/5612/9922197"
+        },
+        {
+          "title": "華邦電矽電容躍第二成長曲線 長約大單助力2027~2028營收跳升",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777111_BKS0PVJD2SEY800K97N1O"
+        }
+      ]
+    }
+  ]
+}
