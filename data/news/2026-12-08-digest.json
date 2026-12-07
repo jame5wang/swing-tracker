@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-07T23:42:55+00:00",
+  "items": [
+    {
+      "summary": "輝達晶片走私案持續延燒：深喉嚨報導前技嘉人士爆料買家以三層轉賣手法，將搭載輝達晶片的整機繞送中國，黃仁勳稍早也改口承認「整機遭走私」；黃仁勳在美國國會作證時被指對晶片流向中國一事反應消極，雖否認知情違規銷售，仍承認先進AI晶片確實流入中國，且輝達法務長作證時也表示不清楚黃仁勳實際想法。此案若持續延燒，恐為台灣AI伺服器、載板與封測供應鏈的出口合規風險增添不確定性。",
+      "relatedStocks": [
+        {"code": "3037", "name": "欣興"},
+        {"code": "8046", "name": "南電"},
+        {"code": "3189", "name": "景碩"},
+        {"code": "2383", "name": "台光電"},
+        {"code": "6274", "name": "台燿"},
+        {"code": "6213", "name": "聯茂"},
+        {"code": "6672", "name": "騰輝電子-KY"},
+        {"code": "8039", "name": "台虹"},
+        {"code": "2368", "name": "金像電"},
+        {"code": "4958", "name": "臻鼎-KY"},
+        {"code": "2313", "name": "華通"},
+        {"code": "8358", "name": "金居"},
+        {"code": "3711", "name": "日月光投控"},
+        {"code": "6239", "name": "力成"},
+        {"code": "6147", "name": "頎邦"},
+        {"code": "6451", "name": "訊芯-KY"},
+        {"code": "2449", "name": "京元電子"},
+        {"code": "3017", "name": "奇鋐"},
+        {"code": "3653", "name": "健策"},
+        {"code": "3324", "name": "雙鴻"},
+        {"code": "8996", "name": "高力"},
+        {"code": "6805", "name": "富世達"}
+      ],
+      "sources": [
+        {"title": "輝達晶片走私／深喉嚨直擊技嘉東南亞接單　輝達晶片遭三層轉賣輸中手法", "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E8%B5%B0%E7%A7%81-%E6%B7%B1%E5%96%89%E5%9A%A8%E7%9B%B4%E6%93%8A%E6%8A%80%E5%98%89%E6%9D%B1%E5%8D%97%E4%BA%9E%E6%8E%A5%E5%96%AE-%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E9%81%AD%E4%B8%89%E5%B1%A4%E8%BD%89%E8%B3%A3%E8%BC%B8%E4%B8%AD%E6%89%8B%E6%B3%95-222859664.html"},
+        {"title": "輝達晶片走私3／黃仁勳改口「搭載輝達晶片整機遭走私」　技嘉AI機櫃輸中害慘供應鏈", "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E8%B5%B0%E7%A7%813-%E9%BB%83%E4%BB%81%E5%8B%B3%E6%94%B9%E5%8F%A3-%E6%90%AD%E8%BC%89%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E6%95%B4%E6%A9%9F%E9%81%AD%E8%B5%B0%E7%A7%81-%E6%8A%80%E5%98%89ai%E6%A9%9F%E6%AB%83%E8%BC%B8%E4%B8%AD%E5%AE%B3%E6%85%98%E4%BE%9B%E6%87%89%E9%8F%88-222856960.html"},
+        {"title": "輝達法務長眾院作證逐字稿出爐　稱不知黃仁勳在想什麼", "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E6%B3%95%E5%8B%99%E9%95%B7%E7%9C%BE%E9%99%A2%E4%BD%9C%E8%AD%89%E9%80%90%E5%AD%97%E7%A8%BF%E5%87%BA%E7%88%90-%E7%A8%B1%E4%B8%8D%E7%9F%A5%E9%BB%83%E4%BB%81%E5%8B%B3%E5%9C%A8%E6%83%B3%E4%BB%80%E9%BA%BC-222220186.html"},
+        {"title": "Nvidia's Huang denies sharing secrets: Key takeaways from Congress hearing", "url": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing"},
+        {"title": "輝達重審台廠出貨衝擊供應鏈，台積電無感、日月光反成贏家？", "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzOGp4YTFCd3N4Z0sxcHJvZmt2NVVsRzd0M1llRXZzYl9rYnUwRXR6QmtNdGhBYnBuZy1CblByV1VBVnpIaGhKbG5scFpMU0ZDQ1Rmb2M3Zlk?oc=5"}
+      ]
+    },
+    {
+      "summary": "美股四大指數周一收盤同步重挫，費城半導體指數摔落近4%、輝達盤中一度重摔近6%，帶動台指期夜盤同步重挫377點；此波賣壓延續近期市場對AI相關資本支出投報率的疑慮、輝達晶片走私案政治風波，以及聯準會升息預期等多重利空，半導體類股連兩個月重挫逾一成，台股今日開盤拼止跌。",
+      "relatedStocks": [],
+      "sources": [
+        {"title": "【盤前】輝達殺近6%費半重挫近4%！台指夜盤跌377點　台股今拼止跌", "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E8%BC%9D%E9%81%94%E6%AE%BA%E8%BF%916-%E8%B2%BB%E5%8D%8A%E9%87%8D%E6%8C%AB%E8%BF%914-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E8%B7%8C377%E9%BB%9E-%E5%8F%B0%E8%82%A1%E4%BB%8A%E6%8B%BC%E6%AD%A2%E8%B7%8C-222400019.html"},
+        {"title": "科技巨頭利空連環爆！美股四大指數齊挫　費半摔近4％", "url": "https://tw.stock.yahoo.com/news/%E7%A7%91%E6%8A%80%E5%B7%A8%E9%A0%AD%E5%88%A9%E7%A9%BA%E9%80%A3%E7%92%B0%E7%88%86-%E7%BE%8E%E8%82%A1%E5%9B%9B%E5%A4%A7%E6%8C%87%E6%95%B8%E9%BD%8A%E6%8C%AB-%E8%B2%BB%E5%8D%8A%E6%91%94%E8%BF%914-222217775.html"},
+        {"title": "Chip Stocks Just Fell More Than 10% for a Second Straight Month, a First Since 2008", "url": "https://247wallst.com/investing/2026/12/01/chip-stocks-just-fell-more-than-10-for-a-second-straight-month-a-first-since-2008/"}
+      ]
+    },
+    {
+      "summary": "受惠AI伺服器、光模組與IC載板需求同步爆發，台灣PCB大廠今年底至明年將新增10～12座新廠投產、臻鼎-KY等廠商同步擴產因應；覆銅板（CCL）同樣因AI與1.6T光通訊需求缺貨，三星傳再調高DDR5載板採購價達15%、SK海力士同步跟進議價，日商揖斐電（Ibiden）更砸1,715億日圓擴建GPU載板產能，顯示ABF／CCL供應鏈的缺貨與擴產循環短期內難解。",
+      "relatedStocks": [
+        {"code": "3037", "name": "欣興"},
+        {"code": "8046", "name": "南電"},
+        {"code": "3189", "name": "景碩"},
+        {"code": "4958", "name": "臻鼎-KY"},
+        {"code": "2383", "name": "台光電"},
+        {"code": "6274", "name": "台燿"},
+        {"code": "8358", "name": "金居"}
+      ],
+      "sources": [
+        {"title": "伺服器、光模組及IC載板業務大爆發！「PCB大廠」今年底至明年迎10至12座新廠量產", "url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxQazNzQkNodHlGSE9WX2pkM1lhWUxNeUJCZDhOcF9sZlhVajRJcHI3QnFhcklEN2FsUV9uaHZRaXNwTXhLbXdJdDZjRGJpb3FHMXJrdkVvdTZHcDhUdkowTUx2R1FIdm04QXR2Nmh1Q1EtOE82a1pJdjlGcEZPUVhXd0wxeVRCT25TTm1HMk94UDVnMl9rQ2pmS29RWElUbkVlU3F0TWZHTTVwN1Nqci1DYWhMTDVlaGlWR2tDTTBhUkU5ajkwcGxtN3VtX1JCNnNiNDZrcWllQThGNm9OQ0hBRFY5ZlFUSGpJdW5OU2V1MU5jVXZvaDhCeFJvSkViTHlmTUhwbTZDbWl1WFJ0TFc2aXktTjFHS0d4WlRaYjZHTTctUkl2UFVTbzdZRzRlMkgyQXh0eGY0dXBPUlhpQjVqRjJ3TU9qcUkxTnh4LVVadWhzNlBlRl9hd2dXY1pnYlBUdVZWbEdMYTdEM2dBQlJhVUcySjA4N29DZDFUWXRCdTlmQWVzTU93X0ZJcVl0dHZfMDhOQjdPR0dydjVKRUkzZWQ4V2RnWjBYTVRIaUdwTVdNQmppdE54SzF6d2tfUnRJYkoyaVVwekxZQU1vTm93bUZ4Vk1FQ3dtMmlLWjE4bmcwc3dVOVBOMFMxSzdybnJlVGpfWVg0Z3ZaNDR3a1VwYXhkNFZuQy10dUVUUklhQk9XOFE?oc=5"},
+        {"title": "個股：伺服器、光模塊、載板續熱，臻鼎-KY(4958)今年底至明年迎12座新廠量產", "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTDlIZVo5bTRBU3RaX3N1U2xnYWF0UHlYR2FWQmYyN3Zybm01RHQxOWxwdEY5QzlZczBkcUJHeVYzd2hXYmZEMWxLQ3FXMld3d2xCMDNSUGxwaWI3c2tKS25qa1JMYUNKaFJQY0dxd0V3bG1OM1A1eV8tQmZsLUoyblBmVmM1bUdQ?oc=5"},
+        {"title": "AI與1.6T需求點火CCL缺貨潮！誰才是最大贏家？", "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQaG56cFlma1YyNUtscTBDNmhMMDN0ekgzdWV5TmJmcnc1MkNzbzB6VVAxM0V1TmplNklmLTBZaE1rU2doaXhXbEh5T0lzYWMyWnFIemkxcXM0OU01ZzBFeU1XaW03bFhLTmZOVUZRa2NkMDVrV0ZiRG5KbDByVDIxdFVNOFFCeTg5S2xzTkNuSm14N3Y2WW1RV3ZwRFVtUDdxekZod2VFS2dJSkpvRnZhZ09XM0RpbWdYWjlpeVg2bkUzalhERU4zS1VBWXk2bWV5dUdCeFlpRkdDMkRFdEdkTUhreXZ0V3lYMWlLUjRfV0VJekpCcGJNWEREVEdVLUNXRTBIUnhQTmhDREVmN211a0pRZkt6amlOQm9Za2d6UTdKc0FmcncxOVR1MXgyWV9FRXFydDAwMjZYTGt1SXFqOVBlT3RtdXNuSzdVOXNWRTNKSUZTYlgtV3hFMWhCM01NS1BnVnVMOHV6QV9DQ0FfYw?oc=5"},
+        {"title": "AI算力需求增 覆銅板供需緊張格局持續", "url": "https://www.ctee.com.tw/news/20261207700966-430804"},
+        {"title": "三星傳再調高DDR5載板採購價15%　SK海力士也在談", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WdVpadUpWMHZjcnE0cTJuQl93a3FpMUVnSTRLYTlzMWp2Wm1CQ3lJbDFuWlhYenRpUG5kdHd4UWpZQ1UyM3NnWkVtTXRLaGc?oc=5"},
+        {"title": "揖斐電投1715億日圓 擴GPU載板", "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWGc1aVV5UVJMbTZnOUhMSU4tM3o4anE4cTFpTFoyczhQd0FjSkFrVUdNVWNhVmlPUlg5cm9qQ1kyblRiYzN4NTZvQVBWM2lPbG5hbWo5dHBPVE5CNnJUSGxlQkZFSjFVaG9wREJCR3o1emJPNE1OMjl6dDdpTkFrbE1nRHhsUkJsc0s3djd1aFF4QjZtT3RYaG9CZ2p2T1pFUGlkc0xWWnlPZmM0VTc5QmV3SlNXd3NCRUQzZU4yZXNRNmlyaE9xck80Q3AwT3ZycWlvUjhR?oc=5"}
+      ]
+    },
+    {
+      "summary": "高盛點名台積電、客製化ASIC與先進封裝為2028年半導體產業三大主戰場，英特爾同步揭露2028年先進封裝藍圖（12倍光罩面積、玻璃基板搭配CPO矽光子互連）；聯發科專利同時曝光先進封裝關鍵技術，台積電、英特爾與景碩皆被點名涉入，顯示先進封裝已成為AI晶片世代競爭下一個主戰場，對載板與封測供應鏈的產業地位具長線意涵。",
+      "relatedStocks": [
+        {"code": "2454", "name": "聯發科"},
+        {"code": "3189", "name": "景碩"},
+        {"code": "3711", "name": "日月光投控"}
+      ],
+      "sources": [
+        {"title": "摩爾定律撞牆後錢往哪走？高盛點名五大環節：台積電、定製ASIC、先進封裝成2028主戰場", "url": "https://news.cnyes.com/news/id/6682507"},
+        {"title": "Intel說明先進封裝優勢，2028年挑戰12倍光罩面積、玻璃基板搭配CPO 強化矽光子互連", "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPQmo5ZHBZN1NuYWlzYTVsRVptbl9vUFZyZU50azZ5YjRqU3hCQUNWcS1Ca3dLSURGeWV5SE14elVsc290UU0zbEZHYXVoU0l2c3JhTVV3Si1Nb2R1RjU0WEpCRDljQjdYY1hLelFsUUFXYm5jMzZuNVlR?oc=5"},
+        {"title": "先進封裝戰局變了！聯發科專利曝光關鍵技術 台積電、英特爾、景碩全被點名", "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQdjBGTlZpaWlaUkhrT3pWSFJZSFkyYV8zRXd0WXc0UllxVHlrTTdkVVlSbC1FUnRIUW9ld01YYnJrNklMem1uN3VxS0wyWFVWMXo3WGVYdFp3dF9QUmZLU3VMRXdwbG1vWHZNLW9mSGdYQTVQYzU0VjR5MFN4ZVh6UlpKT01JaG5ZcmxEVmlkaEVKcy1zaHNzRDc3Y0s1THIyeWE2YlFxeG41UFdMbjFJSUZ4cWkxWHVkNmdWWXZZeTllZXQwcjVHU2t4OXVMMTNtUUFpTzZqNm1teEFMeWFHMUxGcGl3RlFNQXVZdGtPaDM3LTQ1WmlfSklOZjJMbERzQmpSRE9JeE5LQjZ3S0h0bHhXRk5qbHFIM1lqVDlfYjY3cjBNRU90WVZKdC1QUkE0ODcyRkhrSXBXckVwLUM3R0dvc0FUYVktYm1KN0ZMS25STEthUktvQmE0dmtZN0tNR2c5UHRkM3lHWWk0U0JVY1hSRllPcWI2NC1MNDdqNXo3MF9PMGVHdllsaUtKdDFoNFB5NENhNHZzV0dVQWRISFFndDVJak5nNURvOWQyODZYeC13enZ1a3FlNXNxY0p3MkZraV9rSVlTVFRyYkJhN2NkNXA?oc=5"}
+      ]
+    },
+    {
+      "summary": "日月光投控領軍高雄仁武產業園區AI半導體投資持續擴大，園區累計吸引投資金額已逾3,700億元，打造高階測試聚落，經濟部同步協助加速園區基礎建設；另有分析指出，輝達近期加強審查台廠出貨流向雖為供應鏈增添不確定性，但在封測大廠具備完整認證與產能優勢下，日月光反而可能成為相對受惠的一方。",
+      "relatedStocks": [
+        {"code": "3711", "name": "日月光投控"}
+      ],
+      "sources": [
+        {"title": "AI半導體投資大爆發！仁武產業園區吸金逾3700億日月光領軍打造高階測試聚落", "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TSUNGdFZiUEcxVWVJLUpnbFRnbFlWeHkxcFVERV91Szg2VkFtU1RFU1BHQUR2QlpSYXVpQXllR0tuUlRhcEtKT1lMbG1RUQ?oc=5"},
+        {"title": "經部助攻AI布局點火 日月光領軍半導體業進駐仁武投產逾3700億", "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ONkFRQUZ0RVpYclVVckFZRHVxY2d3N2s2MzZuVWs5MENZc2xtbjBKZVJxOVZONGp3MmthbVg4NnRfamh3eHk1UDJ6RmcwU2Y4TW1zUmJnV3Y?oc=5"},
+        {"title": "輝達重審台廠出貨衝擊供應鏈，台積電無感、日月光反成贏家？", "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzOGp4YTFCd3N4Z0sxcHJvZmt2NVVsRzd0M1llRXZzYl9rYnUwRXR6QmtNdGhBYnBuZy1CblByV1VBVnpIaGhKbG5scFpMU0ZDQ1Rmb2M3Zlk?oc=5"}
+      ]
+    },
+    {
+      "summary": "SK海力士傳計畫為下世代HBM導入運算能力、分擔部分GPU工作負載，三星與SK海力士同步調漲通用型DRAM及載板採購價；SK海力士另傳放棄美國NAND建廠計畫，主因美中出口管制與終端需求降溫，加上海力士停產24GB LPDDR5X，市場關注南亞科、華邦電等台廠記憶體廠是否可望承接轉單並同步反映漲價行情。",
+      "relatedStocks": [
+        {"code": "2408", "name": "南亞科"},
+        {"code": "2344", "name": "華邦電"},
+        {"code": "8299", "name": "群聯"},
+        {"code": "5289", "name": "宜鼎"},
+        {"code": "6531", "name": "愛普"}
+      ],
+      "sources": [
+        {"title": "SK海力士擬讓下一代HBM具運算能力 分擔GPU工作", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10MmRCbzRzZXhZOTlGSVR1c1NMbE9uNXY3YWNjZlMxbWhQaU1lbVFsMzM5SWgtam9CMmgzOVBjREk2VE1CNFlVOGhtZ01kWGM?oc=5"},
+        {"title": "不再只能降價 三星、SK海力士傳調漲通用型DRAM基板價格", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777277_NLZ31DGO6HUSKC8V4OZI0"},
+        {"title": "SK海力士為何放棄美國NAND建廠計畫？ 美中管制、需求降溫終成絆腳石", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777265_PIW39QX456BIQI65UJ4OF"},
+        {"title": "海力士停產24GB LPDDR5X 南亞科吃得到？ 達人揭殘酷真相", "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNNDh2R3RlZVE4WmlPX1cxdUU3bDdFLUJDaGU3dlNnNHJpTk03bVZHcDJETkdrQVgxNF9ST09HUlJFQzNtYUhwVjdxVDY0MUt2NVZYNFMtNzZJYU5ra2tSMHA4TURId2FkR3A3QnFUZjhuNWx2bGVGVTZMV1lvcWhJTjhpMFNNSXh0ZkhaZ1JkS3Brel9KcUd3akVYcUt4d3FBUG1QT3BrTXFvN21WRmdzVDZFQy1XN1ZZVVlCNG8ySFQ0ckQtTk51OE01WHNJRTQzaWM0Vmo3czlITHRTSnJ5dmR4bXRVb0hjWkh4ZDBRU1M5bzZOM3NVS0U1UUVpRVVXZ1RQMWpiS0JFdFFRRC1JODNCamJSMXllMWoyZW9OVnl3TGlfc0E0Vm85UG4yMkdkUWV4RlI4N2lWMEwwaTBzeXMxQThuUQ?oc=5"}
+      ]
+    },
+    {
+      "summary": "國巨、華新科調漲通用型MLCC報價，部分品項漲幅逾九成，帶動被動元件類股全面點火；禾伸堂股價一度觸及跌停又迅速打開，近5個交易日累計漲幅達32%，顯示市場對MLCC漲價題材的追價情緒仍相當濃厚，但部分個股亦有賣壓浮現。",
+      "relatedStocks": [
+        {"code": "2327", "name": "國巨"},
+        {"code": "3026", "name": "禾伸堂"}
+      ],
+      "sources": [
+        {"title": "國巨、華新科調高通用型MLCC報價 部分品項漲幅逾九成", "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1TW1rdldYMG8wYlN6RGVMVkZ3NDJmTkxNN2VkS29LaG14R2ZCVDJfcjhOOTVaYUlVQ2FtNEtGM3NmMThiYkJjRkh0ZHRVTUZILXNFbVNxcWtiVThOV3dTZnplM2M3dmJIUDhKQzN3NVF6cnJlY2E4?oc=5"},
+        {"title": "焦點股》禾伸堂:MLCC報價喊漲 跌停一度打開", "url": "https://ec.ltn.com.tw/article/breakingnews/5665173"},
+        {"title": "MLCC報價最高飆93%也救不了！「這檔」跌停打開又被摜回 近5日狂漲32%藏賣壓", "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xRWgwQXJfaWZOVHZ0bnJNdENIWHFqMnVUYmVnZFFWcmNmV0ZDc3lhVGFMS1dBb0tIZlA2SHdPVkFoTmRLbElmcGt2UQ?oc=5"}
+      ]
+    },
+    {
+      "summary": "南亞攜手韓廠LS Electric跨入高壓配電盤等重電領域，雙方結盟聚焦美國資料中心電力基礎建設商機，顯示南亞正從傳統石化塑膠本業，進一步延伸至AI資料中心電力設備新事業線，若順利切入可望為公司開啟新的成長曲線。",
+      "relatedStocks": [
+        {"code": "1303", "name": "南亞"}
+      ],
+      "sources": [
+        {"title": "南亞揪韓廠攻美電力基建 聚焦高壓配電盤技術 搶資料中心商機", "url": "https://money.udn.com/money/story/5612/9925975"},
+        {"title": "南亞揪韓企LS 聚焦美重電商機", "url": "https://www.ctee.com.tw/news/20261208700099-430503"},
+        {"title": "南亞深化台韓重電結盟 攜手LS Electric攻美國電力商機", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777273_4U33L3EB6OVA8H45S07TH"},
+        {"title": "跨足高端電力系統！南亞結盟韓廠 LS Electric 揮軍美國資料中心重電", "url": "https://finance.technews.tw/2026/12/07/ls-electric/"}
+      ]
+    },
+    {
+      "summary": "TrendForce預估12月電視、監視器與筆電三大應用面板報價將全面持平，主因終端需求持續疲弱、通路庫存仍待去化；集邦同時示警明年初筆電市場恐爆發檯面下價格戰，面板廠先前醞釀的漲價行情短期內恐難延續。",
+      "relatedStocks": [
+        {"code": "3481", "name": "群創"}
+      ],
+      "sources": [
+        {"title": "需求疲弱且庫存待去化，TrendForce估12月面板三大應用報價全面持平", "url": "https://tw.stock.yahoo.com/news/%E9%9C%80%E6%B1%82%E7%96%B2%E5%BC%B1%E4%B8%94%E5%BA%AB%E5%AD%98%E5%BE%85%E5%8E%BB%E5%8C%96-trendforce%E4%BC%B012%E6%9C%88%E9%9D%A2%E6%9D%BF%E4%B8%89%E5%A4%A7%E6%87%89%E7%94%A8%E5%A0%B1%E5%83%B9%E5%85%A8%E9%9D%A2%E6%8C%81%E5%B9%B3-231325978.html"},
+        {"title": "面板漲價夢碎！集邦示警：明年初NB恐掀檯面下價格戰", "url": "https://ec.ltn.com.tw/article/breakingnews/5665880"},
+        {"title": "面板需求疲弱 12月大尺寸面板持平", "url": "https://www.ctee.com.tw/news/20261207701913-430502"}
+      ]
+    }
+  ]
+}
