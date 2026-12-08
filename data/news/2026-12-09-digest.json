@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-08T23:43:06Z",
+  "items": [
+    {
+      "summary": "欣興同日召開董事會公告多項重大訊息：總經理職務調整，執行總經理馬光華卸任、由營運長陳國朝接任；同時大舉加碼116年度資本預算297億元（總額增至891億元）及長交期設備採購預算455億元（總額達752億元），顯示公司對ABF載板後市需求信心升溫；另啟動第九次庫藏股買回（300萬股、價格568~971元）擬轉讓員工，並出售日本子公司UNIMICRON JAPAN全部股權予日商Meiko Electronics，母子公司合計交易金額約日幣50億至56億元（預估處分損失合計約新台幣5,600萬~5,980萬元）。",
+      "relatedStocks": [
+        {
+          "code": "3037",
+          "name": "欣興"
+        }
+      ],
+      "sources": [
+        {
+          "title": "公告本公司總經理異動",
+          "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+        },
+        {
+          "title": "欣興116年度資本預算擬再增約297億；長交期設備預下訂單再增455億",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOFlYNF9lVVpIRzN2dXFCektqVjNPN0lIT3RxNjgzempnSFJ6ZnZLUkRDLXEyblljbFZIaEg4cUpuREpGcDlTdzJUcF9Mb0pQd0lMOWVxMFYtYm1MZXp6VUZUTHduYm1NOWp6NDRZNjBQMHg3UFlTdjVIakVWRVZlMGJDSldqRXJhMXVlbF9aUFdMQQ?oc=5"
+        },
+        {
+          "title": "欣興明起擬買回3000張庫藏股 董事會通過增加明年資本及採購預算達752億",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvYnhrU08xajZVNTFsNVRUTEZyX3gzb1FZS2I5OHlOcUZXY1huc20xdHlsMFNISGh5NTZmanFyZDl0RHRkcTVFb1F5SmpRaEtGOVA3cVZMZWpTQ2JkWWo2eEp3OXVTMTdXQUtrWXB0bw?oc=5"
+        },
+        {
+          "title": "欣興子公司擬處分UNIMICRON JAPAN全部股權，交易金額35.9~39.9億日圓",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV0RoSzFHM3ZPdm93YzQzZ0RvSjc4LTB3ckRYbm5fQ0NvOVF5WmtpRl85N3NxOUE4NXE3d2Nod0VjNVZaal92cThZLUlsajdnM0Fxa1pnVmcxSWUxLUVjTUdTX0EtZ2hISVU2YjREemlkaGlDT2VQV1VpMFZyazBtaXpnRVNYRVRRNjFXM1Y3MnZBR2pUUENFMjd3QjU?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "日月光投控集團同步公告多筆資本支出，持續擴大先進封測產能：子公司矽品精密以11.76億元添購設備、日月光半導體委託帆宣系統科技建置4.61億元廠務工程、美國子公司ISE Labs斥資2,268萬美元（約7.47億元）購置加州聖荷西建物以擴大北美高階測試版圖、台灣福雷電子在高雄仁武產業園區取得土地使用權（總額逾6.5億元）；同屬封測族群的力成也訂購約5.49億元先進封裝設備。稍早並有媒體報導集團在仁武豪砸692億元搶地擴廠、董事長張虔生親自督軍，預期先進封測營收可望成長1.5倍、毛利率30%成新常態，總座吳田玉喊話「除台積電，客戶只能選我們」。",
+      "relatedStocks": [
+        {
+          "code": "3711",
+          "name": "日月光投控"
+        },
+        {
+          "code": "6239",
+          "name": "力成"
+        }
+      ],
+      "sources": [
+        {
+          "title": "代子公司矽品精密工業(股)公司公告取得營業用機器設備達十億元",
+          "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+        },
+        {
+          "title": "日月光搶地擴產／日月光豪砸692億搶土地廠房 吳田玉霸氣喊話客戶：除台積電只能選我們",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1venZNb2JJSVFFZzU1b2hlQTR2cHpTWk01TExXLWJfbzhzT0cyc21yaDlTYkx4aE1EQzFKaXcwNEJJbDYwZGtyOVh4dmFTRkVqYzBoZmtKU004ZUE?oc=5"
+        },
+        {
+          "title": "日月光砸7.4億元購加州建物 擴AI高階晶片測試",
+          "url": "https://money.udn.com/money/story/5612/9927310"
+        },
+        {
+          "title": "力成2/13~12/8訂購先進封裝設備一批，計約5.49億元",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUlA3Ul9XSm8taU1UaHFPbm5qOHpQZldKdllHdjdrUkI3Mll2TTRMOGhEOXYxUHFkVjdGMFNyVDdvSjlIdjhJY2JNTjZuOFIzQXhzT0t4WThFYzJDblJ2SnExWHRySFRhMUwyOTZpTU8wV3JTS0lqaGpiVmxvVTJsUWpOU2VCc084bzl3RzZEVUZfUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "金居、台燿兩家載板材料廠爆發技術外洩案：前研發主管宋雲興涉嫌攜帶539萬筆高頻高速銅箔機密技術跳槽中國企業並出任首席科學家，遭檢方依營業秘密法起訴、求刑9年，突顯關鍵載板材料技術外流中國的風險；同時法人也關注台燿高階CCL材料報價持續上漲，以及其泰國新廠、低軌衛星布局進度。",
+      "relatedStocks": [
+        {
+          "code": "8358",
+          "name": "金居"
+        },
+        {
+          "code": "6274",
+          "name": "台燿"
+        }
+      ],
+      "sources": [
+        {
+          "title": "高頻高速銅箔技術外流中國曝警訊 前金居、台燿主管遭求刑9年",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777458_Z6K5V1624VUROD9Q4Q1CO"
+        },
+        {
+          "title": "高階CCL材料報價看漲 台燿泰國廠與低軌衛星布局受關注",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qZ3l3N0d0YUhrd2dtTjhEYS1yS0NxY2RhTTdJZXR0bHFmMmNNQVNVN0FKdktkakVrQUxvR2VNYl9wYkZzMk5UNVR0UEpOS3RRQ1A4Uk5OVlNhQdIBX0FVX3lxTE54ZEVjdHBSVjlxS0xmY3J1QlBkWTVkQzNVa3RjT2syQVFjSnRpY1JSbzBTc2lFZW5mMUZ3X1hVU2tnalZKN3Q1bDN0WmZjZVhoUnVQS3JGQ1FtNjVXWktN?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "群聯董事長潘健成接連在法說會及公開場合表態看多記憶體後市：預期2027年企業級SSD仍將供不應求，公司將適時提升庫存因應；即使NAND現貨價近期鬆動，潘健成仍逆勢表態「愈便宜、會買更多」；並指出美國BIS出口管制加速「地端AI」需求成長，公司已著手準備2027年第二季訂單。",
+      "relatedStocks": [
+        {
+          "code": "8299",
+          "name": "群聯"
+        }
+      ],
+      "sources": [
+        {
+          "title": "群聯：明年企業級SSD仍將供不應求 適時提升庫存",
+          "url": "https://money.udn.com/money/story/5612/9927963"
+        },
+        {
+          "title": "NAND現貨價鬆動 群聯潘健成反向加碼：愈便宜買愈多",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ISDUzYzZHN0ZlMlcxUnJfOGdCLVRnWGFBd2I5U0J6SXNDb0Nydm9nV2IwT2EtVjdNbEN3eWlSTjk4d1oyc1FEaVc1OTRvMVFfNXJ2WEVCb0E4SDJDdnpKUTl4OEhwaGZkWV9nUy1xQmtCTlVUN1BEb3h3?oc=5"
+        },
+        {
+          "title": "BIS管制加速「地端AI」成長 群聯潘健成：已在準備2Q27訂單",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777408_UGO5DX7VLVHNC8981G7MD"
+        }
+      ]
+    },
+    {
+      "summary": "京元電子雖11月營收創新高，但公司因高頻寬記憶體（HBM）相關測試需求缺貨，下修第4季成長預期，顯示先進封測產能雖滿載，仍受制於上游HBM供給瓶頸。",
+      "relatedStocks": [
+        {
+          "code": "2449",
+          "name": "京元電子"
+        }
+      ],
+      "sources": [
+        {
+          "title": "京元電11月營收飆35%創新高 卻因HBM缺貨下修Q4成長預期",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MRGdhb2ZZaHFaa1E5dnhhTzhGZU5iZzRtdExpZV9PQ3lCdTd3Unh2b2s4SzNLdUpJRnc4NFFKamtoYzZITkJhZXVXYkRGcTRzWkZfaDY4WnVFeHhtdlVsdkRvdUlNRE9idHNGSkpsNWljZUtDeE44aFZn?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "聯發科傳出開發混合先進封裝技術，結合台積電CoWoS與英特爾EMIB，強化其ASIC／IC設計服務在先進封裝生態系的多元布局彈性；同時也傳出攜手輝達，拓展AI PC與車用市場應用。",
+      "relatedStocks": [
+        {
+          "code": "2454",
+          "name": "聯發科"
+        }
+      ],
+      "sources": [
+        {
+          "title": "聯發科傳開發混合封裝技術 結合台積電CoWoS與英特爾EMIB",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWGhnSU9kc0pVbHozZ1BXRzFfNlVTMEhRc2lKWWdHbFB2emE0UFZ1bjJhTFE4SFM0NkgwUmZDQ1c0UElOOWJtbXg4YWUtZEpRaFJCejA4eWhWUDJSVFNrT1dwa0pUSWFNZVJZUzREbDU1YTZGZUtKSHk5QVhnNFFXekt5VGNadWFWMFAzTQ?oc=5"
+        },
+        {
+          "title": "AI新戰場！聯發科攜手輝達，攻進AI PC與車用市場",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vcmdKb213Rk5rc0JrelJpMko5WC1EcHoyTmwxcGYwV19kRlFza0UyV0FYWGNpMGdJeXU1a0NIY1lycTQ3NmNzZFdvMVdrZw?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "日商TOPPAN宣布增設產線、擴產FC-BGA載板搶攻AI伺服器需求，為欣興、南電、景碩等台灣ABF載板三雄在先進載板領域增添國際競爭對手，呼應近期法人估算高階ABF稼動率已逼近95%、供需持續吃緊的產業格局。",
+      "relatedStocks": [
+        {
+          "code": "3037",
+          "name": "欣興"
+        },
+        {
+          "code": "8046",
+          "name": "南電"
+        },
+        {
+          "code": "3189",
+          "name": "景碩"
+        }
+      ],
+      "sources": [
+        {
+          "title": "搶攻AI需求 TOPPAN增設產線、擴產FC-BGA載板",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTlkWUN4RnZ2cFU2eU5lU3o5VDdNdFJteHpKMjc2blhOd2gxN2VVM1k5b29sZUh6dGZGNUxkVWJqR0dIcW55eTBvWlpJWHJOTWZuQnlPaFZTSVlPaGs2SGJvQkJndXdSd2RRWHBvV2pzU3Q3dXhxMWhoWVd5b3dTckFNdVdkVXJvLVg5QkprdGg3dw?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "集邦科技（TrendForce）預測2027年AI晶片出貨將續旺，液冷滲透率估將突破六成、資料中心儲能電池需求更將暴增114%；同時市場傳出三星洽談以約150億美元收購散熱業者Modexus，搶攻AI資料中心散熱商機，顯示全球資通訊大廠正加碼布局液冷與熱管理版圖，對奇鋐、雙鴻、健策、高力、富世達等台灣散熱供應鏈具正面意涵。",
+      "relatedStocks": [
+        {
+          "code": "3017",
+          "name": "奇鋐"
+        },
+        {
+          "code": "3324",
+          "name": "雙鴻"
+        },
+        {
+          "code": "3653",
+          "name": "健策"
+        },
+        {
+          "code": "8996",
+          "name": "高力"
+        },
+        {
+          "code": "6805",
+          "name": "富世達"
+        }
+      ],
+      "sources": [
+        {
+          "title": "集邦預測2027年AI晶片出貨續旺，液冷滲透率估破六成、資料中心儲能電池暴增114%",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fd05JbDVIQWZTdFYzNU1fckYtb3poenBKTDRUQlVibE5PazRzZEtPdUoyTUtJZFNjNDhDY0tfQU9uX0NsbFZFOWh1Y2E1dzJjTE1TY3BTb3NXLV9VZ1U2ajhaaGgyS0JScGFTMnhRUTh1S0REakJYeHdR?oc=5"
+        },
+        {
+          "title": "Samsung Nears $15 Billion Deal for Modexus to Expand Data Center Cooling",
+          "url": "https://www.kucoin.com/news/flash/samsung-near-15-billion-deal-for-modexus-to-expand-data-center-cooling"
+        }
+      ]
+    },
+    {
+      "summary": "自動化設備廠宸曜法說會釋出樂觀展望：看好邊緣AI、軍工國防與半導體三大領域成長動能，目標2027年營收拚雙位數成長，在手訂單已達明年成長目標的3成、訂單能見度逾5成，預計明年專案數可望增加近四成。",
+      "relatedStocks": [
+        {
+          "code": "6922",
+          "name": "宸曜"
+        }
+      ],
+      "sources": [
+        {
+          "title": "宸曜看好邊緣 AI、軍工國防及半導體領域成長動能 明年拚績增雙位數",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnRDExTkZwbnY3ZDNxZjc1aURzNTYtTWtHN0ppOUp3WEJnZ2xuNnJaY2ZhY1V5RGNvbGNYM1l0alc4UHZYcmludnU4dHQ4RnlJSE1HdlpNdWhmWVHSAWBBVV95cUxNOTJzVXdmd3ZWT0h1QnpGNmFYOUtoNU9JdlpBZHNERkJkWmdBb21KcjhYbkY0OEFHVmVVdXJEcHZqQnhha2QxTjZaTEpFZDd6TGNhNmtDYjVxLW1mRHktSUo?oc=5"
+        },
+        {
+          "title": "宸曜在手訂單達明年成長目標3成、能見度逾5成",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTmU1MnpmaDNlNU9PNUZHdWxEX2szMGhFQXhVU0J1dGE2TXJHd28xSUVOUzJVYjhSQjVIaEJXY1kxeGd5WVhSY19MWTZ1ajhhQ1YzUGJMNHRiSmZiUVdoYVRUQzZvYW1HUlNTaVdHdk81LS1tb2ljemtCbktGem1ZV08zSWE5ZEtrWGxHU1FHQ2R5dw?oc=5"
+        }
+      ]
+    }
+  ]
+}
