@@ -1,0 +1,359 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-09T23:41:34Z",
+  "items": [
+    {
+      "summary": "聯準會一如預期升息1碼，美股四大指數收盤震盪持平，但費城半導體指數逆勢大漲逾3%；受此激勵，台股夜盤期貨一度強彈逾800點，推升台股今日開盤拼強彈。",
+      "relatedStocks": [],
+      "sources": [
+        {
+          "title": "聯準會一如預期升息1碼！美股震盪收平、費半逆勢飆漲逾3％",
+          "url": "https://tw.stock.yahoo.com/news/%E8%81%AF%E6%BA%96%E6%9C%83-%E5%A6%82%E9%A0%90%E6%9C%9F%E5%8D%87%E6%81%AF1%E7%A2%BC-%E7%BE%8E%E8%82%A1%E9%9C%87%E7%9B%AA%E6%94%B6%E5%B9%B3-%E8%B2%BB%E5%8D%8A%E9%80%86%E5%8B%A2%E9%A3%86%E6%BC%B2%E9%80%BE3-221810027.html"
+        },
+        {
+          "title": "台股夜盤暴力大漲800點！專家：大反彈領頭羊是它",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%A4%9C%E7%9B%A4%E6%9A%B4%E5%8A%9B%E5%A4%A7%E6%BC%B2800%E9%BB%9E-%E5%B0%88%E5%AE%B6-%E5%A4%A7%E5%8F%8D%E5%BD%88%E9%A0%98%E9%A0%AD%E7%BE%8A%E6%98%AF%E5%AE%83-222212976.html"
+        },
+        {
+          "title": "【盤前】Fed升息美股驚魂夜！費半漲3.2%台指噴1071點　台股今拼強彈",
+          "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-fed%E5%8D%87%E6%81%AF%E7%BE%8E%E8%82%A1%E9%A9%9A%E9%AD%82%E5%A4%9C-%E8%B2%BB%E5%8D%8A%E6%BC%B23-2-%E5%8F%B0%E6%8C%87%E5%99%B41071%E9%BB%9E-222600778.html"
+        }
+      ]
+    },
+    {
+      "summary": "美國擴大追查輝達晶片流入中國案，首次起訴一名中國企業高管；輝達本身也因內控缺失、季報延交而遭美方調查，國務卿盧比歐並表態願赴國會作證說明先進晶片出口管制執行情況。《外交政策》期刊同時指出台灣政府正提防輝達、可能對台積電施壓，台積電創辦人張忠謀則公開反駁「台積電是矽盾」的說法。",
+      "relatedStocks": [],
+      "sources": [
+        {
+          "title": "擴大追查輝達案 美首起訴1陸企主管",
+          "url": "https://tw.news.yahoo.com/%E6%93%B4%E5%A4%A7%E8%BF%BD%E6%9F%A5%E8%BC%9D%E9%81%94%E6%A1%88-%E7%BE%8E%E9%A6%96%E8%B5%B7%E8%A8%B41%E9%99%B8%E4%BC%81%E4%B8%BB%E7%AE%A1-224229144.html"
+        },
+        {
+          "title": "輝達驚險補交季報　內控缺失引發美方調查",
+          "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E9%A9%9A%E9%9A%AA%E8%A3%9C%E4%BA%A4%E5%AD%A3%E5%A0%B1-%E5%85%A7%E6%8E%A7%E7%BC%BA%E5%A4%B1%E5%BC%95%E7%99%BC%E7%BE%8E%E6%96%B9%E8%AA%BF%E6%9F%A5-224103828.html"
+        },
+        {
+          "title": "美國須落實先進晶片出口管制　盧比歐表態：願赴國會作證談輝達晶片銷中",
+          "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B%E9%A0%88%E8%90%BD%E5%AF%A6%E5%85%88%E9%80%B2%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-%E7%9B%A7%E6%AF%94%E6%AD%90%E8%A1%A8%E6%85%8B-%E9%A1%98%E8%B5%B4%E5%9C%8B%E6%9C%83%E4%BD%9C%E8%AD%89%E8%AB%87%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E9%8A%B7%E4%B8%AD-223600818.html"
+        },
+        {
+          "title": "美外交期刊：台灣政府提防輝達 恐施壓台積電",
+          "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%A4%96%E4%BA%A4%E6%9C%9F%E5%88%8A-%E5%8F%B0%E7%81%A3%E6%94%BF%E5%BA%9C%E6%8F%90%E9%98%B2%E8%BC%9D%E9%81%94-%E6%81%90%E6%96%BD%E5%A3%93%E5%8F%B0%E7%A9%8D%E9%9B%BB-223738240.html"
+        },
+        {
+          "title": "台積電是矽盾？張忠謀：我不這麼認為",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%98%AF%E7%9F%BD%E7%9B%BE-%E5%BC%B5%E5%BF%A0%E8%AC%80-%E6%88%91%E4%B8%8D%E9%80%99%E9%BA%BC%E8%AA%8D%E7%82%BA-222951210.html"
+        }
+      ]
+    },
+    {
+      "summary": "記憶體產業訊號多空交織：機構示警AI記憶體熱潮降溫、超級週期恐現裂痕，消費性記憶體訂單目前僅滿足約6成、但2027年前仍難見價格崩跌；法人另估記憶體價格恐在一年內觸頂，牽動南亞科、華邦電後續動能，美光股價同日卻強彈逾11%，分析師仍看好DRAM景氣循環延續；中國長鑫傳同步啟動HBM3E量產，恐挑戰三星、SK海力士的市場主導地位。",
+      "relatedStocks": [
+        {
+          "code": "2408",
+          "name": "南亞科"
+        },
+        {
+          "code": "2344",
+          "name": "華邦電"
+        },
+        {
+          "code": "8299",
+          "name": "群聯"
+        }
+      ],
+      "sources": [
+        {
+          "title": "AI記憶體熱潮降溫 記憶體超級週期恐現裂痕",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90LXh4VTNCQkE1Mkl6clU2OUk0TmRSaENjOGJFM3Iwb2k2ZVlwT1hsWmtrNC1LNmNYenphenFQRFFHNEdIbWF6ZGptWWVvVldaSlloSjk1ekNjWG8wZGFLVU5Walo5bE9ldzk4?oc=5"
+        },
+        {
+          "title": "消費性記憶體年底調節來襲 訂單僅滿足6成、2027仍難見暴跌",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777543_IIP6SAIX3VZS8T40FJHCO"
+        },
+        {
+          "title": "記憶體價格一年內觸頂 牽動南亞科、華邦動能",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pdTc2RTFrOGw0RzVkWEhmOV9idnZOZjlkdW8tTV9LRHAxb3Y0SXVoY0EwaS1xWHZXeVJSNmtZWDdINFBtV1VPaDBPcXFzMU9QN2tiSklEdm0tQdIBX0FVX3lxTE5jM3F1N0U0V2FVeU1iSDRmbEFqZnYyek1lekVMNUl2aTJOd24yMGl5OGU2VGlPU2lJN2JmSzlXU01TN2RTdFhVWUZ3Rk02SjJnZ3ZqWk94MVZ1OVp1d1VJ?oc=5"
+        },
+        {
+          "title": "美光甩沉重賣壓強彈11% 分析師看好DRAM景氣循環延續",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBISEdaRmo5UnNaTFN0SEtYaTNBQmlQMDRkRnIxVlVJb2FSbHZaV19VdVE1NTU4MkViNmlteFUxWTBHanl1NFlzcExtYlpMWjA?oc=5"
+        },
+        {
+          "title": "長鑫傳啟動HBM3E量產 三星、SK海力士市場主導權恐遭挑戰",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777545_N8O49HQ85GI37S4TAHIDP"
+        }
+      ]
+    },
+    {
+      "summary": "三星傳將以約145億美元現金收購美國散熱廠Modexus，若成真恐是韓廠史上最大海外併購案，目的在搶攻AI資料中心散熱商機，市場也開始關注台灣AI散熱供應鏈將面臨的競合機會與挑戰。",
+      "relatedStocks": [
+        {
+          "code": "3017",
+          "name": "奇鋐"
+        },
+        {
+          "code": "3324",
+          "name": "雙鴻"
+        },
+        {
+          "code": "3653",
+          "name": "健策"
+        },
+        {
+          "code": "8996",
+          "name": "高力"
+        },
+        {
+          "code": "6805",
+          "name": "富世達"
+        }
+      ],
+      "sources": [
+        {
+          "title": "「三星收購Modexus」145億美元！史上最大併購搶AI散熱",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IUTlsS0NtT2tLOU4ybjduNkotT2FfUWJJeklGdjM0dmJ5NWxfZDFORXExcVNuZkpxN191TV8ySmFtWFEzcE5fSUpPamN5R3lJWnY4VGRWR3k?oc=5"
+        },
+        {
+          "title": "三星史上最大收購案臺灣AI散熱廠面臨的機會與挑戰",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWZURZVjY1VWFfclNFaUsxQWRITzBQb0ZMWWRpNjl5WjFkbWFpa2JNSHZvaUhxYjNFOTNGWGFKM3ppZ1huSnZPdk92U2g5UzExTHRMbzQtSGR2Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "外資圈持續看好ASIC市占率攀升趨勢，點名聯發科、世芯、創意三家台廠受惠；機構預估2027年高階AI加速器出貨將突破2500萬顆、ASIC出貨量將首度超越GPU，帶動台系IC設計業者明年營運估成長逾46%。",
+      "relatedStocks": [
+        {
+          "code": "2454",
+          "name": "聯發科"
+        },
+        {
+          "code": "3661",
+          "name": "世芯-KY"
+        },
+        {
+          "code": "3443",
+          "name": "創意"
+        }
+      ],
+      "sources": [
+        {
+          "title": "ASIC市占看增 三劍客外資點讚",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDa0ZlLThXWFdmZ3l3bHctSGpPWEI1Q21EV1BJSkxHYWU1WDI0V0xoT3d1TGI2enREWDVxRFZoa2RlZVI2c0dDVlBMUDNoUFJCSXZTVHY0UDE2RzhGLWpqYTJLTXUycTJQTnJv?oc=5"
+        },
+        {
+          "title": "2027年高階AI加速器突破2500萬顆 ASIC出貨首超GPU",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SbkpMZDZqa2ZZR0FjMGNvWEJhWDJuZk9TTGFCeldxLWt5WjhJLTN0b25YRC15Vk5kdmZYWmoxcDBSSzhSRkkyODIxM2RiZGVMQzI4WWZXZTczd9IBX0FVX3lxTE54aFlzTm5LWU5DX01iUkdYeDBQNUFzMUxUSThwM2NpSm40dkl5dEV2bjhEME9XRlZweFVhX2tDNTFqUXhMMnFSUkJDYkNLeU0wN21nM2RlRzduamNvMzRJ?oc=5"
+        },
+        {
+          "title": "AI基建助攻！聯發科、世芯、創意營運點火 台系IC設計明年估增46%",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUDQta0JQMVF6VXVUcGxZSXFJWFBjSk1TbGxiSUlvSms4VmVFcEFtY1NtZUJhME5LRHVLYUV6cnotUXRFdjZ5UHF1WTktQUhwSG5jQ1BGX1ludkw2OWVneE5ZTFdVTXdIZWJtZ2dobDNOenVQc1kzaU5oRDY4dC1wNzZ3?oc=5"
+        },
+        {
+          "title": "ASIC需求超越GPU 台廠5強出列",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbVRJd0JIMk9sbE5MajllcVRhUTZUbWpiTUpqZEhRUXJxdmd6N1d0SlJIM0RCeFBPVUl0R0JZTFMwNFZRRURuQldzZmp6d21tNC1lZWRCVTFqMm1mTmxFZFk3TDBuTFJOWjFreXZhVkhpWFlKd2dJN28zSEpiSnlwMDRVd1dPU2JmeWQwaEhwTnN6SEpjUklQMTV5TzhRTVJzUFdIN09YMTN3OWNVVnNkdTMxQnlGN2Frdl9UOWxsNmV2aDlRd1ZmYWVoNA?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "馬斯克預告15年內全球將出現數十億台機器人，法人看好盟立、上銀等台灣自動化設備廠跟進受惠；但產業現實面仍顯保守——目前全球人形機器人出貨市占高達85%由中國業者主導，恩智浦更坦言安全性瓶頸恐讓人形機器人要到2030年後才真正普及，不過機構仍預期全球半導體設備銷售展望看旺到2028年，為自動化設備供應鏈提供中長期支撐。",
+      "relatedStocks": [
+        {
+          "code": "2464",
+          "name": "盟立"
+        },
+        {
+          "code": "2049",
+          "name": "上銀"
+        },
+        {
+          "code": "6187",
+          "name": "萬潤"
+        },
+        {
+          "code": "7750",
+          "name": "新代"
+        },
+        {
+          "code": "6922",
+          "name": "宸曜"
+        },
+        {
+          "code": "4576",
+          "name": "大銀微系統"
+        }
+      ],
+      "sources": [
+        {
+          "title": "馬斯克預告15年內出現數十億台機器人 法人看好盟立、亞光等台廠跟著旺",
+          "url": "https://tw.news.yahoo.com/%E9%A6%AC%E6%96%AF%E5%85%8B%E9%A0%90%E5%91%8A15%E5%B9%B4%E5%85%A7%E5%87%BA%E7%8F%BE%E6%95%B8%E5%8D%81%E5%84%84%E5%8F%B0%E6%A9%9F%E5%99%A8%E4%BA%BA-%E6%B3%95%E4%BA%BA%E7%9C%8B%E5%A5%BD%E7%9B%9F%E7%AB%8B-%E4%BA%9E%E5%85%89%E7%AD%89%E5%8F%B0%E5%BB%A0%E8%B7%9F%E8%91%97%E6%97%BA-223851410.html"
+        },
+        {
+          "title": "市占高達85%！全球人形機器人出貨 陸企天下",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIQXlZbjZjdG5TOGx1WHBCZlo4UWRJejF0MlN0UWgwOUhwNFJKcnhhMWpYalFZTHhJRC16NUxnRjNUckdtTGlxcjFsN3pUSExCWllrSkRFa0JPUdIBX0FVX3lxTE91ZFZsbEhkc2hBU3pOLXFieWhoYk51VFd6Vlcwa3RfU2s2UE1tY2JiNVJtdlVsZlpEbkJfazBDc1NJOGdJMk1sS1VEWW45V2hlcnA4YTA4N1gtZm9LLTdr?oc=5"
+        },
+        {
+          "title": "人形機器人卡在「安全關」 恩智浦坦言2030年後才有普及機會",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQmRkc3BWZ0REel9HUXBLbGRkc0FURkVzX3ZpcEZNX3JKNlk1S0dRcFZBUTQ5TUd1LUtZS1dScWI0NGhIMkY2ZG9sX25rYkV4cE1lU20zNE84QzlRcUZjWFlwX3hYeVNyRlhNMGU3MUhHQzF1bmdCV2lyOGM4aUpMc0hzTUlQSlpuRFRrdktXTlM5T2daS0RTSA?oc=5"
+        },
+        {
+          "title": "不懼AI雜音 全球半導體設備估旺到2028",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsSFVuaGVIZlA4Y29PREFhUXdDdzJXVkt2NGU0NHdveUxJSG9UX1lCNnFzV29PTl8wWUx1MHlUa1RJSVFIVHhIN0RLNDZSTnF4aXAwTEZsc00?oc=5"
+        },
+        {
+          "title": "SEMI預測：全球半導體設備銷售展望佳",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52MXQ5WmdDNVZhLU44Nk5qallzV20tVlExUGJ6WVR4WmhfRFdiWmFwUHNmNnJZMWR6bW1jSFNPb0M3QTJCOUd5WE5qX0I1WWp5VnpwZlBBUU1QV1RMV0ZZ?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "中國晶圓廠因出口管制受限，歐、日客戶傳出調整投片策略，聯電可望受惠轉單；同時三星晶圓代工業務恐再虧損一年，機構則預期2027年晶圓代工價格有望再度調漲，對聯電等台廠相對有利。",
+      "relatedStocks": [
+        {
+          "code": "2303",
+          "name": "聯電"
+        }
+      ],
+      "sources": [
+        {
+          "title": "陸系晶圓廠被卡 歐日客戶調整投片策略 聯電、力積電有望迎轉單",
+          "url": "https://money.udn.com/money/story/5612/9930764"
+        },
+        {
+          "title": "三星晶圓代工恐再虧1年 內部訂單與先進製程良率左右轉盈進程",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777384_B7Y41G8W774TPI59FVBC4"
+        },
+        {
+          "title": "機構：2027年晶圓代工價格有望再次調漲",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRnNUckpYNEpNZ2M3SU1XVXRBc3BZZmt6ZVhXOC1pakJXX05kVXc5Q19fZHlxSVlzc2otWDJGYl9kbTVIQ085VHk1VXo5dkVnWWFxb01taWJLZWxiWVJwZm5fbE9vb2pzLXZMdGZ3QlpRUGV5STN0ck9rNXYyOVhfX1c0Mm1TTENNZFd2RGZtdlV3WlZIQ2dicjkxcXhscks2TVd2RGktN2FUT2Fi?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "矽晶圓產業傳出復甦訊號，但環球晶轉盈進度傳落後同業，市場關注其規劃中逾千億元的擴產計畫能否在2027年迎來反轉。",
+      "relatedStocks": [
+        {
+          "code": "6488",
+          "name": "環球晶"
+        }
+      ],
+      "sources": [
+        {
+          "title": "矽晶圓復甦 環球晶為何落後《千億擴產能否迎來2027年反轉》",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PaTZ1bk1Ja29hNnJLU0xicVRFcS1FQmE4ekZ5VXJ4bmFqeVM0NmdJQzd3bnRCLXJ1OGMtT0djemVuMThjdkhXWl9Yd1JUUHFuUVczdFNfSmc?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "PCB／ABF載板擴產動能不墜：泰國PCB廠KCE計畫加碼投資85億泰銖、金像電同步在泰添購設備因應海外布局；中國設備訂單能見度更已看到2027年底；台廠景碩也公告以逾11億元新台幣訂購一批機器設備，顯示先進載板產能持續吃緊下的資本支出力道。",
+      "relatedStocks": [
+        {
+          "code": "2368",
+          "name": "金像電"
+        },
+        {
+          "code": "3189",
+          "name": "景碩"
+        }
+      ],
+      "sources": [
+        {
+          "title": "泰國PCB擴產KCE擬投85億泰銖、金像電添設備",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OZnJwTV82NXQ5TVFzUW5CTXowS3lqeC10OTVaQ2Eya3Z4MzdaNkhHbUhDLWJmOW93cDVwZlJsYVo5NXFMWlpLeXNEeERsNW8?oc=5"
+        },
+        {
+          "title": "AI帶動PCB擴產潮 中國部分設備訂單能見度直達2027年底",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777521_S9F6AXO0181NHV2D8CT3Q"
+        },
+        {
+          "title": "景碩公告訂購機器設備，金額約新台幣11.09億元",
+          "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+        }
+      ]
+    },
+    {
+      "summary": "光通訊供應鏈傳出正面進展：聯亞簽下四年期雷射長約並同步擴產、矽光子進度加速；頎邦法說會則透露矽光子封裝首年量產已貢獻約6%營收，預期2027年可望倍增成長，可望帶動更多IC轉單需求。",
+      "relatedStocks": [
+        {
+          "code": "3081",
+          "name": "聯亞"
+        },
+        {
+          "code": "6147",
+          "name": "頎邦"
+        }
+      ],
+      "sources": [
+        {
+          "title": "聯亞11月營收首破6億元 四年雷射長約、擴產與矽光子進度一次看",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jX2NNajNSMl9QTmFvZ0hnX0g4YkotbF9pQWh2TFp2M25kM1FrM2lQZ084SGRxNmF2aUFrZEdMeW9uZmp1d3hwZEN2c0lOTEppV2ZwYUpUSGw1aV80bWc?oc=5"
+        },
+        {
+          "title": "【頎邦FY2026 Q4 法說會】矽光子首年量產貢獻6%營收，2027年將倍數成長，驅動IC轉單挹注成長動能",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wdFFmLVNrMkZuTW9ncm4yR3RnTTRNMHRkcktIbkxqbl9tNmZwVzVWQnpTQ09rMi01Mnc5OGtzS1YzVmtaY0ZvNEZKM1MxbFN2bXR0dmVBQnVaV2h0Y2FWb00zLXM1dw?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "智邦正式發布重訊澄清媒體報導，否認曾對第四季營收成長、毛利率提升及全年EPS挑戰85元等財測提出任何預測或展望；同日AI高速傳輸買盤回流，智邦股價一度大漲近9%，帶動光通訊類股同步走強。",
+      "relatedStocks": [
+        {
+          "code": "2345",
+          "name": "智邦"
+        }
+      ],
+      "sources": [
+        {
+          "title": "智邦:澄清12/08財訊快報對本公司之報導",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xei1LOUtwdHRNSFBKbG5GdEJBN3FDWU5rUGFKQ1BvZnhqWmtTUmRKQXVQZWFtNEJ3T1dtNzdRdFJQR1hsMlV1WXh3dWFvNjg?oc=5"
+        },
+        {
+          "title": "AI高速傳輸買盤回流！智邦直衝近9% 光通訊3檔強勢表態",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqUlFPM3QwZFliTXFIXzBpd3pST2hteTJHbENVWkg0WlFvUlplWFYxcnNfVjVBejNLMGdBWDk0aVhrOEp0SjFWbWFfVzU?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "南亞科公告斥資逾7.7億元委由關係企業台塑工程興建屏東3D晶圓封測新廠，並召開重訊記者會說明相關關係人交易內容；基樁工程已發包，目標2028年下半年完成裝機，意味南亞科正式跨入先進3D封裝測試領域。",
+      "relatedStocks": [
+        {
+          "code": "2408",
+          "name": "南亞科"
+        }
+      ],
+      "sources": [
+        {
+          "title": "南亞科斥資7.72億元向台塑工程取得廠房興建相關工程 供未來生產使用",
+          "url": "https://money.udn.com/money/story/5612/9929962"
+        },
+        {
+          "title": "南亞科發布重訊！屏東3D晶圓封測廠發包動工",
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPYjRoYXdJWS1ZckRST21KcVB6S29QUkhQMjAwWUZpSEQ0NXIxdm9iS1ZNVmppQUItT0JUZW1PNGIxNkNvLVJZdkVMY2R4SUhURGtlMDVMMHhHQmhqWm9teGVERWVvOEJWMGcwYnhyTlN2SDFfZDdFNTVubW9oN1N6Wkg4a0YtczV1UkwzTVpjQlk4VTB3UWh0eTVuR0cxRy1UbVctU1JqbnBUQzhvdHBvWGVNQTdWOUVkWU5TYnZGdWNHWlJNVDJuTDY5SHNIQlpiY3VxblNwdHhhYWNFZThuQ3J5UXlwMFlEa3pOLVJXVE9qdW4yZHJraFRRcC14UURhczlZcG9RRDNhazg4RW9scTMxc1gzV3BVQTZEc3NJNjRjQnpUdWR0OWpKRV8wRHM?oc=5"
+        },
+        {
+          "title": "南亞科屏東3D封測廠基樁發包拚2028年下半年裝機",
+          "url": "https://news.cnyes.com/news/id/6686612"
+        }
+      ]
+    },
+    {
+      "summary": "被動元件市場傳出消費性訂單走弱、但AI相關需求缺口持續擴大的分歧格局，法人預期MLCC合約價漲勢可望延續至2027年第一季，對國巨、禾伸堂等台廠營運動能仍偏正向。",
+      "relatedStocks": [
+        {
+          "code": "2327",
+          "name": "國巨"
+        },
+        {
+          "code": "3026",
+          "name": "禾伸堂"
+        }
+      ],
+      "sources": [
+        {
+          "title": "消費訂單減、AI缺口擴大 1Q27 MLCC合約價漲勢延續",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUFFxMFExakxYdUdtOXN5NENONHM1ajBlZGMzNWY2N1NWTGJ5R1BaTlVBdWpZazJ3bDgzRWY3RDNXdzUzNUZuZVJZYmoyVTNBeFM3RWhKOU4zZWZjelROamQ3Q18yN2NFRWVoaHFFdXc5b190S282RHlQLTY2bFlPbUdERWhIalB1cmxlOWVPY1o?oc=5"
+        }
+      ]
+    }
+  ]
+}
