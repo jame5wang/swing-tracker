@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T23:42:46Z",
+  "items": [
+    {
+      "summary": "輝達延後申報的第三季10-Q已於12/9送件，揭露對台灣某客戶出口管制交貨的審查，若違規恐面臨「重大」罰款；疊加先前內控缺失疑慮，激化美股AI類股賣壓：道瓊暴跌1586點、費城半導體指數重挫逾4.6%。台指期夜盤同步重殺逾1273點，台股今晨開盤重挫逾500點、AI概念股全面遭殺。市場關注相關供應鏈客戶是否遭點名，技嘉已發布重訊澄清尚未接獲任何調查通知。",
+      "relatedStocks": [],
+      "sources": [
+        {"title": "輝達季報揭審查台灣客戶出口管制問題 技嘉發重訊澄清：未接獲調查通知", "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%AD%A3%E5%A0%B1%E6%8F%AD%E5%AF%A9%E6%9F%A5%E5%8F%B0%E7%81%A3%E5%AE%A2%E6%88%B6%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E5%95%8F%E9%A1%8C-%E6%8A%80%E5%98%89%E7%99%BC%E9%87%8D%E8%A8%8A%E6%BE%84%E6%B8%85-%E6%9C%AA%E6%8E%A5%E7%8D%B2%E8%AA%BF%E6%9F%A5%E9%80%9A%E7%9F%A5-221536042.html"},
+        {"title": "AI股賣壓加劇！美股道瓊大跌1586點、台指期夜盤跌1273點", "url": "https://tw.stock.yahoo.com/news/ai%E8%82%A1%E8%B3%A3%E5%A3%93%E5%8A%A0%E5%8A%87-%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E5%A4%A7%E8%B7%8C1586%E9%BB%9E-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E8%B7%8C1273%E9%BB%9E-222109957.html"},
+        {"title": "Nvidia's late 10-Q leaves results intact but warns Taiwan export review could bring material fines", "url": "https://thefactum.ai/articles/9e166276-be0a-4dd8-a676-8765144f822f"}
+      ]
+    },
+    {
+      "summary": "台塑集團旗下CCL／ABF載板材料傳出大缺貨，法人大幅調高南亞、台虹等目標價；南亞CCL產能近滿載，傳兩大美系ASIC客戶明年擬擴大拉貨。另有產業報告指出ABF載板供給缺口將延續到2029年後，載板三雄(欣興、南電、臻鼎)2027年營運能見度看旺，LG Innotek也傳吃下英特爾PC CPU FC-BGA訂單，顯示載板供需吃緊態勢持續擴大、非單一廠商個案。",
+      "relatedStocks": [
+        {"code": "1303", "name": "南亞"},
+        {"code": "8039", "name": "台虹"},
+        {"code": "3037", "name": "欣興"},
+        {"code": "8046", "name": "南電"},
+        {"code": "4958", "name": "臻鼎-KY"},
+        {"code": "3189", "name": "景碩"}
+      ],
+      "sources": [
+        {"title": "台塑四寶「3寶」狂喜！法人大調目標價91元、395元、89元 CCL、ABF載板PCB材料爆大缺貨", "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84WkJkZW1jYVViQndnalZEc1hHMUFYYkowT1ZIV2ZsZzJrVENYLTZGRHZ1ZkRKQmx0cUxLalBLdjJIbWIyMWhQM2tSaw?oc=5"},
+        {"title": "台玻毛利率狂飆31.6％、南亞CCL產能近滿載！兩大美系ASIC客戶明年擴大拉貨法人看好雙雄逆勢吸金", "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HeEhIN1Vvb0hTSDVaLVhYTnQxLU1DS1NBS0NKeXhhYzR4R3dZVTBta2U5OGx2MU1WQjVYcm5lMkpiZGEwcUxQQlZuTQ?oc=5"},
+        {"title": "供不應求 載板三雄2027續旺", "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94TDMwaWpLVUdLdUtCU3FBbFdwT3M1STkyMGtYOHlzdjJ6b011LW1WWkM2TTl0NEJjUTFIWnowTzJIa0hLbFZad21scmtYa0tiVVc4SVdxZnVkNFlHTGZDRC0ya1BEbFNMNktj?oc=5"},
+        {"title": "載板大廠轉攻 AI 伺服器！LG 傳吃下英特爾 PC CPU FC-BGA 訂單", "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aTFVxX1djSWQ0eWlxVFlPNnlJVGhiOUFJSVR2eUtqV3djbHRxTzdYenNTVXN4NEtjdkNaZHZBS2lfR2M4YXRSWFhtaG51UWFHMWMtSmt4N1hzUktOZUIxR1B3?oc=5"}
+      ]
+    },
+    {
+      "summary": "記憶體現貨報價出現降溫訊號：DDR4連續8週下跌、DDR5周跌6.6%，但零售價仍處歷史高檔；美光352億美元庫藏股額度解禁，市場解讀為對沖AI記憶體需求波動的緩衝。三星HBM研發組織3年內二度改組、新設邏輯團隊搶攻客製化記憶體；SK海力士傳評估在馬來西亞新設記憶體封測廠；中國YMTC則傳擬在武漢增建4座NAND廠，記憶體供應端競爭持續加劇，對南亞科、華邦電等台廠後市添變數。",
+      "relatedStocks": [
+        {"code": "2344", "name": "華邦電"},
+        {"code": "2408", "name": "南亞科"}
+      ],
+      "sources": [
+        {"title": "記憶體漲價潮鬆動！DDR4連跌8周、DDR5回落6.6% 零售價格仍近歷史高檔", "url": "https://news.cnyes.com/news/id/6689629"},
+        {"title": "美光庫藏股解禁了！352 億美元額度成 AI 震盪緩衝墊？", "url": "https://news.cnyes.com/news/id/6689769"},
+        {"title": "三星HBM研發組織3年3變 新設邏輯團隊投入客製化記憶體", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777705_S2K8YA5OLNDPYA6AP0BRT"},
+        {"title": "SK海力士評估在馬來西亞設記憶體封測廠", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UTlZmU1ZiYWFseVJORGxpdkhPUTJiMThwYnlBT2NQVHFteWxaZm5LcDV2TnllWE8xRXVuZjEwWm1mR1hwcDZZaXo2YThPclE?oc=5"},
+        {"title": "中國YMTC擬在武漢增建4座NAND廠，記憶體供應競爭升溫", "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRTzNESEF1X291RG95cUVYZWpZRjcxeW9MVV9McE81X2RDZHdIaGZSM1paVmI0TTE2RWpFMHZ5Ynd1ZW1wLVQweEFXX2tlZHlNcjhOUGhKdG42d1JZd1lQYi1iZ3pVZGNUS1BOeGlUNU05LXNXOERkSE9R?oc=5"}
+      ]
+    },
+    {
+      "summary": "集邦科技(TrendForce)統計顯示，今年第3季全球前十大晶圓代工廠產值創歷史新高，台積電市佔率衝上74%、幾乎囊括本季全部新增產值，是十大廠中唯一逆勢擴張的業者，龍頭地位持續拉開差距，對台灣晶圓代工供應鏈整體競爭格局具指標意義。",
+      "relatedStocks": [
+        {"code": "2303", "name": "聯電"}
+      ],
+      "sources": [
+        {"title": "全球十大晶圓代工廠第3季產值創高 台積電市占74%穩居龍頭", "url": "https://money.udn.com/money/story/5612/9932592"},
+        {"title": "集邦：Q3全球前十大晶圓代工產值創高 台積電市占飆74%穩居霸主 世界先進、力積電營收齊步增", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xU0NwNEszWks5UGZQbURvRUVubVUzTmVOZGQ3OV9PYlBseE5Fakl6WFlTY0hCTF85RHpnM0hrUWphYzduNmx3UXloSVc5cW8?oc=5"}
+      ]
+    },
+    {
+      "summary": "大立光今年以來第8度在台中南屯獵地擴產，再斥資13.8億元購置廠房土地，外界解讀為加速布局CPO(共同封裝光學／矽光子)新事業，顯示公司積極為新產能預作準備。",
+      "relatedStocks": [
+        {"code": "3008", "name": "大立光"}
+      ],
+      "sources": [
+        {"title": "大立光今年八度出手獵地 砸13.8億元買台中南屯廠辦", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777757_BAT6AG3Y6B348S642ITNW"},
+        {"title": "大立光砸13.8億獵地 外界預期CPO新事業加速擴張", "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oOWVqSDlsWTgxcmdDMFZPRWVYZW5JZ1pWWGhrLUtEeDNOdGJQV2ZUVEtRUlNQODBlSEVzU2JhRUFWU3Jrek9vWlBlZHRxLUpq0gFWQVVfeXFMUF81UENXc3VzaC1fckRDMnBET0pkNVNhRWNONUhReHlWYXZtOUV2WFdmSFZiOS1SSWh1aV9qb2ZRbXlBRXlBMUJtYkRqZHo2dXFxckdmc0E?oc=5"}
+      ]
+    },
+    {
+      "summary": "矽晶圓廠合晶宣布加速擴建彰化二林廠，目標將12吋矽晶圓月產能大幅提升近9倍，反映半導體用矽晶圓需求持續成長、廠商積極卡位擴產商機。",
+      "relatedStocks": [
+        {"code": "6182", "name": "合晶"}
+      ],
+      "sources": [
+        {"title": "合晶加速擴建彰化二林廠 12吋矽晶圓月產能拚增九倍", "url": "https://tw.stock.yahoo.com/news/%E5%90%88%E6%99%B6%E5%8A%A0%E9%80%9F%E6%93%B4%E5%BB%BA%E5%BD%B0%E5%8C%96%E4%BA%8C%E6%9E%97%E5%BB%A0-12%E5%90%8B%E7%9F%BD%E6%99%B6%E5%9C%93%E6%9C%88%E7%94%A2%E8%83%BD%E6%8B%9A%E5%A2%9E%E4%B9%9D%E5%80%8D-081414340.html"}
+      ]
+    },
+    {
+      "summary": "日月光投控發表新一代精準失效分析技術，可將先進封裝的故障定位時間從過去約100分鐘大幅縮短至1秒內，有助加速半導體封裝開發與量產除錯效率，強化其在AI先進封裝領域的技術優勢。",
+      "relatedStocks": [
+        {"code": "3711", "name": "日月光投控"}
+      ],
+      "sources": [
+        {"title": "日月光擴產拚AI商機 失效定位從100分鐘縮至1秒內", "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LazN2OTVKUFE5S3M4ZVRZcUlXU0xwSXp3aFhnandFM1lTQ1R4U2VNeWhmOXBZUE5xVERvR3VZVmY1UnVoRUJTTXNyYTdxSkpKaVlmVkZhcnJZTmV2WHhVVE1nMkRfdw?oc=5"},
+        {"title": "日月光打造精準失效分析技術 加速半導體封裝開發與量產", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777760_VCJ8L5635VLDCW1EIJP2F"}
+      ]
+    }
+  ]
+}
