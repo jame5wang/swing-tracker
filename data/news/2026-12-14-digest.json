@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-13T23:44:32.472771Z",
+  "coversWeekend": true,
+  "items": [
+    {
+      "summary": "散熱大廠健策證實資訊系統遭駭客攻擊，暗網流出消息直指入侵與輝達機密資料外洩事件有關，駭客聲稱握有1.17TB資料並點名健策等286家客戶可能受害；健策回應目前資訊系統服務正常、對財務業務無影響，但事件仍在調查中，公司股價盤中一度跌停。",
+      "relatedStocks": [
+        {
+          "code": "3653",
+          "name": "健策"
+        }
+      ],
+      "sources": [
+        {
+          "title": "獨家／輝達機密曝光！駭客罕見受訪全說了 台廠「健策」也遭點名",
+          "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOQ1FvdlZiRzR2ZHZRcEh3dHhYTWlURnVFQmFhX3l5S1lsMGpxdHoxRnZNSHdjZzFTcFdjczdoYU5pYXpQb1JQakFGVUVJOVYzbW1jc2tILUc3Yi0xdXFGOWNrcm9sRENRbUxlZnpJRWZTczNTd283NENheHpDR3MxTmQta0prMll0eTNyOHhvSnBXU2NYV0dScmt4UUVHd2Q5YVA5bUFaQ1RpS01tTm9rb0VaNEJvRG4xVzZzR1ZLc19NQU1YbFEzM1FobFRwdE1Gcl9kVkQ2Wl9JVWtRSEYwckRUbzIxUk83UUFaeDhBMXNSYVRfdWdpMHRGTFVaTFJzRXVjbHFxV3pCcVlZeW9uQ1FfMW1NRVI5QXp3SmJIVGcxY0VoU0l4ZUlnNnFMbWt5aS0teW9Uanc5clJMaUpFaVNGRXlMcGJnSm00bmI1ZnVTQ0M5S0k3YTFGNkQ?oc=5"
+        },
+        {
+          "title": "輝達遭勒索！駭客喊握1.17TB點名「健策」286客戶恐遭殃",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JYmRRQmtJVHhKNlFEa2lLa3dOUFgzWTBrYXJabTlfU0YwaElhNENmMTBxMHJnemxMOFpHeHI2d0NkaUdlaE1zdlZEUFNweWZLUEZnWW9R?oc=5"
+        },
+        {
+          "title": "健策證實遭駭，駭客於暗網稱取得公司資料",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oRXRtR3ZCTGtCUGp5Sjg1THZtX0ZCT3RNdGhybXN0X2lqQVpldHhrYzMyNEtpMzI1X2FCX2IyRWFFR1BrWWlFc2hEOF9VT05MeFRlSnd3?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "台股上週五(12/11)收盤重挫2065點、失守37000點，創史上第6大單日跌點，主因美國11月CPI年增3.7%激化Fed後續升息疑慮、費城半導體指數重挫逾4%拖累台積電ADR；同時AI資料中心融資疑慮再添變數——英國AI新創Nscale證實因資金未到位，暫停旗下供輝達晶片進駐、與Anthropic合作的西維吉尼亞州8GW資料中心園區建設，IPO也延至明年，市場解讀為輝達扮演「資料中心金主」角色降溫的訊號，連帶衝擊台股AI供應鏈權值股全面重挫。",
+      "relatedStocks": [],
+      "sources": [
+        {
+          "title": "收盤/台股跌2065點 寫史上第6收盤跌點",
+          "url": "https://www.mirrormedia.mg/external/setn_1953004"
+        },
+        {
+          "title": "【12/11 台股收盤】台股為什麼大跌?費半重挫、AI 融資添壓",
+          "url": "https://www.pocket.tw/school/articles/article-mxioxa92/"
+        },
+        {
+          "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+        }
+      ]
+    },
+    {
+      "summary": "台塑集團旗下台化、南亞攜手富邦合資成立富邦智能運算，南亞董事會通過以13.5億元參與現金增資（與台化合計43.5億元入股），並規劃三方合計砸300億元在宜蘭打造80MW規模AI資料中心(AIDC)，預計2027年底完成供水供電，是台塑集團首度跨足AI算力基礎建設、從傳統石化本業轉型的指標案例。",
+      "relatedStocks": [
+        {
+          "code": "1303",
+          "name": "南亞"
+        }
+      ],
+      "sources": [
+        {
+          "title": "台化南亞結盟富邦砸300億建AIDC 預計2027年底供水電",
+          "url": "https://www.cna.com.tw/news/afe/202612110178.aspx"
+        },
+        {
+          "title": "台化、南亞進場 AI 宜蘭資料中心！43.5 億元入股富邦智能運算",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZEZvamZYSmVZR0VJRG93RDRnSl8wc1ByaG4wQWtBcWgwRnh4RXE4cnAyODNCaXJOdjNNVWdCZ0RWbFktbVYyelgxOEk2NTY3Rk1YNUZCUDA4Q2V5T2NkZlpCLWcxa19nT0hiQUZ3SGNvajVKVjZHbHNHeEExUzZYV2ZJSkY1OXJkMEVFNjI1MDVfTWRjRG1j?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "AI伺服器需求持續爆發，市場傳出高階PCB載板產能遭搶訂一空，交期已拉長至一年，ABF載板供需吃緊格局延續；但同時也有產業報告對PCB族群發出警訊，指若AI基礎建設投資降溫疑慮擴大，恐波及從載板到上游材料的整個供應鏈，提醒留意短線評價已偏高的風險，顯示市場對這波AI建置循環出現多空交錯看法。",
+      "relatedStocks": [
+        {
+          "code": "3037",
+          "name": "欣興"
+        },
+        {
+          "code": "8046",
+          "name": "南電"
+        },
+        {
+          "code": "3189",
+          "name": "景碩"
+        },
+        {
+          "code": "4958",
+          "name": "臻鼎-KY"
+        },
+        {
+          "code": "2368",
+          "name": "金像電"
+        }
+      ],
+      "sources": [
+        {
+          "title": "AI伺服器爆發搶光產能 高階PCB載板缺貨交期拉長至一年",
+          "url": "https://tw.stock.yahoo.com/news/ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E7%88%86%E7%99%BC%E6%90%B6%E5%85%89%E7%94%A2%E8%83%BD-%E9%AB%98%E9%9A%8Epcb%E8%BC%89%E6%9D%BF%E7%BC%BA%E8%B2%A8%E4%BA%A4%E6%9C%9F%E6%8B%89%E9%95%B7%E8%87%B3-%E5%B9%B4-052345511.html"
+        },
+        {
+          "title": "AI基建警報響起！PCB族群集體躺平 從載板到材料無一倖免",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TRGc2eVgxcDVwZHpaT0l1RzFPYzRPNlQ5Y1JoN1V6MFpwcVhDeTNTN1RLZWxlRHRtbEFpRE9sa3dhSG1kbmFhUUptSnc?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "環球晶法人估計營運谷底已過，受惠新廠稼動率提升與晶圓報價調漲雙重助攻，2027年可望迎來多頭行情；另有產業報告指出明年矽晶圓供需恐更形吃緊，下游客戶追加供貨需求升溫，法人看好新簽長約及現貨價格同步調漲，整體矽晶圓族群後市能見度轉佳。",
+      "relatedStocks": [
+        {
+          "code": "6488",
+          "name": "環球晶"
+        },
+        {
+          "code": "6182",
+          "name": "合晶"
+        }
+      ],
+      "sources": [
+        {
+          "title": "環球晶營運谷底將過？新廠稼動率、晶圓漲價雙助攻 法人估2027年多頭可期",
+          "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQNG9qX052Slk4ZktRd1R6WURlT3BILUFwSWk2cE5rR0xJRnBoUTc5ZVJXVV9oTDRfUUtNejBSQjZicGhpYWVob0c2UFNFS2NWWm9iZnlHR2NudFVmZUpYZTZHXzRjcGpKb09OYVdsM1ZJeUxudXJhQnB2SHNONzVvbkJXRWVMNnFOelp5N19EUmlBbjFXQlpLc09NTlNidjU1a0RWYUZzNnhZdnQtLXdvZlZXX1A0ZUN5SUNUbmg0U3lmSlNJY012bXFuTlN1S1VUYl9haEpqWkRIYW9WX0xJU3FQY0FtTTJNTVFJeDF4X00yajJZbi1zaXRJNVByb0t6RXgyM3U4RlBGcENDYmNPWTR3Z1dWbjdKQXhON1NDMDVYbFI3anlrZjFGV09DNmhOU094RU1OUUJyWnNLT1VuVXB0aHlpNjZYVDhLQVVhRFJzZFFmS2lGajNYc3lzaUdSWG1sVUlVQThHRUNsLUdiQkpVQ19kMGpBTlQydXhoTHBNODZYZkxUMFlpQjlSOEtrSm91ZE9NSkpFTGktUmNBZTFPeHZYZjllZS02MFdsN0RHdHNtd3dYZmMwcElVWHpq?oc=5"
+        },
+        {
+          "title": "明年矽晶圓供需恐更加吃緊！客戶追加供貨需求升溫 法人看好新長約、現貨價格雙雙調漲",
+          "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxNWnI0YzhlemZ5UUVFZENyV0lXU1pyVU5lWjNZZFZ1d19nRGlBTFBkT1FLYy1vRDFqUTZkc3BZSHB4eEloaW8xVXlSQ0xSaFlnSjREU2hDc1RkaDY0ZWlGYWduampoUGdmNjVJSDJOMU1qdE0ybXhubWtzTURCWUVYMzMwUUlzQ3pZbnNRdHVvbEZWX01iSkUwTDVhYjMyRThMbWxOaHdBSWJhem1XVTJFMF8wWGFPYW9VN1VoSDZSWkcxU21fZENMZ0NsMi1lOEZNNlo2UmROQzJpdGhaamFMSlBOU2Q0VEdEOEY1Uk5SM0s2UnBScGNRRUZXR3hyN293cVozZ2U4MWJLRWpCMTNxR3RHa2VnZk9ScEY3TkZ6ejVhZjViVlZNRjdHRkEySzlINWdJQmNMd3lrTzNNV1Rld084bDVsNElUY0NEckhBNERlLTBlazF6aGthYXQ0NWtCRTV6RGtfMU5uRUhmMFdTajJ3R1RaWHI5QTNHTUtQZUhRTnh3a2FkZjlKVDVuVFh2YmNNZ29VZVp5OVI0bnZuaDZ2Ym5jZnF3OVZBNWdkTHJ3Z0FWMEctM0ZQenRGVGxtODl0ZTFzYmdyNjVyS3FDTGZnb190a1hTdkJVT0ZsVUt3azJUVXl4dlRFVzNGNWNFdThlRVBtMXA3akJaN2RnVjNITGNhbmFYQm44Nkl4OFF2VEIwVkgtZ3R5YnRNR0hsWHRYMDRLT0JvN242cDVzaU8wckI?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "受中國CCL龍頭建滔等陸廠數度調漲玻纖布報價影響，全球玻纖布供需吃緊格局延續至12月、報價再度調升，台廠南亞等CCL相關廠商可望受惠成本轉嫁效應，法人看好相關族群Q4本業獲利持續走高。",
+      "relatedStocks": [
+        {
+          "code": "1303",
+          "name": "南亞"
+        },
+        {
+          "code": "2383",
+          "name": "台光電"
+        },
+        {
+          "code": "6274",
+          "name": "台燿"
+        },
+        {
+          "code": "6213",
+          "name": "聯茂"
+        },
+        {
+          "code": "8039",
+          "name": "台虹"
+        }
+      ],
+      "sources": [
+        {
+          "title": "玻纖布供需吃緊、12月再掀漲價！Q4本業獲利有望續創新高 今年EPS上看5元",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JbTB6c1BTUzJCTDNGNFF1V0NLU1pFVXNLZXctZGRDcnhlcHN3SHNlUWo0aTJxMm5uMGJJbVFNUVFoZ1NOeS00TGtDSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "記憶體市場訊號分歧：NAND現貨價單週重挫近兩成，中國長江存儲（YMTC）傳出低價拋售恐慌，群聯轉向原廠洽談明年備料因應；但同時外資喊多美光、群聯目標價上看2700元，看好記憶體缺貨潮恐延燒至2029年。市場「AI雜音」不斷，部分法人開始示警記憶體盛況可能出現消退跡象，牽動南亞科、華邦電後市能見度，顯示記憶體多空雜陳格局仍待釐清。",
+      "relatedStocks": [
+        {
+          "code": "8299",
+          "name": "群聯"
+        },
+        {
+          "code": "2408",
+          "name": "南亞科"
+        },
+        {
+          "code": "2344",
+          "name": "華邦電"
+        }
+      ],
+      "sources": [
+        {
+          "title": "NAND現貨單週跌兩成 群聯轉向原廠談明年備料",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sNkF5Z01ma1pPYmhNQzhZeW5NSktaeWIwbHB1WDNaM1hzcERoa2ZISlF3aF84WDJsbE1uY3pBYzZnbjEwbk1ISkxwNHE3VWhsdlZKWTNB?oc=5"
+        },
+        {
+          "title": "AI 市場雜音不斷 記憶體盛況看見消退跡象 將牽動南亞科、華邦等後市",
+          "url": "https://money.udn.com/money/story/5612/9937939"
+        },
+        {
+          "title": "中國NAND拋售恐慌、Wafer報價鬆動 長江存儲供需最大變數？",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777878_H2S7L2138FKT7X7PJWNK9"
+        },
+        {
+          "title": "外資喊「這記憶體」目標價636元！美光狂飆11％吹響反攻號角 群聯也上看2700元、記憶體缺貨潮恐再延燒3年",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rcnJGdjVYbjdwR0tNWDNnaTc2OUF0cHlWeTdhN0JrZ2o2QWVhelVRaUxIeXFSSmNyMnF4Y1VqOENWSl9aMy1sMzk0Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "矽光子/CPO供應鏈持續擴產：上詮砸33.3億元擴產，已有逾5家客戶送樣，明年主攻6.4T新產品、產能規劃一路開到2029年；三星也加入矽光子市場戰局，傳下週展示光學引擎原型、目標2027年推出產品，正面叫陣台積電CPO布局，顯示矽光子已成為各大廠競逐的下一波AI基礎建設戰場。",
+      "relatedStocks": [
+        {
+          "code": "3363",
+          "name": "上詮"
+        }
+      ],
+      "sources": [
+        {
+          "title": "豪砸33.3億搶攻CPO！矽光子大廠逾5家客戶送樣、明年主攻6.4T 新產能一路開到2029年",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yZFBTcU1CMkU3VFZ2eV94YzJaVlJmSURGY3E2VktlOWtSQkNlejl3Z1UyV1NvdFMxNjNDam1FTjljekhud01XcHhWUQ?oc=5"
+        },
+        {
+          "title": "三星搶攻矽光子市場叫陣台積電！下周展示光學引擎原型 2027年拚推出產品",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VQ05NYnhRNFBUamluVXR4QWFGLUw2b3RNbVZfTUhMbDBDbERKaThQRWhiOWJSRkRTMC14MHBOVDN5b3IteklRaVdMSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "ASIC競賽不只拚技術更拚資金：聯發科、世芯-KY、創意三家合計已在海外募資逾1,600億元，搶攻客製化AI晶片明年量產商機；小摩同時發布報告指出博通FY27 AI營收指引強勁，驗證亞洲科技景氣度，偏好ASIC優於GPU標的，並點名聯發科為Google TPU供應鏈首選。",
+      "relatedStocks": [
+        {
+          "code": "2454",
+          "name": "聯發科"
+        },
+        {
+          "code": "3661",
+          "name": "世芯-KY"
+        },
+        {
+          "code": "3443",
+          "name": "創意"
+        }
+      ],
+      "sources": [
+        {
+          "title": "ASIC大戰不只拚技術、更拚財力！聯發科、世芯-KY、創意海外募資逾1,600億元 搶攻AI量產商機",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1STjlDSnh5MmNDZkgxTXBTdTc1Mjlpa0stc1pxNThDMlNTUm9kVGMwZ1EzUWRVd2l5TlVMOFdkMHJFYUNleWRHaWtMcnB3ZUt6ZUx0eWxFdXRJM2pBX0xj?oc=5"
+        },
+        {
+          "title": "小摩：博通FY27 AI營收指引強勁，亞洲科技景氣度再獲驗證，偏好ASIC優於GPU標的，TPU供應鏈首選聯發科",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhOEhMX1B5ZmFsbmYxVDFCNVFYb0tBN0hRUktHVnpDbGdiWDBSc2g5UjZjQWpPUXY4WjM3SmFrMTdfd2pBdTFBOUg1MGlXQjE2czlWaTBqRjR0RVpfaXhtaXNLaF9GUTZpdWc?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "日月光投控董事長張虔生今年以來已砸下692億元購置9塊土地，積極興建22座新廠搶攻AI封測商機，帶動公司營收連5個月創高、高階封測佔比持續提升；市場同時傳出輝達調整對雲端服務商的晶片銷售模式，有利台灣先進封裝與測試廠雨露均霑。",
+      "relatedStocks": [
+        {
+          "code": "3711",
+          "name": "日月光投控"
+        }
+      ],
+      "sources": [
+        {
+          "title": "財經焦點／張虔生豪砸692億買9塊地 日月光狂建22座新廠搶AI財",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BNlRWOFh0VkhfeWFaYmJQNmFsZGpMY1kxVjQxNjNlVURJUDFQRjdZN090ZGJGd1YybEQwOXlxYy1FOHVtOGFTTW03SUlsaFJkc0Zn?oc=5"
+        },
+        {
+          "title": "《科技》NVIDIA對雲端商調整銷售模式 台灣先進封裝、測試廠受惠",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdjNTcGpwSV9BLTFTT3dua29qUDEwYnRhQWd5UWlqTXpwOHhXN0d0Qm1USFpESHRPcldxY3Q5VEg4UmRKMDdPMGdOTVBLcnE4em44MXJFbzdsbW5hR29ZUEV1aTh3aHdVMHIxT09NaThTeGNnTXFBQjVQNFc2OVFWODJVX1loTVBn?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "全球晶片掀起新一波漲價潮，類比IC與被動元件報價全面喊漲；日廠太陽誘電加碼布局AI高階MLCC商機，規劃馬來西亞新廠提前2年於2028年投產、目標年產能增幅上看15%，反映AI伺服器一片主機板即需用上數萬顆電容，帶動被動元件供應鏈持續吃緊。",
+      "relatedStocks": [
+        {
+          "code": "2327",
+          "name": "國巨"
+        },
+        {
+          "code": "3026",
+          "name": "禾伸堂"
+        }
+      ],
+      "sources": [
+        {
+          "title": "全球晶片掀新一波漲價潮 類比IC與被動元件全面喊漲",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zWi1JQndhTGNFNWZnWTNUd2d2YXViZmY4WTVKSkxYX1RHSWxhQUxYSXJuYkgwdFpjeVdKeXFPN2xzTkd3MnhqdXhJSmdxejBBWlE?oc=5"
+        },
+        {
+          "title": "太陽誘電搶攻AI高階MLCC 馬來西亞新廠拚2028年度啟用、產能年增上看15%",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777822_4KP7C13P3TD0AE112A855"
+        }
+      ]
+    },
+    {
+      "summary": "南韓LG Display以OLED滲透率增速不如預期為由，撤回原規劃的新廠投資案；台灣廠商則加速退出傳統LCD產能、轉向OLED布局，但終端消費兩極化加上中國面板廠持續擴產搶市，台灣面板供應鏈轉型競局後續走向仍待觀察。",
+      "relatedStocks": [
+        {
+          "code": "3481",
+          "name": "群創"
+        }
+      ],
+      "sources": [
+        {
+          "title": "OLED 滲透率增速不如預期 LG Display 撤回新廠投資",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MeWtreWMxcUZLaTNINTJNNFJQQlZTU2w4dENhbUFISFlVVmtfM09zNzZUTWtOR2J1dU8wVnctTm9vdlVwTkVRLW9pRU9SdXNyelNpZVp3?oc=5"
+        },
+        {
+          "title": "台廠LCD退場推波OLED轉換潮 然消費兩極化、中國擴產牽動競局",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000777715_BMR6MUPR23DK8U4QWZETI"
+        }
+      ]
+    },
+    {
+      "summary": "台積電美國亞利桑那P3廠發包效益浮現，帶動國內半導體設備廠在手訂單達1709億元，可望在年底迎來入帳高峰，法人喊目標價上看580元；工業自動化廠盟立集團則傳出切入美系人形機器人供應鏈，顯示台廠正加速從半導體設備跨入AI機器人新戰場。",
+      "relatedStocks": [
+        {
+          "code": "2464",
+          "name": "盟立"
+        }
+      ],
+      "sources": [
+        {
+          "title": "手握1709億訂單！半導體設備廠迎年底入賬高峰 台積電美國P3廠助攻、目標價喊580元",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zUmgtUXJENzE5WWx4NktiazVzZkJRdHI2SEtxajNRZjR4UWt5T1Jad3d2eEtCVDZ6dmZiWGU2Y3N3WmszMGVhTFpFcw?oc=5"
+        },
+        {
+          "title": "盟立集團 切入美系機器人供應鏈",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBicHFFVUFiOHQzYkNPNkRsa19CY1lHVlk4VUgxdG9SZkYtcks0elVDU1dyZE9pM1JuaGh5NUd0di03dFVuWWxZWENubF9fLURMbUhFd1pYamRwVGRDN2llb2FTWXNUUkgyU3Bz?oc=5"
+        }
+      ]
+    }
+  ]
+}
