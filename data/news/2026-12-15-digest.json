@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T07:39:14+08:00",
+  "items": [
+    {
+      "summary": "美股週一因AI投資疑慮全面重挫，道瓊收黑近500點、費城半導體指數摔逾3%，科技與金融股成重災區；台積電ADR跌2.35%、聯電ADR重挫5.56%，台指期夜盤同步重殺474點，為台股今日開盤蒙上陰影。",
+      "relatedStocks": [{"code": "2303", "name": "聯電"}],
+      "sources": [
+        {"title": "【盤前】AI投資疑慮費半重挫3%！台指夜盤殺474點 台股反彈恐中斷", "url": "https://tw.stock.yahoo.com"},
+        {"title": "美股開高走低！科技股、銀行股雙殺 道瓊收黑近500點、費半跌281點", "url": "https://tw.news.yahoo.com"}
+      ]
+    },
+    {
+      "summary": "光寶科董事會通過以不超過4,800萬美元（約合新台幣14.4億元）收購仲琦旗下越南子公司Hitron Technologies Vietnam 100%股權，同時加碼6.8億元升級高雄廠供電基礎設施，雙管齊下強化AI伺服器電源與BBU（電池備援單元）產能，瞄準AI資料中心供電商機。",
+      "relatedStocks": [{"code": "2301", "name": "光寶科"}],
+      "sources": [
+        {"title": "仲琦向光寶科出售越南子公司 交易金額預估不低於14.4億元", "url": "https://news.cnyes.com/news/id/6693081"},
+        {"title": "仲琦出售越南子公司予光寶科 生產業務由明泰承接", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778141_U3B25RIM3PTCEO2BU0OXG"},
+        {"title": "仲琦出售仲琦科技(越南)100%股權予光寶科，獲利估約2760萬美元", "url": "https://tw.stock.yahoo.com/news/%E4%BB%B2%E7%90%A6%E5%87%BA%E5%94%AE%E4%BB%B2%E7%90%A6%E7%A7%91%E6%8A%80-%E8%B6%8A%E5%8D%97-100-%E8%82%A1%E6%AC%8A%E4%BA%88%E5%85%89%E5%AF%B6%E7%A7%91-%E7%8D%B2%E5%88%A9%E4%BC%B0%E7%B4%842760%E8%90%AC%E7%BE%8E%E5%85%83-211500453.html"}
+      ]
+    },
+    {
+      "summary": "日月光投控近兩個月內第三度擴廠，再於南科承租近1.7萬坪土地、租期20年，用以擴充先進封裝產能，顯示公司持續加碼高雄布局以因應AI晶片先進封裝需求的強勁成長。",
+      "relatedStocks": [{"code": "3711", "name": "日月光投控"}],
+      "sources": [
+        {"title": "日月光擴大高雄布局 租下南科近1.7萬坪土地20年", "url": "https://money.udn.com/money/story/5612/9939426"},
+        {"title": "日月光投控近兩個月三度擴廠 南科再租近1.7萬坪土地", "url": "https://ec.ltn.com.tw/article/breakingnews/5672549"}
+      ]
+    },
+    {
+      "summary": "記憶體產業動態分歧：DIGITIMES報導三星HBM市佔差距一年內大幅縮小24個百分點、直逼SK海力士，中芯也僅差0.3個百分點緊追在後；設備端受惠HBM與先進邏輯IC擴產需求，日廠Disco訂單能見度已看到2027年；但NAND現貨市況疲弱下，工商時報示警明年NAND合約價恐轉跌，記憶體上下游景氣分化值得留意。",
+      "relatedStocks": [
+        {"code": "2344", "name": "華邦電"},
+        {"code": "2408", "name": "南亞科"},
+        {"code": "8299", "name": "群聯"},
+        {"code": "6531", "name": "愛普"}
+      ],
+      "sources": [
+        {"title": "三星強勢追趕SK海力士 HBM市佔差距1年大幅縮小24個百分點", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778069_A4MLI8XJ7ZD0XY8DQYQOY"},
+        {"title": "中芯僅差0.3個百分點逼宮三星 HBM4、泰勒與Tesla能救火？", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778066_TPP1N8KX5TE6XE730ZWV7"},
+        {"title": "HBM、先進邏輯IC推升設備需求 Disco訂單能見度直達2027年", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778100_DG62IS3TLBIMHQ16DBBGN"}
+      ]
+    },
+    {
+      "summary": "DIGITIMES報導日廠愛德萬測試（Advantest）看旺AI長期測試需求，規劃SoC測試設備年產能力拚擴充至2萬台，反映全球AI晶片測試設備需求持續吃緊，可望帶動台灣探針卡與測試介面相關供應鏈同步受惠。",
+      "relatedStocks": [
+        {"code": "6510", "name": "精測"},
+        {"code": "6223", "name": "旺矽"}
+      ],
+      "sources": [
+        {"title": "愛德萬測試看旺AI長期需求 SoC測試設備年產能力拚2萬台", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778068_DSYL4Q0O72YGYH75U9ANS"}
+      ]
+    },
+    {
+      "summary": "博通持續擴大玻璃基板供應鏈布局，繼與三星電機合作後，再攜手Toppan在新加坡建置試產線，瞄準明年試產玻璃基板，加劇高階IC載板材料世代轉換（ABF→玻璃基板）的競賽態勢，為台灣ABF載板三雄的中長期競爭格局增添變數。",
+      "relatedStocks": [
+        {"code": "3037", "name": "欣興"},
+        {"code": "8046", "name": "南電"},
+        {"code": "3189", "name": "景碩"}
+      ],
+      "sources": [
+        {"title": "博通擴大玻璃基板供應鏈 繼三星電機後再攜Toppan建試產線", "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778111_05L26EPZ062RTN2U5V8CB"}
+      ]
+    },
+    {
+      "summary": "穩懋因SpaceX星鏈V3衛星發射，看好2027年低軌衛星通訊需求放量、並預期光通訊業務可望接棒成長動能，反映化合物半導體廠在衛星通訊與地面光通訊應用上的雙重成長題材。",
+      "relatedStocks": [{"code": "3105", "name": "穩懋"}],
+      "sources": [
+        {"title": "SpaceX星鏈V3點火 穩懋樂觀2027低軌衛星需求、光通訊接棒", "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ISVF2YkFmazlZdmE2ZFdkXzUyb0tRVlFRV2NTRkk0T3ZFUEJRUWRBNnFvZHpMckZHSlJjbFgyN3pxNS1UVjc1NVNXNGc?oc=5"}
+      ]
+    },
+    {
+      "summary": "經濟日報報導力旺鎖定AI資安需求升溫趨勢，提出三大策略支柱布局，準備迎接下一個成長階段，顯示公司在矽智財（IP）本業之外，積極往AI時代的晶片資安應用延伸。",
+      "relatedStocks": [{"code": "3529", "name": "力旺"}],
+      "sources": [
+        {"title": "AI 資安需求升溫 力旺三大策略支柱 迎下一個成長階段", "url": "https://money.udn.com/money/story/11162/9940191"}
+      ]
+    }
+  ]
+}
