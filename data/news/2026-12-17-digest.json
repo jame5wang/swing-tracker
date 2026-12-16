@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T07:40:00+08:00",
+  "items": [
+    {
+      "summary": "美股12/16反彈，道瓊漲逾200點、科技股領漲，費城半導體指數狂飆近6%，台積電ADR同步走高，台指期夜盤跟漲935點，為近期AI晶片族群信心回穩的訊號。",
+      "relatedStocks": [],
+      "sources": [
+        {
+          "title": "科技股領漲！美股4大指數反彈收紅　道瓊漲逾200點、費半狂飆近6%",
+          "url": "https://tw.news.yahoo.com/%E7%A7%91%E6%8A%80%E8%82%A1%E9%A0%98%E6%BC%B2-%E7%BE%8E%E8%82%A14%E5%A4%A7%E6%8C%87%E6%95%B8%E5%8F%8D%E5%BD%88%E6%94%B6%E7%B4%85-%E9%81%93%E7%93%8A%E6%BC%B2%E9%80%BE200%E9%BB%9E-%E8%B2%BB%E5%8D%8A%E7%8B%82%E9%A3%86%E8%BF%916-223400178.html"
+        },
+        {
+          "title": "科技股領軍！費半大漲近6％、台積電ADR漲逾5％",
+          "url": "https://tw.stock.yahoo.com/news/%E7%A7%91%E6%8A%80%E8%82%A1%E9%A0%98%E8%BB%8D-%E8%B2%BB%E5%8D%8A%E5%A4%A7%E6%BC%B2%E8%BF%916-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B2%E9%80%BE5-221957873.html"
+        }
+      ]
+    },
+    {
+      "summary": "外電傳出川普在G20場合鬆口，同意放寬對中國銷售更多晶片，市場解讀為美中晶片貿易緊張關係降溫，帶動AI供應鏈相關台廠（含組裝、代工類股）氣氛轉佳，為近期晶片出口管制議題的最新進展。",
+      "relatedStocks": [],
+      "sources": [
+        {
+          "title": "G20川普同意銷陸更多晶片 AI鏈振奮！鴻海、廣達等受惠",
+          "url": "https://tw.news.yahoo.com/g20%E5%B7%9D%E6%99%AE%E5%90%8C%E6%84%8F%E9%8A%B7%E9%99%B8%E6%9B%B4%E5%A4%9A%E6%99%B6%E7%89%87-ai%E9%8F%88%E6%8C%AF%E5%A5%AE-%E9%B4%BB%E6%B5%B7-%E5%BB%A3%E9%81%94%E7%AD%89%E5%8F%97%E6%83%A0-224301502.html"
+        },
+        {
+          "title": "The Chip Cloud Over Trump and Xi",
+          "url": "https://foreignpolicy.com/2026/12/11/trump-xi-g-20-summit-china-chips-nvidia-trade-jensen-huang/"
+        }
+      ]
+    },
+    {
+      "summary": "台積電德州新廠建廠進度曝光，被視為「美國製造2.0」的關鍵一步，呼應先前亞利桑那廠動土後美系產能布局持續擴大的趨勢，也帶動周邊太陽能供電等配套商機。",
+      "relatedStocks": [],
+      "sources": [
+        {
+          "title": "台積電前進德州蓋新廠 邁向「美國製造 2.0」時代",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%89%8D%E9%80%B2%E5%BE%B7%E5%B7%9E%E8%93%8B%E6%96%B0%E5%BB%A0-%E9%82%81%E5%90%91-%E7%BE%8E%E5%9C%8B%E8%A3%BD%E9%80%A0-2-0-224219690.html"
+        }
+      ]
+    },
+    {
+      "summary": "聯電法說會釋出重大擴產訊號：將今年資本支出大幅上修至1,389億元，用於建置新加坡、台灣雙基地產能；同時斥資逾3億元向智原（創意）買斷矽智財授權，可縮短客戶晶片開發時程3至6個月，並與Silicon Box攜手推進面板級扇出封裝（FOPLP）技術商用化，強化在先進封裝的卡位。",
+      "relatedStocks": [
+        {
+          "code": "2303",
+          "name": "聯電"
+        },
+        {
+          "code": "3443",
+          "name": "創意"
+        }
+      ],
+      "sources": [
+        {
+          "title": "聯電砸1389億元擴充產能 並斥資近億元取得智原IP授權",
+          "url": "https://money.udn.com/money/story/5612/9944576"
+        },
+        {
+          "title": "聯電通過1389億元預算 供建置產能",
+          "url": "https://money.udn.com/money/story/5612/9944616"
+        },
+        {
+          "title": "台星技術合作╱聯電聯手Silicon Box 加速面板級封裝商用",
+          "url": "https://ec.ltn.com.tw/article/paper/1782545"
+        }
+      ]
+    },
+    {
+      "summary": "記憶體產業出現微妙轉變：一般型DRAM報價反超HBM，SK海力士卻逆勢提高HBM晶圓投片比重；南亞科、華邦電2027年產能已銷售一空，但市場開始擔憂超級週期是否會在2028年反轉，與近日摩根士丹利、Omdia的示警相呼應。",
+      "relatedStocks": [
+        {
+          "code": "2344",
+          "name": "南亞科"
+        },
+        {
+          "code": "2408",
+          "name": "華邦電"
+        }
+      ],
+      "sources": [
+        {
+          "title": "DRAM價格超車HBM！南亞科、華邦電2027產能賣光 2028恐反轉？",
+          "url": "https://tw.stock.yahoo.com/news/dram%E5%83%B9%E6%A0%BC%E8%B6%85%E8%BB%8Ahbm-%E5%8D%97%E4%BA%9E%E7%A7%91-%E8%8F%AF%E9%82%A6%E9%9B%BB2027%E7%94%A2%E8%83%BD%E8%B3%A3%E5%85%89-2028%E6%81%90%E5%8F%8D%E8%BD%89-210530782.html"
+        },
+        {
+          "title": "一般DRAM價格反超HBM SK海力士為何逆勢提高HBM投片比重？",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778196_8C42XVVJ8UT5JU76BIFYM"
+        }
+      ]
+    },
+    {
+      "summary": "美光與蘋果宣布擴大合作，簽署價值約2,800億元新台幣（約93億美元）的美製記憶體晶片供應協議，顯示記憶體大廠持續鎖定長約穩住AI需求下的供應吃緊紅利，美光股價當天逆勢大漲逾6%。",
+      "relatedStocks": [],
+      "sources": [
+        {
+          "title": "美光、蘋果擴大合作 簽2800億元美製記憶體晶片協議",
+          "url": "https://www.cna.com.tw/news/aopl/202612160375.aspx"
+        },
+        {
+          "title": "美股週三盤中震盪走平 美光獲蘋果大單逆勢大漲逾6%",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E9%80%B1%E4%B8%89%E7%9B%A4%E4%B8%AD%E9%9C%87%E7%9B%AA%E8%B5%B0%E5%B9%B3-%E7%BE%8E%E5%85%89%E7%8D%B2%E8%98%8B%E6%9E%9C%E5%A4%A7%E5%96%AE%E9%80%86%E5%8B%A2%E5%A4%A7%E6%BC%B2%E9%80%BE6-223653688.html"
+        }
+      ]
+    },
+    {
+      "summary": "全球先進封裝載板競賽白熱化：樂金Innotek宣布砸3兆韓元在南韓、越南雙基地擴產ABF載板；傳英特爾親自牽線日台載板廠、攜手東麗解決先進封裝瓶頸搶AI訂單；博通則傳與日本凸版控股合作，明年於新加坡試產玻璃基板。多路人馬加入戰局，意味欣興、南電、景碩在ABF與玻璃基板等次世代載板技術上的競爭與價格壓力持續升溫。",
+      "relatedStocks": [
+        {
+          "code": "3037",
+          "name": "欣興"
+        },
+        {
+          "code": "8046",
+          "name": "南電"
+        },
+        {
+          "code": "3189",
+          "name": "景碩"
+        }
+      ],
+      "sources": [
+        {
+          "title": "樂金Innotek砸3兆韓元擴產ABF載板 南韓、越南雙基地搶AI載板商機",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778431_Q2V32Z5J4MRGQS0AC3011"
+        },
+        {
+          "title": "傳英特爾攜手東麗解封裝瓶頸 親自協調日台載板廠搶AI訂單",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778398_3D84ZL3N88L31B9PS15SW"
+        },
+        {
+          "title": "搶攻AI先進封裝，博通傳攜手日本凸版控股明年於星國試產玻璃基板",
+          "url": "https://tw.stock.yahoo.com/news/%E6%90%B6%E6%94%BBai%E5%85%88%E9%80%B2%E5%B0%81%E8%A3%9D-%E5%8D%9A%E9%80%9A%E5%82%B3%E6%94%9C%E6%89%8B%E6%97%A5%E6%9C%AC%E5%87%B8%E7%89%88%E6%8E%A7%E8%82%A1%E6%98%8E%E5%B9%B4%E6%96%BC%E6%98%9F%E5%9C%8B%E8%A9%A6%E7%94%A2%E7%8E%BB%E7%92%83%E5%9F%BA%E6%9D%BF-234708250.html"
+        }
+      ]
+    },
+    {
+      "summary": "封測與測試設備資本支出加碼：日月光集團子公司矽品精密公告合計逾107億元的設備採購案（向愛德萬測試採購約95.7億元測試機、向KLA採購約10.5億元設備），顯示先進封裝、測試產能持續擴充；同時京元電子因應擴產需求重啟現金增資，擬發行1.5億股籌資約15億元。",
+      "relatedStocks": [
+        {
+          "code": "3711",
+          "name": "日月光投控"
+        },
+        {
+          "code": "2449",
+          "name": "京元電子"
+        }
+      ],
+      "sources": [
+        {
+          "title": "代子公司矽品精密工業(股)公司公告取得營業用機器設備達十億元（愛德萬測試）",
+          "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+        },
+        {
+          "title": "代子公司矽品精密工業(股)公司公告取得營業用機器設備達十億元（KLA）",
+          "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+        },
+        {
+          "title": "本公司董事會決議辦理現金增資發行新股（京元電子）",
+          "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+        }
+      ]
+    },
+    {
+      "summary": "散熱廠奇鋐不畏市場對AI需求的雜音，持續擴廠腳步，再砸約5.2億元取得越南土地與建物，顯示公司對AI伺服器散熱需求能見度仍具信心。",
+      "relatedStocks": [
+        {
+          "code": "3017",
+          "name": "奇鋐"
+        }
+      ],
+      "sources": [
+        {
+          "title": "不畏AI市場疑慮！散熱大廠奇鋐持續擴廠 砸5.2億買越南不動產",
+          "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+        }
+      ]
+    },
+    {
+      "summary": "CCL／PCB供應鏈持續擴產：台光電、大立光今年合計已斥資約137億元在台購地達11筆，搶攻AI帶動的高階CCL與光學鏡頭商機，台光電12/16再追加9.58億元購置觀音廠房。另一方面，先前因mSAP報價調降傳聞重挫的華通、臻鼎-KY，公司已澄清未調降報價，但股價仍一度跌逾9%、臻鼎-KY更觸及注意交易資訊標準；媒體同時引述法人預估華通2026、2027年EPS分別達6.52元、14.21元（年增逾倍），顯示市場對其成長動能的樂觀預期與股價劇烈波動並存。",
+      "relatedStocks": [
+        {
+          "code": "2383",
+          "name": "台光電"
+        },
+        {
+          "code": "2313",
+          "name": "華通"
+        },
+        {
+          "code": "4958",
+          "name": "臻鼎-KY"
+        },
+        {
+          "code": "3008",
+          "name": "大立光"
+        }
+      ],
+      "sources": [
+        {
+          "title": "AI需求推升買氣 台光電與大立光今年計砸137億元在台購地高達11筆",
+          "url": "https://news.cnyes.com/news/id/6695143"
+        },
+        {
+          "title": "華通:澄清媒體報導",
+          "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+        },
+        {
+          "title": "臻鼎-KY公布注意交易資訊相關財務業務重大訊息",
+          "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+        }
+      ]
+    },
+    {
+      "summary": "光通訊供應鏈傳出轉機訊號：稳懋（WIN Semiconductors）光通訊相關營收占比持續提升，市場研究機構集邦科技則預估EML雷射元件需求暢旺，到2031年出貨量將衝上8.76億顆，顯示AI資料中心光通訊用量的長線成長動能仍在。",
+      "relatedStocks": [
+        {
+          "code": "3105",
+          "name": "穩懋"
+        }
+      ],
+      "sources": [
+        {
+          "title": "穩懋光通訊占比提升",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zd0VKN3JwMUNRRjN3V2YxX2djU05BNUNZTGdVSFQ0Wm04VUFyOW9SMmRTZ3poN3RabGhRQmNNbGt5cm5ncGpTOVl4TE5idk1EY0hLLUFZMTluSXB5T2o0?oc=5"
+        },
+        {
+          "title": "集邦科技：EML 市場需求旺、2031年衝8.76億顆",
+          "url": "https://money.udn.com/money/story/5612/9944264"
+        }
+      ]
+    }
+  ]
+}
