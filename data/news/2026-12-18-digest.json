@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T07:41:00+08:00",
+  "items": [
+    {
+      "summary": "美國商務部長盧特尼克在參議院聽證會為晶片出口中國的執法作為辯護，否認失職與國安疑慮，市場解讀短期內不會有更嚴格的新規範，加上Anthropic傳出籌資採購輝達晶片等AI資本支出消息助攻，美股四大指數12/17強彈，道瓊大漲1057點、輝達單日暴漲近12%、費城半導體指數狂飆逾8%重返萬點，台指期夜盤同步噴1538點站回4萬關卡，為近期AI晶片股信心回穩的重要訊號，但出口政策與AI投資報酬率疑慮仍未解除。",
+      "relatedStocks": [],
+      "sources": [
+        {
+          "title": "盧特尼克國會遭兩黨圍剿 輝達風暴6大看點",
+          "url": "https://tw.news.yahoo.com/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B%E5%9C%8B%E6%9C%83%E9%81%AD%E5%85%A9%E9%BB%A8%E5%9C%8D%E5%89%BF-%E8%BC%9D%E9%81%94%E9%A2%A8%E6%9A%B46%E5%A4%A7%E7%9C%8B%E9%BB%9E-223027596.html"
+        },
+        {
+          "title": "美股4大指數全收紅！道瓊狂飆1057點、費半漲逾8% 輝達大漲近12%",
+          "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A14%E5%A4%A7%E6%8C%87%E6%95%B8%E5%85%A8%E6%94%B6%E7%B4%85-%E9%81%93%E7%93%8A%E7%8B%82%E9%A3%861057%E9%BB%9E-%E8%B2%BB%E5%8D%8A%E6%BC%B2%E9%80%BE8-%E8%BC%9D%E9%81%94%E5%A4%A7%E6%BC%B2%E8%BF%9112-220500269.html"
+        },
+        {
+          "title": "Wall Street rebounds strongly as Nvidia shares surge 12 percent following Lutnick testimony",
+          "url": "https://www.iux24.com/news/wall-street-rebounds-strongly-as-nvidia-shares-surge-12-percent-following-lutnick-testimony-20261217/"
+        },
+        {
+          "title": "美股、台股ADR齊揚助攻！台指期夜盤狂飆1538點 站回4萬關卡",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1-%E5%8F%B0%E8%82%A1adr%E9%BD%8A%E6%8F%9A%E5%8A%A9%E6%94%BB-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E7%8B%82%E9%A3%861538%E9%BB%9E-%E7%AB%99%E5%9B%9E4%E8%90%AC%E9%97%9C%E5%8D%A1-222710421.html"
+        }
+      ]
+    },
+    {
+      "summary": "美光公布最新一季財報，營收創天量、連續第七季刷新紀錄，DRAM與NAND平均售價同步季增；管理層表示2027年HBM產能已全數售罄、HBM4出貨量可望超越HBM3E，並預期2027、2028年DRAM、NAND需求都將超過供給、吃緊程度甚至高於今年，顯示記憶體超級週期尚未見頂。同一時間，蘋果傳出以約85億美元綁定美光美國產能，三星與SK海力士也相繼表態看好記憶體供需吃緊將延續至2027年甚至2030年，呼應南亞科、華邦電等台廠擴產動能。",
+      "relatedStocks": [
+        {
+          "code": "2344",
+          "name": "華邦電"
+        },
+        {
+          "code": "2408",
+          "name": "南亞科"
+        },
+        {
+          "code": "8299",
+          "name": "群聯"
+        },
+        {
+          "code": "5289",
+          "name": "宜鼎"
+        },
+        {
+          "code": "6531",
+          "name": "愛普"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Micron FQ1 2027 slides: record $63.6B revenue, AI demand drives outlook",
+          "url": "https://www.investing.com/news/company-news/micron-fq1-2027-slides-record-636b-revenue-ai-demand-drives-outlook-93CH-5093856"
+        },
+        {
+          "title": "記憶體吃緊 蘋果綁定美光85億美元產能",
+          "url": "https://www.ctee.com.tw/news/20261218700181-430501"
+        },
+        {
+          "title": "三星唱旺記憶體 看好2030仍供不應求",
+          "url": "https://money.udn.com/money/story/5612/9947286"
+        },
+        {
+          "title": "三星、SK海力士2027營益上看千兆韓元 AI榮景暗藏反轉危機",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778415_MD931JV42J2IVK4G888EV"
+        }
+      ]
+    },
+    {
+      "summary": "臻鼎-KY董事長沈慶芳接受媒體專訪表示，IC載板缺貨狀況恐持續近兩年、甚至不只兩年，AI客戶需求未見放緩，公司擴產計畫不變；他同時強調美國對中國的晶片管制措施對公司PCB/載板業務影響有限，看好AI與光通訊應用帶動的長線成長前景。",
+      "relatedStocks": [
+        {
+          "code": "4958",
+          "name": "臻鼎-KY"
+        }
+      ],
+      "sources": [
+        {
+          "title": "臻鼎董座沈慶芳：載板還會缺很久 看好AI與光通訊前景",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OdEJBaHptZV9CMEw3eTJnU01GLTFPelJ0czJBOV9ocVlHY1ltalFxS3BIanBETEdHc0hKUkdVOHNmYkI1Z3RGaFA3MGRrNGgxc3hMX1FGVEtpZ9IBX0FVX3lxTFByN29pOWlfUU9iOExKYWJfMUVSMVlLWFdMbU95b0gtd1N0aGVnY2N1a0RITjduY1VlWkxUU2dqemU1enllVXR4dmJCYmc0RjZPdGFtZkpjWDNrWTNZQU0w?oc=5"
+        },
+        {
+          "title": "臻鼎沈慶芳：AI客戶需求未放緩 美國管制對PCB影響有限",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778518_Y1V48ME22YSAD97IF824O"
+        }
+      ]
+    },
+    {
+      "summary": "玻纖布（CCL上游關鍵原料）缺貨潮持續延燒，台玻、德宏、建榮等廠接單及擴產已排到2028年初、薄布報價明年看漲一成，帶動南亞等覆銅板廠同步走揚，顯示高階CCL供不應求、客戶轉單效應仍在發酵，供應吃緊時間軸比先前市場預期更長。",
+      "relatedStocks": [
+        {
+          "code": "1303",
+          "name": "南亞"
+        }
+      ],
+      "sources": [
+        {
+          "title": "玻纖布帶頭衝！「這檔」薄布報價明年看漲1成、領德宏、台玻齊鎖漲停 建榮、南亞也漲7%",
+          "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOTGRpQWRDdUxxSHRlM1NDbWRkTFRZX1cxWU0zS0x1d2JURzBuNTB0VFduMEZKWmRZT2hhbmhydFAyaThqYmR4ME45ZWhtVVA5WnJ5S3hKcDhQUXFrLUVZSEstNV83Q013WDlEbFBKYlJ4ZDhHUTFHRkFWUnM5eUhZRmVDRWsxY3ZsQ1czTy1YZE4zdEdRd21OYnRXaFJaRVh4NVpOR3pSZE5uYWMyV1VvdGFlUWM5UEtvSnFfM1FMQ3J3eG52eTMzcDQ3NUZZWkgwWHVKTjJmOVZIcDNCeXFBS1RyMUR1cXlnT3lyWDdKXzJ6bnJfSDNBckd2a3pBUVoyMHV1cWUtNHRnSzl6RWhYbDAtVHNDTFpLRDRTMTZzMVBxbkZZVC1pd09oUVQ5QXByLTdVVWtsSW1JaFdIRHhXck4yZ1hTZm9ram1kSHdSZVFlSGFQeXppX1RLUmJpZF9keFhSLTJCR3AtUGhmWktuaG9fV00teEZBWGxPRXE0MVJsbUdlaG8zRDBjY2F0R3Y5b2RVVVRNRUE2Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "聯電法人會議後市場解讀釋出正向訊號：公司看好明年（2027年）晶圓代工報價可望走升，而旗下世界先進則因應新廠投產初期將先承擔較高的成本負擔，呼應聯電先前大幅上修資本支出、擴充成熟製程與矽光子產能的策略。",
+      "relatedStocks": [
+        {
+          "code": "2303",
+          "name": "聯電"
+        }
+      ],
+      "sources": [
+        {
+          "title": "晶圓代工／聯電看好明年報價 世界先進量產先扛新廠成本",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96UGc5ZlVkQy1uNnE4VVVwNFIzTWZUaTdrTGI5S0dQbkE2RVVfdVV4RVEwTm1GQnk5Rld4R3p6X2hoalA4eFhUQ2EyQ1dYMGFVSzFqRTVn?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "日月光集團持續加碼先進封測產能，今年累計砸下約707億元購置廠房，金額已超越全台所有建商購地總額；法人解讀為AI先進封裝需求帶動的長線擴產布局，顯示封測大廠對AI伺服器晶片訂單能見度仍具信心。",
+      "relatedStocks": [
+        {
+          "code": "3711",
+          "name": "日月光投控"
+        }
+      ],
+      "sources": [
+        {
+          "title": "科技廠擴產太狂！日月光買廠花707億 超車全台建商購地總額",
+          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNYjIxLVVZUmdkYl9EalZVSnJQRkRfbmptMElLTDI1R3g3bmRIWFBHRXUwNDZldk83LXloMEVVX2JEeklNWWNMOVNtbkUyZEt3Zkd2NmVmU29naDlfaEdjOGNYTmRvclZ6VXZuWENVNXIzR2dFM0p6YWNkNU9CaXQxSnpORDZZcGNpVldXWFMtbk5VRDU1cFgtUHVheWZsRmZKbTJJdFZ3VTk1YzJvcW11RllydkQ5MmlYQjVsSGhpTkdIdlJ6UzFQdkVwcXZNYk1BSTk5YXVmODFoX3o4eUVLOGVScEFrWVB4UTlNNnduSHEwUXR4OGR4cWpPN28zdzc2V182TTlBU0htLXc2MXNkRURnR1R6c2tKRVBUN3ExbDg0QjcxZzZiNTRHX0NZZGtlVlRlQUd6Mi1QdjFTbTRCZW5MLWs0TkFNTEhsd09sM2tqajR2S0w2ZlpTMW1XWmlnTTNCNlVnOXItYWE4eDRiTEFEbUhYRTY0eDl2d1BiTjkxUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "被動元件報價漲勢未歇，MLCC單一品項報價最高漲幅達93%，國巨、華新科、禾伸堂等接單滿手，禾伸堂並已公告辦理現金增資因應廠房整建與設備需求；但部分外資同時下修國巨獲利預估與目標價，顯示市場開始分歧看待漲價動能能否延續，須留意後續報價是否降溫。",
+      "relatedStocks": [
+        {
+          "code": "2327",
+          "name": "國巨"
+        },
+        {
+          "code": "3026",
+          "name": "禾伸堂"
+        }
+      ],
+      "sources": [
+        {
+          "title": "被動元件漲價看懂數字 MLCC單一品項最高漲93% 國巨11月營收年增47%",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb1doV0lzaE9vdTlwbWlTNDhMUUVJTks5YWJRNWJ3LXRwZFFSc0ZQMGc4VlNOMThNSlhFVDRhUFc2WHBZZkduTGFKenkwenNxOHhGMTFsUVdGejl6dVIxRnI5MzBGcnBhVnVHXzZ4cEYxcWFxUnFKZVBZcGN1azQ1RnNwR1pfMmt2QWs0b1JtcVRqRTg3T0VOZncyeG1EMUhUUmVrU0lUX0ZxNHJ6?oc=5"
+        },
+        {
+          "title": "焦點股》禾伸堂：MLCC供不應求 領頭亮燈",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83eVZmOUM0UWNxNFpuLURMODZEaGlwdUFHRmk5RlMzNE5QWVZmRThiUlFweDhteE80clNad1JkSkV3SGQ5TUpmTWd3WEFYY1JDRFdUeHhZSHhhSkRvU2800gFkQVVfeXFMUENiOTVDYzluYnJNSXdTTXlQRWduVjFJUUZxcl9YMW5qLXJKSlJtMHJFdnp0UHREVVQwR2REalFDSUhrcngwVU5NU0JWQW5BUlQ0STNOcDhfTGRGQzVlemRNam1OSA?oc=5"
+        },
+        {
+          "title": "千元目標價被殺到只剩400元！「被動元件龍頭」套牢韭菜亡山頂漲價放緩、題材降溫…外資下修獲利預估",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ta1pUQ1d5eGFjQWIwOUpqN1lzUjUwRFRtZTVaR0pSTVFkMFgzamc0U1dLV1EtT3JqZlh4clI4Q29fNnR2Z2lGQTUxMA?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "測試大廠京元電子為因應AI相關測試需求與大客戶訂單擴產，啟動現金增資發行1.5億股、預計籌資約15億元，資金用於購置廠房與設備，顯示AI晶片測試需求帶動封測產業鏈持續擴充產能。",
+      "relatedStocks": [
+        {
+          "code": "2449",
+          "name": "京元電子"
+        }
+      ],
+      "sources": [
+        {
+          "title": "本公司董事會決議辦理現金增資發行新股（京元電子）",
+          "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+        },
+        {
+          "title": "個股：京元電(2449)因應AI與大客戶需求，啟動普通股1.5億股現增",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOemJGQVUyT08walZkX2R2cU53eGhZOTRwUGlqb3YxeE9rYzRDbFhPMWNvTHJpbXdWSlhidnJBcU5yam41amRsSGpoMkJnSUlEcjBCdzFXN2xJLS05Z090X2FrNTZQc2QxdkRCcEhsZGtXUUJZbVJXejFBU2hSak9Ubks2VTJ0a1po?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "測試設備廠穎崴公告因仁武廠房（屬公司半導體測試設備投資擴產案一環）尚未取得建築執照即先行動工，遭高雄市政府工務局裁罰新台幣327萬元；公司已依法繳納罰鍰並補辦取得建照，屬金額輕微的行政裁罰，但仍反映公司擴產腳步積極、程序上出現瑕疵。",
+      "relatedStocks": [
+        {
+          "code": "6515",
+          "name": "穎崴"
+        }
+      ],
+      "sources": [
+        {
+          "title": "公告本公司受高雄市政府工務局裁罰事宜（穎崴）",
+          "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+        },
+        {
+          "title": "【公告】穎崴受高雄市政府工務局裁罰事宜",
+          "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E7%A9%8E%E5%B4%B4%E5%8F%97%E9%AB%98%E9%9B%84%E5%B8%82%E6%94%BF%E5%BA%9C%E5%B7%A5%E5%8B%99%E5%B1%80%E8%A3%81%E7%BD%B0%E4%BA%8B%E5%AE%9C-102612559.html"
+        }
+      ]
+    },
+    {
+      "summary": "外媒分析指出，美國國會正推動的MATCH Act將限制含美國技術的晶片製造設備輸往中國，中國則揚言以稀土管制作為反制王牌；評論認為若中方真的祭出稀土反制，台積電赴美擴產所需的設備與材料供應恐難置身事外，凸顯美中科技戰的地緣政治風險仍是台灣半導體供應鏈的重要變數。",
+      "relatedStocks": [],
+      "sources": [
+        {
+          "title": "評析：若北京祭稀土王牌反制MATCH法案 台積電赴美擴產恐難置身事外",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778507_YRO4FB601U6IH660PDJ5W"
+        }
+      ]
+    },
+    {
+      "summary": "市場傳出聯發科評估將台積電CoWoS與英特爾EMIB兩種先進封裝技術混搭使用，Google TPU v10可能是首批採用的客戶，顯示聯發科在ASIC/客製化晶片布局上積極分散封裝供應來源，以因應先進封裝產能緊俏的現況。",
+      "relatedStocks": [
+        {
+          "code": "2454",
+          "name": "聯發科"
+        }
+      ],
+      "sources": [
+        {
+          "title": "聯發科傳擬混搭台積CoWoS與英特爾EMIB！Google TPU v10有望率先試水溫",
+          "url": "https://news.cnyes.com/news/id/6696014"
+        }
+      ]
+    },
+    {
+      "summary": "最新報導指出，受「國家核心關鍵技術」列管的14奈米以下先進製程、先進封裝等技術從業人員赴中國大陸須申請許可的規範，適用範圍進一步納入AI晶片設計領域人才，顯示台灣持續收緊關鍵半導體人才與技術外流中國的管制力道，是近期台灣半導體供應鏈技術保護政策的重要進展。",
+      "relatedStocks": [],
+      "sources": [
+        {
+          "title": "關鍵技術人員赴中須申請許可 先進製程、AI晶片設計全入列",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5675990"
+        }
+      ]
+    }
+  ]
+}
