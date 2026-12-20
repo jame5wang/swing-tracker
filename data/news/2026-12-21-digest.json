@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T07:43:42+08:00",
+  "coversWeekend": true,
+  "items": [
+    {
+      "summary": "美國商務部BIS擴大出口管制實體清單，新增列管的台灣華運國際物流英文別名「Accton Technology Corporation」恰與智邦公司英文名完全相同，一度引發市場恐慌誤認智邦遭美國制裁。智邦緊急發布重訊四點澄清：雙方無任何股權或控制關係，僅有倉庫租賃與報關兩項獨立交易合約，公司已暫停與華運合作並向美方爭取更正別名清單、移出名單。",
+      "relatedStocks": [
+        {
+          "code": "2345",
+          "name": "智邦"
+        }
+      ],
+      "sources": [
+        {
+          "title": "公司英文名列入美國出口管制名單，智邦重訊提 4 點釋疑",
+          "url": "https://finance.technews.tw/2026/12/20/accton-technology-corporation-20261219/"
+        },
+        {
+          "title": "澄清12/19鉅亨網對本公司之報導（智邦）",
+          "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+        }
+      ]
+    },
+    {
+      "summary": "聯電召開重訊記者會，宣布明年資本預算大幅加碼至約1,389億元，預期2027年晶圓平均銷售價格(ASP)年增約一成、產能利用率拚上看94%，並上修2029年AI相關營收占比至逾25%，展現對成熟製程擴產與矽光子、先進封裝布局的長線信心。",
+      "relatedStocks": [
+        {
+          "code": "2303",
+          "name": "聯電"
+        }
+      ],
+      "sources": [
+        {
+          "title": "聯電股價跟漲3.1%！豪砸1389億資本預算拚產能 台積電領軍四雄反彈「法人按讚這2檔」",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xSWpJbU82aW4wdzlOb195SmZkV3hRekVETm1KNFBYYTZiZndWb29FZ0FOX2hCeHpjMUFTUTJyVWxJbl9POEdEY2dnTQ?oc=5"
+        },
+        {
+          "title": "聯電（2303）2027 年均價估增 10%，轉單與 94% 產能利用率怎麼看？",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aNGs3VElELXVxZGRvQklqbmFnLU5yTEVDX0NBX3V5VWlkLWxPOXFmR2E3dFBjZTJKSWV6WEZFdXIyYmhrOGFQSVZDN0QwTlh2VzQzWWp3UjdBWTFRX2kwQVRsWk5idw?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "南亞科董事會通過明年(2027年)資本支出上限達3,028億元、創歷史新高，涵蓋新廠房與10奈米級製程擴產，展現對記憶體超級週期的信心；同時宏碁董事長坦言DRAM、SSD漲價已讓筆電成本壓力難以下修，中國長鑫(CXMT) DRAM全球市占也衝上9%，加上伯恩斯坦示警記憶體報價恐在2027年見頂，顯示記憶體多頭雖未結束，但雜音與競爭變數正在增加。",
+      "relatedStocks": [
+        {
+          "code": "2408",
+          "name": "南亞科"
+        },
+        {
+          "code": "2344",
+          "name": "華邦電"
+        }
+      ],
+      "sources": [
+        {
+          "title": "南亞科明年資本支出上限3,028億元 涵蓋廠房與10奈米級製程",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhRXRDN2t2RkVLejBVOVBaSmpBcGo1UElBUk4zQ18yN3h2S2J5bG9ITHFyWDd6eXU5YmRSM0RHQVVEUDZmWGZxMW5UZXNjd081U1k0aGphREVOczBJdUE?oc=5"
+        },
+        {
+          "title": "PC庫存一年暴增435億元！DRAM、SSD漲價後遺症浮現？宏碁董事長坦言筆電難降價",
+          "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOWjRFX2RzM0ZkN3YtRkJEZ3lpSXpsb09CQU5LMDhYZkFxdFdSYXVaal9oR2lUMTdqQ1hNNXBxZjNZdkxGZlRnbVo4ZDE5dmJGSVZfcl81T3Vha2hZT2pJUjk3OXpuYU41bEgtR0JLN01LdGVBMnZ2UEZKcno0NDVBcHMwcjVGeVNwc1hNczNWaEZZS0F5RlFhajliNVZxZElSZ2hlQ3VlSDFQNFBrRmhMcExPSndzaGNCTTFjRWNYamY4eEU5SE1lVldtSDdtd2pDSzFLSi1RWGhwemhmU0ItVFFnaDU4NFBXQ1dxRVJLaWpkWnpKOS1ia0dLVGVoQS1kZ3lrOENqRlpQa19PdUFfSFFUS2d5TERUZndINjBoYmR2Q0YwQUFnZndCN2J6Tjd4LTFEZXlGN1J2XzZqRXB6WnVudVpRRmpPeDkwNWRqVzd5N21reVJjSThkcF9DYWZ2N0g0OVhYTDVwZE4tRWtFSXFJUG1UdHFrUzJfOHEzUlk2XzZ0M1R2M0UwaDljZUxaNVRrNnNPS25tNF9qMHN0RmhqZDFwUmda?oc=5"
+        },
+        {
+          "title": "長鑫 DRAM 全球市占衝9%",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0M1o1OHZ3U193RGNOcDRVN25IWFBQa3ZLWkdLWl9RVjFLYll2RU1MaVNITkYwaXU4bWZTT0xrTHJjbnI1LXdRbXdEVGoyR3VuUUxtUTBVbVhKQdIBX0FVX3lxTE9aTUtYS3AwRTlDMWZIdDNIanoxU3BKcGRmVlpWQ294N3pya25YUVI3TDQ1TG9iY2loQ0c5MmYzSE1SaTRJdm5xLWFza1BQSHp0QlZ6LXlRUFNFdXB3cGxn?oc=5"
+        },
+        {
+          "title": "伯恩斯坦：11月韓國HBM出口依然非常強勁；存儲價格將在2027年見頂，對板塊轉向更謹慎",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LZ1YyeWpQemhOOU9QUWgyVnRUWVZ0S2pnZHFvemxsVnpFaVhwOGRrSURHVC1QZ25KcC14LWREOUF1d3hXdHZHeWxtLWxWUHpXdlVfaDFKQ0RGekdMVjJoV2k3R2pPTHlWYWc?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "臻鼎-KY董事長沈慶芳進一步表示，目前客戶訂單未見砍單、ABF載板缺貨狀況可能一路延續到2029至2031年，公司22座新廠已動工興建、另有9棟規劃中，並持續強調擴產期間現金流管理比獲利數字更關鍵，呼應先前法人對載板供需吃緊時間軸持續拉長的解讀。",
+      "relatedStocks": [
+        {
+          "code": "4958",
+          "name": "臻鼎-KY"
+        }
+      ],
+      "sources": [
+        {
+          "title": "客戶沒砍單、載板恐缺貨到2031年！PCB龍頭臻鼎22座新廠已動工沈慶芳喊話：現金流比什麼都重要",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rc0hmU19vaGExcGhlTjRNdmRNVk56WkVVZ1JFb2Q1dkNLVUNJbUsxbGRPclpTVXhWYWU1NlFINW80NHQ1dVRBUW1jdw?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "摩根大通兩年來首度下修台積電CoWoS先進封裝需求預測，主因輝達次世代Rubin晶片放量時程延後、Google TPU訂單也受限，加上台積電2028年擴產速度不如預期，市場解讀此為近期AI晶片需求能見度出現雜音的重要訊號，須留意是否牽動封測、矽光子供應鏈後續訂單節奏。",
+      "relatedStocks": [],
+      "sources": [
+        {
+          "title": "Rubin晶片放量延後、Google TPU受限！小摩首度下修CoWoS封裝需求預測：1原因2028台積電擴產速度慢",
+          "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxORUpLYXQ4VHAzSllTRk4xaXI2dm1kTDh6SGtDYjVETDNZVWFSZlhCWnRSTzNaUjgtLXZxTXMxeDNzS3VTU19NcFdQRjdVX1BMY0ZIUHdHSHNZdmh3Q00tazNMQmRIM2NsajI1QTBZWlFQVDFEYXYtdXJrSEQ4S2VYaWVBd2tCQjQxUFZ6VGtSMUxJeEh4dGkwNC14ck9keGhDWk01aFBQVDE3bXRjRDRCTENzQkVMQ0JRdzFPZ0kyc2FVb2tXNXRZM045Q3d4aUZ0MEpKX1N0R3djczh4WkRteDFvb1Vtdk9IMWtfR3VUaFE0OEcxQVNrcE84dmhRa3RFemg0eHY5TlpBOXFrcEZNbnR1YlJtU3ZObktER2txZG1CdndxWF83VWhLYkFTd2ZtOUlENG1Wc2JHM0l0eGZBb0RoZGdwNU10MUQwMVBlaE5nRkQycWhQMDNvRVdrdGNSS2lYN3hBNG42ZU5HeXMtVDlJYUV2c1FELS16dXVCakNoUTY4aDFiVXFBY3hzcmh4YkhHRVBKbmE3ZnQydEVNT01CUno0QVhMV25HR29QcjVPOEJtSl9WMFpNM1d3VEJoUFEzYjJjeFZSVzlmVmpObmNnbHRXTmlfLU1VWnNzN3hyTmw2Z1oydw?oc=5"
+        },
+        {
+          "title": "小摩兩年來首降台積電CoWoS需求預測！輝達Rubin放量延後、Google TPU受限",
+          "url": "https://news.cnyes.com/news/id/6699016"
+        }
+      ]
+    },
+    {
+      "summary": "PCB上游銅箔廠金居董事會決議通過馬來西亞銅箔廠投資計畫，砸重金約130億元、預計明年首季啟動建廠，以因應AI伺服器與高階CCL用銅箔的強勁需求，呼應近期玻纖布等CCL上游原料缺貨潮持續延燒的供應鏈動態。",
+      "relatedStocks": [
+        {
+          "code": "8358",
+          "name": "金居"
+        }
+      ],
+      "sources": [
+        {
+          "title": "PCB上游銅箔廠金居明年首季啟動百億元大馬建廠計畫",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcG1RVEZ3VmV0dlEyN3BhUG81OEVUYm5RRWY3T1lIUUItc29Mbi1tcV9lR0ZvRlhoRVBWRFdCek1vc1JmcGRCMzNRdV9WSW1XSkFpOHZJSHVPcU8wT0xvVzByVjNmR2pnTzNZcGdmRlJmVmlJX1hxN1RTOHg1M180UWE1bFZ4djM3?oc=5"
+        },
+        {
+          "title": "本公司董事會決議通過馬來西亞銅箔廠投資計畫（金居）",
+          "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+        }
+      ]
+    },
+    {
+      "summary": "日本百年載板廠揖斐電(Ibiden)成為AI載板供應鏈新瓶頸，輝達、英特爾都搶著要產能；同時博通也傳出擴大玻璃基板供應鏈版圖、讓日商凸版(Toppan)加入戰局，對三星電機形成競爭壓力，顯示全球ABF/玻璃基板供給吃緊與技術路線競爭正同步升溫，呼應欣興、景碩等台廠近期加碼擴產的動作。",
+      "relatedStocks": [
+        {
+          "code": "3037",
+          "name": "欣興"
+        },
+        {
+          "code": "3189",
+          "name": "景碩"
+        }
+      ],
+      "sources": [
+        {
+          "title": "AI 載板成為新瓶頸，日本百年企業揖斐電讓輝達、英特爾搶著要產能",
+          "url": "https://technews.tw/2026/12/19/ibiden-abf/"
+        },
+        {
+          "title": "【動物農莊】博通擴大玻璃基板供應鏈！ 三星電機迎來日本強敵Toppan",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778429_ZGW5TMXI13OG7RLUR5G8A"
+        }
+      ]
+    },
+    {
+      "summary": "奇鋐表示看好明年ASIC相關散熱營收將超越GPU，為此將水冷產能再擴產逾五成、資本支出最高達200億元因應；高力則受惠CDU規格升級，板式散熱產品線拚雙位數成長，兩者皆反映AI伺服器液冷需求持續放量、散熱供應鏈資本投入同步加溫。",
+      "relatedStocks": [
+        {
+          "code": "3017",
+          "name": "奇鋐"
+        },
+        {
+          "code": "8996",
+          "name": "高力"
+        }
+      ],
+      "sources": [
+        {
+          "title": "奇鋐看明年ASIC營收超越GPU 水冷產能擴逾5成",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5636154"
+        },
+        {
+          "title": "CDU規格升級，高力板式業務拚高雙位數成長",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUmR3aG9HRXM5NnlFTGo0S3Nyc3RpRHh5ZWo2OEtjQ1RjRjBtSDNiNWVhNXV2QUtIbEtUS0lPQVI2UUdPSjBBUHpOc19oblB3a2Q1ZGcwd1k5bFVreUwzbVU4bnJkZjJsOGw5dVhrbW1Lb0R4UkstRFFDNzBQbkFQakdTUGhPVHBhSE1Yd2xZRHZZQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "德意志銀行報告指出，半導體供應鏈中MLCC與PCB仍嚴重緊缺且情況持續惡化，IC載板與HDD同樣非常吃緊；市場並傳出日商村田計畫砸下約2,000億日圓擴產，但中低階MLCC訂單可望因此轉單至國巨等台廠承接，顯示被動元件缺貨行情短期內難以降溫。",
+      "relatedStocks": [
+        {
+          "code": "2327",
+          "name": "國巨"
+        }
+      ],
+      "sources": [
+        {
+          "title": "村田2000億擴產! 中低階MLCC可望轉單台廠",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNOFFleXEycUtDejd1cGVZOXFNTjB1djdSdm96VEh2TDE1cDRDeG1hNks2aGNISUo1bVlYbUNLVXVZZVFUNzc5TVp0QWh2OHRidEdoUXRsWGlBbHIzeklNMGl1MW1ZVjNEMXFHYnJqdFd1eEpWdEJPVWJKZHVjaFJUQnZ0ZndycGJVMEVfMURlWHAyZGZOc1p4ZE9oN0JwQ25kTTBxdWl0dzhkVXRRZzBTZmRicnB5MUl2S2dCd0IteGZDZHlEY2NucGt0N3FSOUJMZ2hvb0ZjRC01VkRxU2hwSWs2d2x2dzZ1a1d4UzB4dlotREtNc2ZzLUFzbWQ0aE0xUmtVbnptc1pWZFhFbThN?oc=5"
+        },
+        {
+          "title": "德銀-半導體供需緊俏程度：MLCC和PCB仍然嚴重緊缺，且情況正在惡化；IC載板和HDD仍然非常緊缺",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtbEs4dlFKVUQxWnRQdDZ6NmtnYWR4dF9KLXpCOXhkS3Zqckl3eVFfYWpGZ0YwSF9YMUd2ZmJmc2dQZGZKTENxeXJMaEFDZ2VYNkhxd280YlBfWnZXNENqNHJaNFRhbDdCYUE?oc=5"
+        }
+      ]
+    },
+    {
+      "summary": "華碩總座胡書賓號召逾300家台廠籌組智慧機器人聯盟，目標發展人形機器人關鍵模組並尋求與日、美大廠合作；法人同時點名10大零組件供應瓶頸待突破，上銀、盟立等台廠可望受惠明年人形機器人產業可能出現的放量成長。",
+      "relatedStocks": [
+        {
+          "code": "2049",
+          "name": "上銀"
+        },
+        {
+          "code": "2464",
+          "name": "盟立"
+        }
+      ],
+      "sources": [
+        {
+          "title": "智慧機器人聯盟召集300家台廠 胡書賓：發展關鍵模組、拚與日美合作",
+          "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778699_WX07OMV48QGIXAL27G4KX"
+        },
+        {
+          "title": "人形機器人明年迎「GPT時刻」？10大零組件供應瓶頸曝光 上銀、盟立等6台廠搶商機",
+          "url": "https://www.ctee.com.tw/news/20261219700019-430501"
+        }
+      ]
+    },
+    {
+      "summary": "經濟部在後量子密碼(PQC)議題後，進一步點名量子金鑰分發(QKD)為資安新興商機，華通、昇達科是目前經濟部唯二點名的相關台廠，市場解讀此為光通訊族群繼CPO、矽光子後的另一波資安應用題材。",
+      "relatedStocks": [
+        {
+          "code": "2313",
+          "name": "華通"
+        }
+      ],
+      "sources": [
+        {
+          "title": "QKD 有望躍資安新寵兒 華通、昇達科是經濟部唯二點名廠商 後市俏",
+          "url": "https://money.udn.com/money/story/5612/9952192"
+        }
+      ]
+    },
+    {
+      "summary": "群創等台灣面板廠傳出研議農曆春節期間擴大減產、安排歲修，機構估計明年2月面板產能利用率恐下探到72%，反映面板需求仍處於疲軟階段，與中國大陸面板廠近期同步傳出減產計畫的基調一致。",
+      "relatedStocks": [
+        {
+          "code": "3481",
+          "name": "群創"
+        }
+      ],
+      "sources": [
+        {
+          "title": "四家面板廠擬春節減產、檢修 機構估明年2月產能利用率下探72％",
+          "url": "https://www.ctee.com.tw/news/20261219700616-430804"
+        }
+      ]
+    },
+    {
+      "summary": "華星光近期營收、獲利成長幅度顯著，觸及櫃買中心「注意交易資訊」公布標準，已依規定於公開資訊觀測站揭露相關財務數據；此屬因營運表現強勁觸發的例行性注意股公告，並非營運轉差警訊。",
+      "relatedStocks": [
+        {
+          "code": "4979",
+          "name": "華星光"
+        }
+      ],
+      "sources": [
+        {
+          "title": "本公司有價證券達公布注意交易資訊標準，故公布相關訊息（華星光）",
+          "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+        }
+      ]
+    }
+  ]
+}
