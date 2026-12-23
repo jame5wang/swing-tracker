@@ -1,83 +1,155 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-22T22:54:10.798747+00:00",
+  "generatedAt": "2026-12-23T03:04:45.903042+00:00",
   "stale": false,
   "items": [
     {
-      "title": "台股殺逾2％還有人搶買！三大法人逆勢加碼15檔　威剛、上銀、達發全入列",
-      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E6%AE%BA%E9%80%BE2-%E9%82%84%E6%9C%89%E4%BA%BA%E6%90%B6%E8%B2%B7-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E9%80%86%E5%8B%A2%E5%8A%A0%E7%A2%BC15%E6%AA%94-%E5%A8%81%E5%89%9B-%E4%B8%8A%E9%8A%80-225000103.html",
+      "title": "穿過黃仁勳皮衣的男人要退了！專家揭敏感訊號：台股進入盤整期",
+      "link": "https://tw.news.yahoo.com/%E7%A9%BF%E9%81%8E%E9%BB%83%E4%BB%81%E5%8B%B3%E7%9A%AE%E8%A1%A3%E7%9A%84%E7%94%B7%E4%BA%BA%E8%A6%81%E9%80%80%E4%BA%86-%E5%B0%88%E5%AE%B6%E6%8F%AD%E6%95%8F%E6%84%9F%E8%A8%8A%E8%99%9F-%E5%8F%B0%E8%82%A1%E9%80%B2%E5%85%A5%E7%9B%A4%E6%95%B4%E6%9C%9F-024810830.html",
       "source": "台股",
-      "pubDate": "2026-12-22T22:50:00+00:00",
+      "pubDate": "2026-12-23T02:48:10+00:00",
+      "relatedStocks": []
+    },
+    {
+      "title": "晶片管制連累台股跌超千點　撐盤王者曝",
+      "link": "https://tw.news.yahoo.com/%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E9%80%A3%E7%B4%AF%E5%8F%B0%E8%82%A1%E8%B7%8C%E8%B6%85%E5%8D%83%E9%BB%9E-%E6%92%90%E7%9B%A4%E7%8E%8B%E8%80%85%E6%9B%9D-024800554.html",
+      "source": "台股",
+      "pubDate": "2026-12-23T02:48:00+00:00",
+      "relatedStocks": []
+    },
+    {
+      "title": "SK海力士計畫在美搭建AI記憶體測試中心，預計導入輝達與AMD平台",
+      "link": "https://tw.stock.yahoo.com/news/sk%E6%B5%B7%E5%8A%9B%E5%A3%AB%E8%A8%88%E7%95%AB%E5%9C%A8%E7%BE%8E%E6%90%AD%E5%BB%BAai%E8%A8%98%E6%86%B6%E9%AB%94%E6%B8%AC%E8%A9%A6%E4%B8%AD%E5%BF%83-%E9%A0%90%E8%A8%88%E5%B0%8E%E5%85%A5%E8%BC%9D%E9%81%94%E8%88%87amd%E5%B9%B3%E5%8F%B0-024713904.html",
+      "source": "國際",
+      "pubDate": "2026-12-23T02:47:13+00:00",
       "relatedStocks": [
         {
-          "code": "2049",
-          "name": "上銀"
+          "code": "3037",
+          "name": "欣興"
+        },
+        {
+          "code": "8046",
+          "name": "南電"
+        },
+        {
+          "code": "3189",
+          "name": "景碩"
+        },
+        {
+          "code": "2383",
+          "name": "台光電"
+        },
+        {
+          "code": "6274",
+          "name": "台燿"
+        },
+        {
+          "code": "6213",
+          "name": "聯茂"
+        },
+        {
+          "code": "6672",
+          "name": "騰輝電子-KY"
+        },
+        {
+          "code": "8039",
+          "name": "台虹"
+        },
+        {
+          "code": "1303",
+          "name": "南亞"
+        },
+        {
+          "code": "2368",
+          "name": "金像電"
+        },
+        {
+          "code": "4958",
+          "name": "臻鼎-KY"
+        },
+        {
+          "code": "2313",
+          "name": "華通"
+        },
+        {
+          "code": "8358",
+          "name": "金居"
+        },
+        {
+          "code": "8021",
+          "name": "尖點"
+        },
+        {
+          "code": "6727",
+          "name": "亞泰金屬"
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控"
+        },
+        {
+          "code": "6239",
+          "name": "力成"
+        },
+        {
+          "code": "6147",
+          "name": "頎邦"
+        },
+        {
+          "code": "6451",
+          "name": "訊芯-KY"
+        },
+        {
+          "code": "2449",
+          "name": "京元電子"
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐"
+        },
+        {
+          "code": "3653",
+          "name": "健策"
+        },
+        {
+          "code": "3324",
+          "name": "雙鴻"
+        },
+        {
+          "code": "8996",
+          "name": "高力"
+        },
+        {
+          "code": "6805",
+          "name": "富世達"
+        },
+        {
+          "code": "2344",
+          "name": "華邦電"
+        },
+        {
+          "code": "2408",
+          "name": "南亞科"
+        },
+        {
+          "code": "8299",
+          "name": "群聯"
+        },
+        {
+          "code": "5289",
+          "name": "宜鼎"
+        },
+        {
+          "code": "6531",
+          "name": "愛普"
         }
       ]
     },
     {
-      "title": "OpenAI最強機器人代理模型問世 鴻海、廣達、緯創可望受惠",
-      "link": "https://tw.news.yahoo.com/openai%E6%9C%80%E5%BC%B7%E6%A9%9F%E5%99%A8%E4%BA%BA%E4%BB%A3%E7%90%86%E6%A8%A1%E5%9E%8B%E5%95%8F%E4%B8%96-%E9%B4%BB%E6%B5%B7-%E5%BB%A3%E9%81%94-%E7%B7%AF%E5%89%B5%E5%8F%AF%E6%9C%9B%E5%8F%97%E6%83%A0-224040858.html",
-      "source": "台股",
-      "pubDate": "2026-12-22T22:40:40+00:00",
-      "relatedStocks": [
-        {
-          "code": "6187",
-          "name": "萬潤"
-        },
-        {
-          "code": "6739",
-          "name": "竹陞科技"
-        },
-        {
-          "code": "3167",
-          "name": "大量"
-        },
-        {
-          "code": "7750",
-          "name": "新代"
-        },
-        {
-          "code": "2464",
-          "name": "盟立"
-        },
-        {
-          "code": "6922",
-          "name": "宸曜"
-        },
-        {
-          "code": "4576",
-          "name": "大銀微系統"
-        },
-        {
-          "code": "2049",
-          "name": "上銀"
-        },
-        {
-          "code": "7828",
-          "name": "創新服務"
-        }
-      ]
-    },
-    {
-      "title": "成本太高不划算！馬斯克說 Grok Bot 額度有兩條路：營收打平，或同意拿資料訓練",
-      "link": "https://tw.news.yahoo.com/%E6%88%90%E6%9C%AC%E5%A4%AA%E9%AB%98%E4%B8%8D%E5%88%92%E7%AE%97-%E9%A6%AC%E6%96%AF%E5%85%8B%E8%AA%AA-grok-bot-%E9%A1%8D%E5%BA%A6%E6%9C%89%E5%85%A9%E6%A2%9D%E8%B7%AF-223556965.html",
+      "title": "輝達股價第4季崩跌40%！信評遭標普調降至AA-　達人揭背後隱憂",
+      "link": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E8%82%A1%E5%83%B9%E7%AC%AC4%E5%AD%A3%E5%B4%A9%E8%B7%8C40-%E4%BF%A1%E8%A9%95%E9%81%AD%E6%A8%99%E6%99%AE%E8%AA%BF%E9%99%8D%E8%87%B3aa-%E9%81%94%E4%BA%BA%E6%8F%AD%E8%83%8C%E5%BE%8C%E9%9A%B1%E6%86%82-024500546.html",
       "source": "國際",
-      "pubDate": "2026-12-22T22:35:56+00:00",
-      "relatedStocks": []
-    },
-    {
-      "title": "美股晶片股再遭血洗　費半慘跌4.57%",
-      "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E6%99%B6%E7%89%87%E8%82%A1%E5%86%8D%E9%81%AD%E8%A1%80%E6%B4%97-%E8%B2%BB%E5%8D%8A%E6%85%98%E8%B7%8C4-57-223205587.html",
-      "source": "國際",
-      "pubDate": "2026-12-22T22:32:05+00:00",
-      "relatedStocks": []
-    },
-    {
-      "title": "【盤前】輝達遭降評費半重挫4.57%！台指夜盤殺334點　台股恐續探底",
-      "link": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E8%BC%9D%E9%81%94%E9%81%AD%E9%99%8D%E8%A9%95%E8%B2%BB%E5%8D%8A%E9%87%8D%E6%8C%AB4-57-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E6%AE%BA334%E9%BB%9E-%E5%8F%B0%E8%82%A1%E6%81%90%E7%BA%8C%E6%8E%A2%E5%BA%95-223200031.html",
-      "source": "國際",
-      "pubDate": "2026-12-22T22:32:00+00:00",
+      "pubDate": "2026-12-23T02:45:00+00:00",
       "relatedStocks": [
         {
           "code": "3037",
@@ -182,17 +254,17 @@
       ]
     },
     {
-      "title": "封關倒數六個交易日…台股短線颳起三道逆風 操盤先看四數據",
-      "link": "https://tw.news.yahoo.com/%E5%B0%81%E9%97%9C%E5%80%92%E6%95%B8%E5%85%AD%E5%80%8B%E4%BA%A4%E6%98%93%E6%97%A5-%E5%8F%B0%E8%82%A1%E7%9F%AD%E7%B7%9A%E9%A2%B3%E8%B5%B7%E4%B8%89%E9%81%93%E9%80%86%E9%A2%A8-%E6%93%8D%E7%9B%A4%E5%85%88%E7%9C%8B%E5%9B%9B%E6%95%B8%E6%93%9A-223106803.html",
-      "source": "台股",
-      "pubDate": "2026-12-22T22:31:06+00:00",
+      "title": "SpaceX首度完整回收星艦　馬斯克盼降低成本實現火星夢",
+      "link": "https://tw.news.yahoo.com/spacex%E9%A6%96%E5%BA%A6%E5%AE%8C%E6%95%B4%E5%9B%9E%E6%94%B6%E6%98%9F%E8%89%A6-%E9%A6%AC%E6%96%AF%E5%85%8B%E7%9B%BC%E9%99%8D%E4%BD%8E%E6%88%90%E6%9C%AC%E5%AF%A6%E7%8F%BE%E7%81%AB%E6%98%9F%E5%A4%A2-023518028.html",
+      "source": "國際",
+      "pubDate": "2026-12-23T02:35:18+00:00",
       "relatedStocks": []
     },
     {
-      "title": "黃仁勳發年終員工信 提輝達2027「從地球一路延伸到太空」",
-      "link": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E7%99%BC%E5%B9%B4%E7%B5%82%E5%93%A1%E5%B7%A5%E4%BF%A1-%E6%8F%90%E8%BC%9D%E9%81%942027-%E5%BE%9E%E5%9C%B0%E7%90%83-%E8%B7%AF%E5%BB%B6%E4%BC%B8%E5%88%B0%E5%A4%AA%E7%A9%BA-221811360.html",
+      "title": "輝達下任CEO不排除從外部找！黃仁勳揭「60人高管團隊」秘辛：不想打擊另外59人",
+      "link": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E4%B8%8B%E4%BB%BBceo%E4%B8%8D%E6%8E%92%E9%99%A4%E5%BE%9E%E5%A4%96%E9%83%A8%E6%89%BE-%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8F%AD-60%E4%BA%BA%E9%AB%98%E7%AE%A1%E5%9C%98%E9%9A%8A-%E7%A7%98%E8%BE%9B-%E4%B8%8D%E6%83%B3%E6%89%93%E6%93%8A%E5%8F%A6%E5%A4%9659%E4%BA%BA-023500076.html",
       "source": "國際",
-      "pubDate": "2026-12-22T22:18:11+00:00",
+      "pubDate": "2026-12-23T02:35:00+00:00",
       "relatedStocks": [
         {
           "code": "3037",
@@ -297,38 +369,247 @@
       ]
     },
     {
-      "title": "科技股大失血！美股四大指數收黑　費半重挫4.57%",
-      "link": "https://tw.stock.yahoo.com/news/%E7%A7%91%E6%8A%80%E8%82%A1%E5%A4%A7%E5%A4%B1%E8%A1%80-%E7%BE%8E%E8%82%A1%E5%9B%9B%E5%A4%A7%E6%8C%87%E6%95%B8%E6%94%B6%E9%BB%91-%E8%B2%BB%E5%8D%8A%E9%87%8D%E6%8C%AB4-57-221052956.html",
+      "title": "【美股夜盤】晶片管制法案重擊！賣壓延燒夜盤",
+      "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E5%A4%9C%E7%9B%A4-%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E9%87%8D%E6%93%8A-%E8%B3%A3%E5%A3%93%E5%BB%B6%E7%87%92%E5%A4%9C%E7%9B%A4-022200385.html",
       "source": "國際",
-      "pubDate": "2026-12-22T22:10:52+00:00",
+      "pubDate": "2026-12-23T02:22:00+00:00",
       "relatedStocks": []
     },
     {
-      "title": "美推晶片限制衝擊AI！美股4大指數全收黑　那指跌271點、費半挫4.5%",
-      "link": "https://tw.news.yahoo.com/%E7%BE%8E%E6%8E%A8%E6%99%B6%E7%89%87%E9%99%90%E5%88%B6%E8%A1%9D%E6%93%8Aai-%E7%BE%8E%E8%82%A14%E5%A4%A7%E6%8C%87%E6%95%B8%E5%85%A8%E6%94%B6%E9%BB%91-%E9%82%A3%E6%8C%87%E8%B7%8C271%E9%BB%9E-%E8%B2%BB%E5%8D%8A%E6%8C%AB4-5-220800952.html",
+      "title": "馬斯克預言：AI智慧恐超前人類淪備援",
+      "link": "https://tw.news.yahoo.com/%E9%A6%AC%E6%96%AF%E5%85%8B%E9%A0%90%E8%A8%80-ai%E6%99%BA%E6%85%A7%E6%81%90%E8%B6%85%E5%89%8D%E4%BA%BA%E9%A1%9E%E6%B7%AA%E5%82%99%E6%8F%B4-021923024.html",
       "source": "國際",
-      "pubDate": "2026-12-22T22:08:00+00:00",
+      "pubDate": "2026-12-23T02:19:23+00:00",
       "relatedStocks": []
     },
     {
-      "title": "市場憂美中重啟晶片戰　美股收黑費半重挫逾4%",
-      "link": "https://tw.news.yahoo.com/%E5%B8%82%E5%A0%B4%E6%86%82%E7%BE%8E%E4%B8%AD%E9%87%8D%E5%95%9F%E6%99%B6%E7%89%87%E6%88%B0-%E7%BE%8E%E8%82%A1%E6%94%B6%E9%BB%91%E8%B2%BB%E5%8D%8A%E9%87%8D%E6%8C%AB%E9%80%BE4-220452532.html",
+      "title": "輝達陷醜聞風波！英特爾趁勢搶攻中國AI市場　潛在交易金額上看7286億",
+      "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E9%99%B7%E9%86%9C%E8%81%9E%E9%A2%A8%E6%B3%A2-%E8%8B%B1%E7%89%B9%E7%88%BE%E8%B6%81%E5%8B%A2%E6%90%B6%E6%94%BB%E4%B8%AD%E5%9C%8Bai%E5%B8%82%E5%A0%B4-%E6%BD%9B%E5%9C%A8%E4%BA%A4%E6%98%93%E9%87%91%E9%A1%8D%E4%B8%8A%E7%9C%8B7286%E5%84%84-021726384.html",
       "source": "國際",
-      "pubDate": "2026-12-22T22:04:52+00:00",
+      "pubDate": "2026-12-23T02:17:26+00:00",
+      "relatedStocks": [
+        {
+          "code": "3037",
+          "name": "欣興"
+        },
+        {
+          "code": "8046",
+          "name": "南電"
+        },
+        {
+          "code": "3189",
+          "name": "景碩"
+        },
+        {
+          "code": "2383",
+          "name": "台光電"
+        },
+        {
+          "code": "6274",
+          "name": "台燿"
+        },
+        {
+          "code": "6213",
+          "name": "聯茂"
+        },
+        {
+          "code": "6672",
+          "name": "騰輝電子-KY"
+        },
+        {
+          "code": "8039",
+          "name": "台虹"
+        },
+        {
+          "code": "1303",
+          "name": "南亞"
+        },
+        {
+          "code": "2368",
+          "name": "金像電"
+        },
+        {
+          "code": "4958",
+          "name": "臻鼎-KY"
+        },
+        {
+          "code": "2313",
+          "name": "華通"
+        },
+        {
+          "code": "8358",
+          "name": "金居"
+        },
+        {
+          "code": "8021",
+          "name": "尖點"
+        },
+        {
+          "code": "6727",
+          "name": "亞泰金屬"
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控"
+        },
+        {
+          "code": "6239",
+          "name": "力成"
+        },
+        {
+          "code": "6147",
+          "name": "頎邦"
+        },
+        {
+          "code": "6451",
+          "name": "訊芯-KY"
+        },
+        {
+          "code": "2449",
+          "name": "京元電子"
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐"
+        },
+        {
+          "code": "3653",
+          "name": "健策"
+        },
+        {
+          "code": "3324",
+          "name": "雙鴻"
+        },
+        {
+          "code": "8996",
+          "name": "高力"
+        },
+        {
+          "code": "6805",
+          "name": "富世達"
+        }
+      ]
+    },
+    {
+      "title": "SpaceX星艦首次完整回收火箭 馬斯克朝實現火星殖民夢想邁進",
+      "link": "https://tw.news.yahoo.com/spacex%E6%98%9F%E8%89%A6%E9%A6%96%E6%AC%A1%E5%AE%8C%E6%95%B4%E5%9B%9E%E6%94%B6%E7%81%AB%E7%AE%AD-%E9%A6%AC%E6%96%AF%E5%85%8B%E6%9C%9D%E5%AF%A6%E7%8F%BE%E7%81%AB%E6%98%9F%E6%AE%96%E6%B0%91%E5%A4%A2%E6%83%B3%E9%82%81%E9%80%B2-022626724.html",
+      "source": "國際",
+      "pubDate": "2026-12-23T02:16:18+00:00",
       "relatedStocks": []
     },
     {
-      "title": "【美股盤後】下跌",
-      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C-%E4%B8%8B%E8%B7%8C-215934987.html",
+      "title": "輝達首聘CIA情報員組「國安團隊」！晶片擬全面改採「只租不賣」、追蹤數十年",
+      "link": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E9%A6%96%E8%81%98cia%E6%83%85%E5%A0%B1%E5%93%A1%E7%B5%84-%E5%9C%8B%E5%AE%89%E5%9C%98%E9%9A%8A-%E6%99%B6%E7%89%87%E6%93%AC%E5%85%A8%E9%9D%A2%E6%94%B9%E6%8E%A1-%E5%8F%AA%E7%A7%9F%E4%B8%8D%E8%B3%A3-%E8%BF%BD%E8%B9%A4%E6%95%B8%E5%8D%81%E5%B9%B4-021000051.html",
       "source": "國際",
-      "pubDate": "2026-12-22T21:59:34+00:00",
-      "relatedStocks": []
+      "pubDate": "2026-12-23T02:10:00+00:00",
+      "relatedStocks": [
+        {
+          "code": "3037",
+          "name": "欣興"
+        },
+        {
+          "code": "8046",
+          "name": "南電"
+        },
+        {
+          "code": "3189",
+          "name": "景碩"
+        },
+        {
+          "code": "2383",
+          "name": "台光電"
+        },
+        {
+          "code": "6274",
+          "name": "台燿"
+        },
+        {
+          "code": "6213",
+          "name": "聯茂"
+        },
+        {
+          "code": "6672",
+          "name": "騰輝電子-KY"
+        },
+        {
+          "code": "8039",
+          "name": "台虹"
+        },
+        {
+          "code": "1303",
+          "name": "南亞"
+        },
+        {
+          "code": "2368",
+          "name": "金像電"
+        },
+        {
+          "code": "4958",
+          "name": "臻鼎-KY"
+        },
+        {
+          "code": "2313",
+          "name": "華通"
+        },
+        {
+          "code": "8358",
+          "name": "金居"
+        },
+        {
+          "code": "8021",
+          "name": "尖點"
+        },
+        {
+          "code": "6727",
+          "name": "亞泰金屬"
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控"
+        },
+        {
+          "code": "6239",
+          "name": "力成"
+        },
+        {
+          "code": "6147",
+          "name": "頎邦"
+        },
+        {
+          "code": "6451",
+          "name": "訊芯-KY"
+        },
+        {
+          "code": "2449",
+          "name": "京元電子"
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐"
+        },
+        {
+          "code": "3653",
+          "name": "健策"
+        },
+        {
+          "code": "3324",
+          "name": "雙鴻"
+        },
+        {
+          "code": "8996",
+          "name": "高力"
+        },
+        {
+          "code": "6805",
+          "name": "富世達"
+        }
+      ]
     },
     {
-      "title": "台股2檔股今「抓去關」！它30天狂漲111%　2分撮合全關到30日",
-      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A12%E6%AA%94%E8%82%A1%E4%BB%8A-%E6%8A%93%E5%8E%BB%E9%97%9C-%E5%AE%8330%E5%A4%A9%E7%8B%82%E6%BC%B2111-2%E5%88%86%E6%92%AE%E5%90%88%E5%85%A8%E9%97%9C%E5%88%B030%E6%97%A5-215500661.html",
-      "source": "台股",
-      "pubDate": "2026-12-22T21:55:00+00:00",
+      "title": "航太史上首度！SpaceX「巨型筷子」完整回收星艦　馬斯克證實將再度升空",
+      "link": "https://tw.news.yahoo.com/%E8%88%AA%E5%A4%AA%E5%8F%B2%E4%B8%8A%E9%A6%96%E5%BA%A6-spacex-%E5%B7%A8%E5%9E%8B%E7%AD%B7%E5%AD%90-%E5%AE%8C%E6%95%B4%E5%9B%9E%E6%94%B6%E6%98%9F%E8%89%A6-%E9%A6%AC%E6%96%AF%E5%85%8B%E8%AD%89%E5%AF%A6%E5%B0%87%E5%86%8D%E5%BA%A6%E5%8D%87%E7%A9%BA-020219003.html",
+      "source": "國際",
+      "pubDate": "2026-12-23T02:02:19+00:00",
       "relatedStocks": []
     }
   ],
