@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T07:50:00+08:00",
+  "items": [
+    {
+      "summary": "美中貿易休兵確定延長半年，但美國國會已通過「出口管制現代化法案」送交川普簽署，要求盟友比照收緊先進晶片對陸出口並建立晶片流向追蹤機制，消息一度拖累費城半導體指數與亞股晶片股重挫；輝達執行長黃仁勳也在被問及晶片經Megaspeed等管道流入中國的疑雲後表示，將加強出口管制與追蹤機制，對非信任客戶改採「只租不賣」模式。法人提醒若法案生效，客戶端資安審查恐拉長交期、推升成本，是後續觀察重點。",
+      "relatedStocks": [],
+      "sources": [
+        {"title": "美中延長貿易休兵！美股耶誕夜多收高 道瓊漲432點、費半逆勢收黑", "url": "https://tw.news.yahoo.com/%E7%BE%8E%E4%B8%AD%E5%BB%B6%E9%95%B7%E8%B2%BF%E6%98%93%E4%BC%91%E5%85%B5-%E7%BE%8E%E8%82%A1%E8%80%B6%E8%AA%95%E5%A4%9A%E6%94%B6%E9%AB%98-%E9%81%93%E7%93%8A%E6%BC%B2432%E9%BB%9E-%E8%B2%BB%E5%8D%8A%E9%80%86%E5%8B%A2%E6%94%B6%E9%BB%91-220600213.html"},
+        {"title": "US Congress passes sweeping chip export controls targeting China, pending Trump's signature", "url": "https://scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"},
+        {"title": "Chip stocks volatile as Asian markets weigh new US curbs on AI chip exports", "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/23/2003869926"},
+        {"title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go", "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/22/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go/"}
+      ]
+    },
+    {
+      "summary": "日本揖斐電（Ibiden）傳評估再砸約2兆日圓擴產高階ABF載板，產能仍供不應求、長約已排到2035年，台廠ABF三雄欣興、南電、景碩可望跟著分食轉單；同時三星電機玻璃基板首度透過博通初期封裝測試（台積電操刀封裝驗證），但實際量產時程已延後至2028年，顯示玻璃基板短期內仍難撼動ABF載板的主流地位。",
+      "relatedStocks": [
+        {"code": "3037", "name": "欣興"},
+        {"code": "8046", "name": "南電"},
+        {"code": "3189", "name": "景碩"}
+      ],
+      "sources": [
+        {"title": "高階載板供不應求！日企揖斐電砸2兆日圓擴產仍喊缺 ABF三雄搶單", "url": "https://www.ctee.com.tw/news/20261224702132-430502"},
+        {"title": "韓國三星電機玻璃基板首度透過博通成品封裝評估，量產目標推遲至2028年", "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Jc3p2UzBsVUtBa21NdktzbFNYUDRVVWkxdF9MYncwVHJrQmY2a3dqNmJHM0pJS2dnTmxzSUhZZGR4WkVDSF9rYTNaWG1YSE92Z0w1dkpmVFpmOU9Pb3ZESDBBOUo5MS14UlJadHRhU2g3V0ZialZ0Z2Fn?oc=5"},
+        {"title": "Ibiden Eyes JPY 2T Expansion, More Capacity for Intel EMIB; Taiwan Firms Could Win More Nvidia Substrate Orders", "url": "https://www.trendforce.com/news/2026/12/01/news-ibiden-eyes-jpy-2t-expansion-more-capacity-for-intel-emib-taiwan-firms-could-win-more-nvidia-substrate-orders/"}
+      ]
+    },
+    {
+      "summary": "台灣電路板公會（TPCA）估台廠PCB產值今年首度突破1兆元，明年上看1兆5,715億元，漲價貢獻將超越出貨成長、報價機制擬改為每季議價，玻纖布等上游材料供給吃緊是後續報價能否延續的關鍵變數，PCB／CCL供應鏈明年營運結構可望維持漲價格局。",
+      "relatedStocks": [
+        {"code": "2368", "name": "金像電"},
+        {"code": "4958", "name": "臻鼎-KY"},
+        {"code": "2313", "name": "華通"},
+        {"code": "8021", "name": "尖點"},
+        {"code": "2383", "name": "台光電"},
+        {"code": "6274", "name": "台燿"},
+        {"code": "6213", "name": "聯茂"}
+      ],
+      "sources": [
+        {"title": "台灣PCB產值首度破兆元 明年上看1兆5,715億元", "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RNjBYNlNuTlh4Yzl5T2VCd3VmNVdQYTFzWkdxVC1DMmZhNnZkVkxUZnZpdV9VZHVXR25OY0ZfZjY4Y3JOQ2kweTVNYXpwM280R1N0TzRtRlgwV0ZqdC1BNUtndjJHQjhZQ1RaRFRnU3I4Q0xyR0RmUGFB?oc=5"},
+        {"title": "PCB漲價延燒、產值拚1.57兆！改每季議價 誰能吃下紅利？", "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81NDQ2V0c2VTRIbU1NWEtwU1FJZHpoQWxPOUJ1NktaVDNLSDdNOFJNNnVsS0hoRG42UFZJeEpHZ052eldESmFyTzJXSlBiTUNwWXlwV1F3LVRsWGQ2YmhzQmhWS1RUVlNFc2t2a0d3?oc=5"}
+      ]
+    },
+    {
+      "summary": "台灣晶圓代工稼動率衝上9成以上，力積電單季毛利率率先升至48%，聯電、世界先進同步預估2027年均價可望轉升，顯示晶圓代工漲價效應正逐步反映在獲利結構，報價動能有望延續至明年。",
+      "relatedStocks": [
+        {"code": "2303", "name": "聯電"}
+      ],
+      "sources": [
+        {"title": "晶圓代工漲價何時反映在毛利率？力積電先升至48%，聯電預估均價2027年轉升", "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92bE5pWHJINlBqRG1WSjNWYVRLb2tVWU91eE90UGFYOEhDVFlHY3RKbVY1U2s1WUZBNTFwOWhjV3BSekhmTVRJT1AtM3ZYQnpNTG82d0prWkRiZXdnWHdjcjVkVTZmQQ?oc=5"},
+        {"title": "台晶圓代工稼動率衝逾9成 台積、聯電、世界先進與力積電漲價接單", "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMXBDYnBfbkJEdGxpbVcyU2dmQ1JHbndYSkU3bVdXc2tRSFJBWUNmNmJwS1dZWktoMDAtbi1ybEN3S3A0dnpkZXp0OXlweXVCaGR0M2VaMThIeVlwR2JoQVEwd0FyMFBwaUpYQVIwS1JIUEh6aF95VTFlR1BmZmJLZVJmN0JQb01samxhSWRR?oc=5"}
+      ]
+    },
+    {
+      "summary": "近期台灣科技大廠接連傳出資安事件，宜鼎、國巨等皆被點名近月遭駭或資安攻擊，累計逾十家台廠受影響，法人認為此波攻擊潮將加速企業強化資安投資，帶動相關資安概念股商機，同時也凸顯供應鏈資安韌性正成為新的營運風險關注焦點。",
+      "relatedStocks": [
+        {"code": "5289", "name": "宜鼎"},
+        {"code": "2327", "name": "國巨"}
+      ],
+      "sources": [
+        {"title": "研華、宜鼎也中槍！科技廠、金融業接連遭駭 法人點名5檔資安剛性商機大爆發", "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yblhUbWc2YVB0OS1TWk03R1RvOUNMMFNtVTNsV0ZlTUxrclJ1MktwdFZGM0Z6TnNzdHRNNnFCOVJET0d6emZ4akQ1T0RkaGY4UFkxYzk5RlBBYnREYlNTNEhWSGpRaTdXVkE?oc=5"},
+        {"title": "《產業》攻擊大廠也難逃 宜鼎、研華、國巨接連爆資安事件", "url": "https://www.ctee.com.tw/news/20261224700643-430503"}
+      ]
+    },
+    {
+      "summary": "穩懋董事會通過斥資41.1億元新建廠房計畫，持續擴充化合物半導體產能以因應AI相關應用需求成長，顯示在手訂單能見度仍佳、擴產腳步未因景氣雜音而放緩。",
+      "relatedStocks": [
+        {"code": "3105", "name": "穩懋"}
+      ],
+      "sources": [
+        {"title": "穩懋啟動擴廠計畫通過41.1億元蓋新廠房", "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NZmVFTzUtblU3MjhmQTdvRWNlN21GM3dzYjV3aTFqQTU5QkxURmtPMmNsTktERU1XWjFXc3IxQS1NallBME4tWjhxbC1QdXR5?oc=5"},
+        {"title": "快訊／穩懋董事會通過41.1億元新建廠房計畫", "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4WEw1ajhreEctV2tMOTJZLXBQTzE4YmxJMVdncG43bU45ZjVQcC1CcWUwRG9lZkd0RmFtNWhqeUpFQ1lVTGdIV2JwT2lvZk1ja2RHS0JR?oc=5"}
+      ]
+    },
+    {
+      "summary": "光模組大廠中際旭創看旺後市出貨前景，帶動聯亞、全新等台廠沾光；但法人同時示警，若磊晶廠鑽孔機接單持續滿載見頂，上游磷化銦恐更顯短缺，光通訊／化合物半導體供應鏈吃緊態勢可能延續至明年。",
+      "relatedStocks": [
+        {"code": "3081", "name": "聯亞"},
+        {"code": "2455", "name": "全新"}
+      ],
+      "sources": [
+        {"title": "產業龍頭中際旭創喊光模組出貨看旺 聯亞、全新沾光", "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzYVdoRjVwNE50djItMWFSWjNUUDVjdXJvTFNaS09iV3QwWmlpRjlleTVLdFhBQkdIWDVoMGtYSF9LMUp3MWc5RmJVVk8?oc=5"},
+        {"title": "全球市場變化／野村預告鑽孔機接單見頂 磷化銦恐更缺，磊晶廠聯亞是福是禍？", "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92ZjJYU3F4di1wclBVV2s4MFp1djBITzJ5RlFQbXprWGRFZlUxejhpYktSNWlDS3dQU3ltNUR6emJyVjA1WFZGaXkyYmhtWlUtU3F5c1JR?oc=5"}
+      ]
+    },
+    {
+      "summary": "上銀、台中精機雖受晶片管制疑慮干擾市場情緒，但雙雙強調訂單已排到明年第三季、AI機器人相關需求並未放緩；自動化設備同業盟立在手訂單同步衝上4,492億元創歷史新高，顯示業者對AI伺服器與機器人商機展望仍偏樂觀。",
+      "relatedStocks": [
+        {"code": "2049", "name": "上銀"},
+        {"code": "2464", "name": "盟立"}
+      ],
+      "sources": [
+        {"title": "晶片管制疑慮罩頂 上銀、台中精機：訂單排到明年Q3、需求沒放緩", "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FRk5qU2llZElBVFBtbWRkUXllUHczTF8wQjJYSTFDNHEyNHRjbFV2TUgxd0x0TkcyWVo0YWxUV1VQX3ZXV3NKTElueDlCM3RsdXAtTURJZDR3RUE2QWRGSC0wN1NYbDFQMjVNU29EVlBPYkRCR24wWk1R?oc=5"},
+        {"title": "半導體買氣升溫！在手訂單衝4492億創高領漲2% 盟立擺脫連3黑翻紅漲逾3%", "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxONUlMVzBTb0k4UjlsZVlSalpEaUZxeWFPb1RoeFE0V05oTnRuMXN0OVpUODZVajNnZnZWZlR5NFdpOGpLSzRLUmVxV1VESExTYW5PV0ZpeG1EcW83RUNaSTlKc1RmckZnVkVqTzdoYUNaNWdvRlBJMXBEMXVvT21BR3ZDVDJzcnBHWXV6UjhUYW9MZWhoaEV6YmY4eEJPTm5MenlldmNJemotakJJZUlQbWZNM3kwc05DcnlPN3VhQnotNElsNGlVMTBTWGhZbkt6WXhOWnhUNjVmYTQyU0ZfNW5xSDJ1enJKVEZYRlhPU252N2dxMW1uakdQWTU3LVVtTGYyQTVEYW55THB6cDZTS0ZiMnlPY1hRWG1DWEZDRFZBbDNUa3lOQ1dQUF9ybE1GSHNfOGNJanhxQjFMYlRqTTg2eGJUc29xcVpYSklZUkV4NVdKMU01b2dCQWI2akFrRHlSbGdnSzFDcXFHVFp2aVd0UmhXN1loUGhIb1EtTkM2VW5nMTR5TnBYN0w5UmdpQXJrOHBTVkhJd2NyTHd0ckpvRFZHRkxXMDc2d1VGSVR4SUczRy1CQ1hmU2dRYndlVmNPSA?oc=5"}
+      ]
+    },
+    {
+      "summary": "受美中科技戰與中國稀土出口管制風險升高影響，傳晶圓代工龍頭的設備供應鏈正評估降低對稀土材料的依賴程度，顯示地緣政治風險正促使半導體設備端加速尋求替代料源與稀土回收管道，相關金屬回收業者可望受惠於這股去風險化趨勢。",
+      "relatedStocks": [
+        {"code": "7610", "name": "聯友金屬-創"}
+      ],
+      "sources": [
+        {"title": "美中科技戰延燒 晶圓一哥設備擬去稀土化", "url": "https://money.udn.com/money/story/5612/9961342"}
+      ]
+    }
+  ]
+}
